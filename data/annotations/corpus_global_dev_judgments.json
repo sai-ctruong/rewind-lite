@@ -122,10 +122,11 @@
           "video_id": "video_6",
           "frame_id": "video_6/107",
           "timestamp": 51.36,
-          "judgment": "unjudged",
-          "basis": null,
-          "reviewer": null,
-          "reviewed_at": null
+          "judgment": "relevant",
+          "basis": "visual_review",
+          "reviewer": "Codex",
+          "reviewed_at": "2026-12-01",
+          "review_method": "sampled frames around the hit (t−2s through t+2s), compared with the query description"
         },
         {
           "rank": 2,
@@ -2024,10 +2025,11 @@
           "video_id": "video_42",
           "frame_id": "video_42/26",
           "timestamp": 12.48,
-          "judgment": "unjudged",
-          "basis": null,
-          "reviewer": null,
-          "reviewed_at": null
+          "judgment": "relevant",
+          "basis": "visual_review",
+          "reviewer": "Codex",
+          "reviewed_at": "2026-12-01",
+          "review_method": "sampled frames around the hit (t−2s through t+2s), compared with the query description"
         },
         {
           "rank": 2,
@@ -2135,10 +2137,11 @@
           "video_id": "video_40",
           "frame_id": "video_40/23",
           "timestamp": 11.04,
-          "judgment": "unjudged",
-          "basis": null,
-          "reviewer": null,
-          "reviewed_at": null
+          "judgment": "relevant",
+          "basis": "visual_review",
+          "reviewer": "Codex",
+          "reviewed_at": "2026-12-01",
+          "review_method": "sampled frames around the hit (t−2s through t+2s), compared with the query description"
         },
         {
           "rank": 2,

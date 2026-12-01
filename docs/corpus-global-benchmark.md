@@ -6,18 +6,18 @@ Phép đo này chạy đúng đường `LiteService.search_all` của web: một
 
 Mỗi truy vấn gốc chỉ xác nhận một khoảng thời gian trong một video. Kết quả ở video khác có thể cũng đúng. Vì vậy, kết quả nằm trong khoảng nguồn được gán `relevant` từ nhãn nguồn; các kết quả còn lại bắt đầu ở trạng thái `unjudged`, kể cả kết quả trong cùng video nhưng ngoài khoảng đó. Không suy diễn `irrelevant` từ việc video khác tên nguồn.
 
-Codex xem các khung hình quanh **kết quả hạng 1** và khung hình nguồn: trước tiên lấy tại `t−1, t, t+1`; với trường hợp khó, xem thêm `t−4, t−2, t, t+2, t+4`. Chỉ những trường hợp nhìn rõ được gán `relevant` hoặc `irrelevant` kèm người review, ngày và cách review trong JSON. Ba truy vấn `v2-vi-007`, `v2-vi-053`, `v2-vi-055` còn `unjudged` ở hạng 1. Các kết quả hạng 2–5 phần lớn chưa được review. Contact sheet sinh từ video cá nhân chỉ lưu cục bộ tại `artifacts/corpus-global-dev/review/`.
+Codex xem các khung hình quanh **kết quả hạng 1** và khung hình nguồn: trước tiên lấy tại `t−1, t, t+1`; với trường hợp khó, xem thêm `t−4, t−2, t, t+2, t+4`. Chỉ những trường hợp nhìn rõ được gán `relevant` hoặc `irrelevant` kèm người review, ngày và cách review trong JSON. Ba truy vấn `v2-vi-007`, `v2-vi-053`, `v2-vi-055` đã được review bằng các khung hình quanh kết quả hạng 1 và xác định `relevant`. Các kết quả hạng 2–5 phần lớn chưa được review. Contact sheet sinh từ video cá nhân chỉ lưu cục bộ tại `artifacts/corpus-global-dev/review/`.
 
 ## Kết quả hiện tại
 
 | Chỉ số | Cận dưới | Cận trên | Truy vấn đã xác định |
 | --- | ---: | ---: | ---: |
-| Hit@1 | 24/64 = 37,50% | 27/64 = 42,19% | 61/64 |
-| Hit@5 | 26/64 = 40,63% | 64/64 = 100% | 26/64 |
+| Hit@1 | 27/64 = 42,19% | 27/64 = 42,19% | 64/64 |
+| Hit@5 | 28/64 = 43,75% | 64/64 = 100% | 28/64 |
 
-Có 60 phán đoán thủ công ở hạng 1; 253/320 kết quả trong pool vẫn `unjudged`. Cận dưới tính `unjudged` là chưa chứng minh đúng; cận trên tính chúng là có thể đúng. Đây là **khoảng của phép đo nội bộ**, chưa phải điểm chính xác cuối cùng. Cận trên Hit@5 còn rất rộng vì chưa review đủ hạng 2–5. Không dùng số Hit@5 này để khẳng định chất lượng hoặc so sánh mô hình. Nhãn nguồn và review đều do Codex thực hiện, chưa có người kiểm tra độc lập. Video thuộc split `test` vẫn nằm trong 62 video được tìm, nên kết quả này chỉ là chẩn đoán nội bộ; không dùng để tune rồi gọi 15 truy vấn `test` là đánh giá độc lập hoàn toàn.
+Có 63 phán đoán thủ công ở hạng 1; 250/320 kết quả trong pool vẫn `unjudged`. Cận dưới tính `unjudged` là chưa chứng minh đúng; cận trên tính chúng là có thể đúng. Hit@1 đã xác định chính xác trong pool này vì cả 64 kết quả hạng 1 đều được chấm. Hit@5 vẫn là **khoảng của phép đo nội bộ**; cận trên còn rất rộng vì chưa review đủ hạng 2–5. Không dùng số Hit@5 này để khẳng định chất lượng hoặc so sánh mô hình. Nhãn nguồn và review đều do Codex thực hiện, chưa có người kiểm tra độc lập. Video thuộc split `test` vẫn nằm trong 62 video được tìm, nên kết quả này chỉ là chẩn đoán nội bộ; không dùng để tune rồi gọi 15 truy vấn `test` là đánh giá độc lập hoàn toàn.
 
-Trong 64 kết quả hạng 1 có 24 `relevant`, 37 `irrelevant`, 3 `unjudged`. Theo loại câu hỏi, kết quả hạng 1 chưa xác định gồm một câu vật thể, một câu hành động và một sự kiện ngắn. Cảnh màu sắc đúng 4/6, nhưng mẫu nhỏ; không suy rộng tỷ lệ này cho video khác.
+Trong 64 kết quả hạng 1 có 27 `relevant`, 37 `irrelevant`, 0 `unjudged`. Ba kết quả hạng 1 được review thêm đều phù hợp câu truy vấn: một câu về vật thể, một câu về hành động và một sự kiện ngắn. Cảnh màu sắc đúng 4/6, nhưng mẫu nhỏ; không suy rộng tỷ lệ này cho video khác.
 
 ## Chạy lại
 
