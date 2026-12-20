@@ -1,0 +1,7269 @@
+{
+  "status": "EXPLORATORY_DEV",
+  "measured_at": "2026-12-18T16:26:31+00:00",
+  "input_sha256": {
+    "manifest": "4e872ae58a9df1ead886a8c772e1b3a0dc65de7cc7c7d1fbced4241c851b6fa6",
+    "labels": "1f4232496c7307f0090cd4ae30bdc90480937b3aad9c38320b44fe89ad2c802c",
+    "absent": "9a6057458d058549b5cede0ed806e674b1f0584fae3ffd99f795486672dab01f"
+  },
+  "config": {
+    "model_id": "google/siglip2-base-patch16-256",
+    "model_revision": "6328738b83b563ff8396fdb87f8ce130a7b60d74",
+    "device": "cuda",
+    "sample_every_s": 0.5,
+    "max_frames_per_video": 512,
+    "split": "dev",
+    "excluded_query_ids": [],
+    "query_condition": {
+      "source": "en-machine",
+      "translations_file": "data/annotations/corpus_v3_queries_en.json",
+      "translations_sha256": "c78cff4b40741b683a2055b7816d13defdf533250379de0d38e66be53901d59a",
+      "model": {
+        "id": "Helsinki-NLP/opus-mt-vi-en",
+        "revision": "5611f34634b72de0608b1238a4e02845ca285f3e"
+      },
+      "review_log": [
+        {
+          "reviewer": "Claude (AI) - ban nhap, chua co nguoi xac nhan",
+          "date": "2026-12-18",
+          "n_changed": 71
+        },
+        {
+          "reviewer": "Claude (AI) - ban nhap, chua co nguoi xac nhan",
+          "date": "2026-12-18",
+          "n_changed": 1
+        }
+      ],
+      "n_queries": 90,
+      "n_reviewed_edits": 0
+    },
+    "keyframe_min_gap_s": 5.0,
+    "temporal_peak_cap_s": null,
+    "hist_duplicate_threshold": 1.0,
+    "semantic_dedup_threshold": 1.0,
+    "search_scope": "one source video per query",
+    "keyframe_retrieval": "LiteService.search, exact cosine for <=512 frames; minimum gap 5.0s with backfill",
+    "temporal_retrieval": "LiteService.search_temporal, detector off; peak window cap Nones",
+    "presence_rule": "accept when top-1 keyframe cosine >= dev threshold",
+    "top_k": 5,
+    "command": [
+      "/kaggle/working/rewind-lite/evaluation/corpus_v2_benchmark.py",
+      "--device",
+      "cuda",
+      "--split",
+      "dev",
+      "--manifest",
+      "data/annotations/corpus_v2_manifest.json",
+      "--labels",
+      "data/annotations/corpus_v3_labels.json",
+      "--absent",
+      "data/annotations/corpus_v3_absent.json",
+      "--keyframe-min-gap-s",
+      "5",
+      "--query-source",
+      "en-machine",
+      "--index-root",
+      "/kaggle/working/idx-siglip2",
+      "--output",
+      "/kaggle/working/results/dev-en-machine.json"
+    ]
+  },
+  "n_source_videos": 62,
+  "n_annotated_videos": 16,
+  "n_positive": 64,
+  "n_absent": 11,
+  "index": [
+    {
+      "video_id": "video_6",
+      "split": "dev",
+      "group_id": "person_b",
+      "cached": true,
+      "n_sampled": 122,
+      "n_indexed": 122,
+      "elapsed_seconds": 11.72539107600005
+    },
+    {
+      "video_id": "video_8",
+      "split": "dev",
+      "group_id": "person_b",
+      "cached": true,
+      "n_sampled": 119,
+      "n_indexed": 119,
+      "elapsed_seconds": 0.977852893999966
+    },
+    {
+      "video_id": "video_16",
+      "split": "dev",
+      "group_id": "person_d",
+      "cached": true,
+      "n_sampled": 145,
+      "n_indexed": 145,
+      "elapsed_seconds": 1.1752116179999348
+    },
+    {
+      "video_id": "video_18",
+      "split": "dev",
+      "group_id": "person_d",
+      "cached": true,
+      "n_sampled": 79,
+      "n_indexed": 79,
+      "elapsed_seconds": 0.6965890779999881
+    },
+    {
+      "video_id": "video_26",
+      "split": "dev",
+      "group_id": "person_f",
+      "cached": true,
+      "n_sampled": 162,
+      "n_indexed": 162,
+      "elapsed_seconds": 1.535514160000048
+    },
+    {
+      "video_id": "video_28",
+      "split": "dev",
+      "group_id": "person_g",
+      "cached": true,
+      "n_sampled": 254,
+      "n_indexed": 254,
+      "elapsed_seconds": 2.0821652140000424
+    },
+    {
+      "video_id": "video_30",
+      "split": "dev",
+      "group_id": "person_g",
+      "cached": true,
+      "n_sampled": 164,
+      "n_indexed": 164,
+      "elapsed_seconds": 1.4130727699999852
+    },
+    {
+      "video_id": "video_33",
+      "split": "dev",
+      "group_id": "person_h",
+      "cached": true,
+      "n_sampled": 255,
+      "n_indexed": 255,
+      "elapsed_seconds": 2.0018545189999486
+    },
+    {
+      "video_id": "video_35",
+      "split": "dev",
+      "group_id": "person_h",
+      "cached": true,
+      "n_sampled": 149,
+      "n_indexed": 149,
+      "elapsed_seconds": 1.2923636540000416
+    },
+    {
+      "video_id": "video_38",
+      "split": "dev",
+      "group_id": "person_i",
+      "cached": true,
+      "n_sampled": 133,
+      "n_indexed": 133,
+      "elapsed_seconds": 1.2062930219999544
+    },
+    {
+      "video_id": "video_40",
+      "split": "dev",
+      "group_id": "person_i",
+      "cached": true,
+      "n_sampled": 134,
+      "n_indexed": 134,
+      "elapsed_seconds": 1.1292775669999173
+    },
+    {
+      "video_id": "video_48",
+      "split": "dev",
+      "group_id": "person_b",
+      "cached": true,
+      "n_sampled": 65,
+      "n_indexed": 65,
+      "elapsed_seconds": 0.6012044650000234
+    },
+    {
+      "video_id": "video_50",
+      "split": "dev",
+      "group_id": "person_b",
+      "cached": true,
+      "n_sampled": 58,
+      "n_indexed": 58,
+      "elapsed_seconds": 0.5741136410000536
+    },
+    {
+      "video_id": "video_53",
+      "split": "dev",
+      "group_id": "person_g",
+      "cached": true,
+      "n_sampled": 58,
+      "n_indexed": 58,
+      "elapsed_seconds": 0.5626168900000721
+    },
+    {
+      "video_id": "video_58",
+      "split": "dev",
+      "group_id": "person_d",
+      "cached": true,
+      "n_sampled": 54,
+      "n_indexed": 54,
+      "elapsed_seconds": 0.498352819000047
+    },
+    {
+      "video_id": "video_62",
+      "split": "dev",
+      "group_id": "person_d",
+      "cached": true,
+      "n_sampled": 31,
+      "n_indexed": 31,
+      "elapsed_seconds": 0.30116538999993736
+    }
+  ],
+  "index_and_query_seconds": 31.462798023999994,
+  "calibration_dev": {
+    "threshold": 0.14033351838588715,
+    "balanced_accuracy": 0.7421875,
+    "sensitivity": 0.484375,
+    "specificity": 1.0,
+    "selection": "maximize dev balanced accuracy; on ties choose higher threshold"
+  },
+  "presence": {
+    "dev": {
+      "n_present": 64,
+      "n_absent": 11,
+      "tp": 31,
+      "fn": 33,
+      "tn": 11,
+      "fp": 0,
+      "sensitivity": 0.484375,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.7421875
+    },
+    "test": {
+      "n_present": 0,
+      "n_absent": 0,
+      "tp": 0,
+      "fn": 0,
+      "tn": 0,
+      "fp": 0,
+      "sensitivity": null,
+      "specificity": null,
+      "balanced_accuracy": null
+    }
+  },
+  "keyframe": {
+    "by_split": {
+      "dev": {
+        "n_queries": 64,
+        "n_covered": 64,
+        "coverage": 1.0,
+        "hit@1": 0.328125,
+        "hit@1_ci95_query_level": [
+          0.2257039576708776,
+          0.45001123772545737
+        ],
+        "hit@5": 0.796875,
+        "mrr": 0.4861979166666667
+      },
+      "test": {
+        "n_queries": 0,
+        "n_covered": 0,
+        "coverage": 0.0,
+        "hit@1": 0.0,
+        "hit@1_ci95_query_level": null,
+        "hit@5": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "by_group": {
+      "person_b": {
+        "n_queries": 16,
+        "n_covered": 16,
+        "coverage": 1.0,
+        "hit@1": 0.25,
+        "hit@1_ci95_query_level": [
+          0.10181901984237346,
+          0.49498768929398645
+        ],
+        "hit@5": 0.8125,
+        "mrr": 0.428125
+      },
+      "person_d": {
+        "n_queries": 16,
+        "n_covered": 16,
+        "coverage": 1.0,
+        "hit@1": 0.4375,
+        "hit@1_ci95_query_level": [
+          0.2309836333518552,
+          0.6682180439322347
+        ],
+        "hit@5": 0.75,
+        "mrr": 0.5145833333333333
+      },
+      "person_f": {
+        "n_queries": 4,
+        "n_covered": 4,
+        "coverage": 1.0,
+        "hit@1": 0.0,
+        "hit@1_ci95_query_level": [
+          0.0,
+          0.48990002040399916
+        ],
+        "hit@5": 0.25,
+        "mrr": 0.125
+      },
+      "person_g": {
+        "n_queries": 12,
+        "n_covered": 12,
+        "coverage": 1.0,
+        "hit@1": 0.3333333333333333,
+        "hit@1_ci95_query_level": [
+          0.13811783989736134,
+          0.609382412602386
+        ],
+        "hit@5": 1,
+        "mrr": 0.5902777777777778
+      },
+      "person_h": {
+        "n_queries": 8,
+        "n_covered": 8,
+        "coverage": 1.0,
+        "hit@1": 0.375,
+        "hit@1_ci95_query_level": [
+          0.13684175946152105,
+          0.6942621454161981
+        ],
+        "hit@5": 1,
+        "mrr": 0.5770833333333333
+      },
+      "person_i": {
+        "n_queries": 8,
+        "n_covered": 8,
+        "coverage": 1.0,
+        "hit@1": 0.375,
+        "hit@1_ci95_query_level": [
+          0.13684175946152105,
+          0.6942621454161981
+        ],
+        "hit@5": 0.625,
+        "mrr": 0.4791666666666667
+      }
+    },
+    "per_query": [
+      {
+        "query_id": "v2-vi-005",
+        "query": "Người phụ nữ mặc áo đỏ đưa cốc lên miệng uống",
+        "video_id": "video_6",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            26,
+            29
+          ]
+        ],
+        "query_used": "The woman in red puts the cup to her mouth.",
+        "query_seconds": 10.65922553200005,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_6/108",
+            "video_id": "video_6",
+            "timestamp": 51.84,
+            "score": 0.12152409553527832
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_6/7",
+            "video_id": "video_6",
+            "timestamp": 3.36,
+            "score": 0.1148451566696167
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_6/56",
+            "video_id": "video_6",
+            "timestamp": 26.88,
+            "score": 0.11368182301521301
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_6/35",
+            "video_id": "video_6",
+            "timestamp": 16.8,
+            "score": 0.11351817846298218
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_6/23",
+            "video_id": "video_6",
+            "timestamp": 11.04,
+            "score": 0.09847331792116165
+          }
+        ],
+        "n_sampled_relevant": 6,
+        "n_relevant": 6,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.12152409553527832
+      },
+      {
+        "query_id": "v2-vi-006",
+        "query": "Người phụ nữ áo đỏ cúi xem tờ tài liệu trên bàn ăn",
+        "video_id": "video_6",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            45,
+            49
+          ]
+        ],
+        "query_used": "The woman in red bent over to see the document on the table.",
+        "query_seconds": 0.009371376999979475,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_6/112",
+            "video_id": "video_6",
+            "timestamp": 53.76,
+            "score": 0.11649934947490692
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_6/34",
+            "video_id": "video_6",
+            "timestamp": 16.32,
+            "score": 0.11510726064443588
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_6/87",
+            "video_id": "video_6",
+            "timestamp": 41.76,
+            "score": 0.10737426578998566
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_6/13",
+            "video_id": "video_6",
+            "timestamp": 6.24,
+            "score": 0.10647603124380112
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_6/98",
+            "video_id": "video_6",
+            "timestamp": 47.04,
+            "score": 0.10091808438301086
+          }
+        ],
+        "n_sampled_relevant": 9,
+        "n_relevant": 9,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.2,
+        "top_score": 0.11649934947490692
+      },
+      {
+        "query_id": "v2-vi-007",
+        "query": "Chiếc cốc màu trắng nằm cạnh hộp ngũ cốc ở bàn ăn",
+        "video_id": "video_6",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            10,
+            22
+          ]
+        ],
+        "query_used": "The white cup is next to the cereal box at the table.",
+        "query_seconds": 0.008291891999988366,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_6/107",
+            "video_id": "video_6",
+            "timestamp": 51.36,
+            "score": 0.17297600209712982
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_6/53",
+            "video_id": "video_6",
+            "timestamp": 25.44,
+            "score": 0.16799792647361755
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_6/41",
+            "video_id": "video_6",
+            "timestamp": 19.68,
+            "score": 0.15945230424404144
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_6/30",
+            "video_id": "video_6",
+            "timestamp": 14.4,
+            "score": 0.15700986981391907
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_6/6",
+            "video_id": "video_6",
+            "timestamp": 2.88,
+            "score": 0.15270894765853882
+          }
+        ],
+        "n_sampled_relevant": 25,
+        "n_relevant": 25,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.17297600209712982
+      },
+      {
+        "query_id": "v2-vi-008",
+        "query": "Người phụ nữ áo đỏ ngồi một mình tại bàn ăn sáng",
+        "video_id": "video_6",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            0,
+            20
+          ]
+        ],
+        "query_used": "The woman in red sat alone at the breakfast table.",
+        "query_seconds": 0.008504038999944896,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_6/117",
+            "video_id": "video_6",
+            "timestamp": 56.16,
+            "score": 0.14539121091365814
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_6/57",
+            "video_id": "video_6",
+            "timestamp": 27.36,
+            "score": 0.13855460286140442
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_6/105",
+            "video_id": "video_6",
+            "timestamp": 50.4,
+            "score": 0.13642889261245728
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_6/84",
+            "video_id": "video_6",
+            "timestamp": 40.32,
+            "score": 0.13089369237422943
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_6/44",
+            "video_id": "video_6",
+            "timestamp": 21.12,
+            "score": 0.129856675863266
+          }
+        ],
+        "n_sampled_relevant": 42,
+        "n_relevant": 42,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.14539121091365814
+      },
+      {
+        "query_id": "v2-vi-009",
+        "query": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát",
+        "video_id": "video_8",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            30,
+            40
+          ]
+        ],
+        "query_used": "The woman in red eats from the bowl.",
+        "query_seconds": 0.008708078999916324,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_8/70",
+            "video_id": "video_8",
+            "timestamp": 33.6,
+            "score": 0.11559835076332092
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_8/24",
+            "video_id": "video_8",
+            "timestamp": 11.52,
+            "score": 0.11408782005310059
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_8/5",
+            "video_id": "video_8",
+            "timestamp": 2.4,
+            "score": 0.10861947387456894
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_8/82",
+            "video_id": "video_8",
+            "timestamp": 39.36,
+            "score": 0.10852698981761932
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_8/50",
+            "video_id": "video_8",
+            "timestamp": 24.0,
+            "score": 0.10480233281850815
+          }
+        ],
+        "n_sampled_relevant": 21,
+        "n_relevant": 21,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.11559835076332092
+      },
+      {
+        "query_id": "v2-vi-010",
+        "query": "Người phụ nữ mặc áo đỏ nâng chiếc cốc lên uống ở cuối đoạn",
+        "video_id": "video_8",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            48,
+            54
+          ]
+        ],
+        "query_used": "The woman in the red shirt raised the cup to drink at the end of the sentence",
+        "query_seconds": 0.007985329000007368,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_8/24",
+            "video_id": "video_8",
+            "timestamp": 11.52,
+            "score": 0.11704686284065247
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_8/0",
+            "video_id": "video_8",
+            "timestamp": 0.0,
+            "score": 0.1083400622010231
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_8/106",
+            "video_id": "video_8",
+            "timestamp": 50.88,
+            "score": 0.10410814732313156
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_8/52",
+            "video_id": "video_8",
+            "timestamp": 24.96,
+            "score": 0.10255418717861176
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_8/67",
+            "video_id": "video_8",
+            "timestamp": 32.16,
+            "score": 0.0986228883266449
+          }
+        ],
+        "n_sampled_relevant": 13,
+        "n_relevant": 13,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.11704686284065247
+      },
+      {
+        "query_id": "v2-vi-011",
+        "query": "Hộp ngũ cốc Brave nằm ở phía trước bàn ăn",
+        "video_id": "video_8",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            2,
+            18
+          ]
+        ],
+        "query_used": "The Brave cereal box is in front of the table.",
+        "query_seconds": 0.007537893000062468,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_8/70",
+            "video_id": "video_8",
+            "timestamp": 33.6,
+            "score": 0.17225123941898346
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_8/82",
+            "video_id": "video_8",
+            "timestamp": 39.36,
+            "score": 0.16795110702514648
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_8/4",
+            "video_id": "video_8",
+            "timestamp": 1.92,
+            "score": 0.16122622787952423
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_8/59",
+            "video_id": "video_8",
+            "timestamp": 28.32,
+            "score": 0.15601135790348053
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_8/18",
+            "video_id": "video_8",
+            "timestamp": 8.64,
+            "score": 0.14472150802612305
+          }
+        ],
+        "n_sampled_relevant": 33,
+        "n_relevant": 33,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.2,
+        "top_score": 0.17225123941898346
+      },
+      {
+        "query_id": "v2-vi-012",
+        "query": "Trên bàn ăn có bát và hộp ngũ cốc trước mặt người áo đỏ",
+        "video_id": "video_8",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            18,
+            29
+          ]
+        ],
+        "query_used": "There's dishes on the table and cereal boxes in front of the red man.",
+        "query_seconds": 0.007214083999997456,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_8/10",
+            "video_id": "video_8",
+            "timestamp": 4.8,
+            "score": 0.1588553637266159
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_8/82",
+            "video_id": "video_8",
+            "timestamp": 39.36,
+            "score": 0.15303026139736176
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_8/70",
+            "video_id": "video_8",
+            "timestamp": 33.6,
+            "score": 0.14602607488632202
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_8/24",
+            "video_id": "video_8",
+            "timestamp": 11.52,
+            "score": 0.13930124044418335
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_8/52",
+            "video_id": "video_8",
+            "timestamp": 24.96,
+            "score": 0.13796523213386536
+          }
+        ],
+        "n_sampled_relevant": 23,
+        "n_relevant": 23,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.2,
+        "top_score": 0.1588553637266159
+      },
+      {
+        "query_id": "v2-vi-017",
+        "query": "Người phụ nữ áo màu be nghiêng ấm trắng để rót vào cốc",
+        "video_id": "video_16",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            3,
+            7
+          ]
+        ],
+        "query_used": "The woman in the color bergabe leans in white to pour into the cup",
+        "query_seconds": 0.007955881000043519,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_16/11",
+            "video_id": "video_16",
+            "timestamp": 5.28,
+            "score": 0.14845924079418182
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_16/38",
+            "video_id": "video_16",
+            "timestamp": 18.24,
+            "score": 0.13705050945281982
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_16/77",
+            "video_id": "video_16",
+            "timestamp": 36.96,
+            "score": 0.13466790318489075
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_16/51",
+            "video_id": "video_16",
+            "timestamp": 24.48,
+            "score": 0.1327146738767624
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_16/22",
+            "video_id": "video_16",
+            "timestamp": 10.56,
+            "score": 0.1303909569978714
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.14845924079418182
+      },
+      {
+        "query_id": "v2-vi-018",
+        "query": "Người phụ nữ áo màu be đọc tập giấy trong bữa sáng",
+        "video_id": "video_16",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            25,
+            44
+          ]
+        ],
+        "query_used": "The woman in the color beige reads the notebook during breakfast.",
+        "query_seconds": 0.008521885999925871,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_16/87",
+            "video_id": "video_16",
+            "timestamp": 41.76,
+            "score": 0.12969060242176056
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_16/21",
+            "video_id": "video_16",
+            "timestamp": 10.08,
+            "score": 0.12649154663085938
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_16/51",
+            "video_id": "video_16",
+            "timestamp": 24.48,
+            "score": 0.11798685044050217
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_16/124",
+            "video_id": "video_16",
+            "timestamp": 59.52,
+            "score": 0.1172388345003128
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_16/39",
+            "video_id": "video_16",
+            "timestamp": 18.72,
+            "score": 0.11475270241498947
+          }
+        ],
+        "n_sampled_relevant": 39,
+        "n_relevant": 39,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.12969060242176056
+      },
+      {
+        "query_id": "v2-vi-019",
+        "query": "Ấm điện màu trắng đặt trên bàn cạnh hộp ngũ cốc",
+        "video_id": "video_16",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            0,
+            12
+          ]
+        ],
+        "query_used": "White electric warm on the table next to the grain box",
+        "query_seconds": 0.007433725000055347,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_16/0",
+            "video_id": "video_16",
+            "timestamp": 0.0,
+            "score": 0.11174801737070084
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_16/96",
+            "video_id": "video_16",
+            "timestamp": 46.08,
+            "score": 0.10619361698627472
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_16/17",
+            "video_id": "video_16",
+            "timestamp": 8.16,
+            "score": 0.10619287192821503
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_16/74",
+            "video_id": "video_16",
+            "timestamp": 35.52,
+            "score": 0.10594163835048676
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_16/41",
+            "video_id": "video_16",
+            "timestamp": 19.68,
+            "score": 0.10578589141368866
+          }
+        ],
+        "n_sampled_relevant": 25,
+        "n_relevant": 25,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.11174801737070084
+      },
+      {
+        "query_id": "v2-vi-020",
+        "query": "Người phụ nữ mặc áo be vừa xem tài liệu vừa ngồi ở bàn ăn",
+        "video_id": "video_16",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            45,
+            62
+          ]
+        ],
+        "query_used": "The woman in the beige while watching the material sat at the table",
+        "query_seconds": 0.007831589000034,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_16/92",
+            "video_id": "video_16",
+            "timestamp": 44.16,
+            "score": 0.14968277513980865
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_16/78",
+            "video_id": "video_16",
+            "timestamp": 37.44,
+            "score": 0.14837905764579773
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_16/104",
+            "video_id": "video_16",
+            "timestamp": 49.92,
+            "score": 0.14762231707572937
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_16/21",
+            "video_id": "video_16",
+            "timestamp": 10.08,
+            "score": 0.14664842188358307
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_16/33",
+            "video_id": "video_16",
+            "timestamp": 15.84,
+            "score": 0.14603109657764435
+          }
+        ],
+        "n_sampled_relevant": 36,
+        "n_relevant": 36,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.14968277513980865
+      },
+      {
+        "query_id": "v2-vi-021",
+        "query": "Người phụ nữ áo be nhấc ấm trắng trên bàn ăn",
+        "video_id": "video_18",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            4,
+            7
+          ]
+        ],
+        "query_used": "The woman in the bead lifts white warm on the table",
+        "query_seconds": 0.007534601999964252,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_18/17",
+            "video_id": "video_18",
+            "timestamp": 8.16,
+            "score": 0.10172703117132187
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_18/4",
+            "video_id": "video_18",
+            "timestamp": 1.92,
+            "score": 0.09530974179506302
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_18/72",
+            "video_id": "video_18",
+            "timestamp": 34.56,
+            "score": 0.0942462682723999
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_18/52",
+            "video_id": "video_18",
+            "timestamp": 24.96,
+            "score": 0.09318079054355621
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_18/34",
+            "video_id": "video_18",
+            "timestamp": 16.32,
+            "score": 0.09200206398963928
+          }
+        ],
+        "n_sampled_relevant": 6,
+        "n_relevant": 6,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.10172703117132187
+      },
+      {
+        "query_id": "v2-vi-022",
+        "query": "Người phụ nữ áo be cầm hộp ngũ cốc trong lúc chuẩn bị bữa sáng",
+        "video_id": "video_18",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            9,
+            12
+          ]
+        ],
+        "query_used": "The woman in the berry box holding her cereal while she's preparing her breakfast.",
+        "query_seconds": 0.007467038999948272,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_18/17",
+            "video_id": "video_18",
+            "timestamp": 8.16,
+            "score": 0.16080594062805176
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_18/62",
+            "video_id": "video_18",
+            "timestamp": 29.76,
+            "score": 0.1489502638578415
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_18/51",
+            "video_id": "video_18",
+            "timestamp": 24.48,
+            "score": 0.14201050996780396
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_18/31",
+            "video_id": "video_18",
+            "timestamp": 14.88,
+            "score": 0.13679979741573334
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_18/77",
+            "video_id": "video_18",
+            "timestamp": 36.96,
+            "score": 0.12846921384334564
+          }
+        ],
+        "n_sampled_relevant": 6,
+        "n_relevant": 6,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.16080594062805176
+      },
+      {
+        "query_id": "v2-vi-023",
+        "query": "Người phụ nữ áo be đưa cốc đồ uống lên miệng",
+        "video_id": "video_18",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            28,
+            32
+          ]
+        ],
+        "query_used": "The woman in a beagle put her cup to her mouth.",
+        "query_seconds": 0.0073503630000004705,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_18/10",
+            "video_id": "video_18",
+            "timestamp": 4.8,
+            "score": 0.11811187863349915
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_18/50",
+            "video_id": "video_18",
+            "timestamp": 24.0,
+            "score": 0.11615011096000671
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_18/30",
+            "video_id": "video_18",
+            "timestamp": 14.4,
+            "score": 0.11543052643537521
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_18/63",
+            "video_id": "video_18",
+            "timestamp": 30.24,
+            "score": 0.10628388822078705
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_18/77",
+            "video_id": "video_18",
+            "timestamp": 36.96,
+            "score": 0.07772593200206757
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.25,
+        "top_score": 0.11811187863349915
+      },
+      {
+        "query_id": "v2-vi-024",
+        "query": "Trên bàn của người áo be có ấm trắng và hộp ngũ cốc",
+        "video_id": "video_18",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            0,
+            14
+          ]
+        ],
+        "query_used": "On the man's table was white warm and cereal boxes",
+        "query_seconds": 0.007230142999901545,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_18/17",
+            "video_id": "video_18",
+            "timestamp": 8.16,
+            "score": 0.1833486407995224
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_18/31",
+            "video_id": "video_18",
+            "timestamp": 14.88,
+            "score": 0.16402322053909302
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_18/6",
+            "video_id": "video_18",
+            "timestamp": 2.88,
+            "score": 0.16350194811820984
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_18/63",
+            "video_id": "video_18",
+            "timestamp": 30.24,
+            "score": 0.16344326734542847
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_18/51",
+            "video_id": "video_18",
+            "timestamp": 24.48,
+            "score": 0.15879711508750916
+          }
+        ],
+        "n_sampled_relevant": 30,
+        "n_relevant": 30,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.1833486407995224
+      },
+      {
+        "query_id": "v2-vi-033",
+        "query": "Người đàn ông áo sơ mi kẻ đỏ ăn bằng thìa tại bàn",
+        "video_id": "video_26",
+        "group_id": "person_f",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            29,
+            41
+          ]
+        ],
+        "query_used": "The man in the shirt the red one eats spoons at the table.",
+        "query_seconds": 0.008267940999985512,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_26/52",
+            "video_id": "video_26",
+            "timestamp": 24.96,
+            "score": 0.1529381275177002
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_26/71",
+            "video_id": "video_26",
+            "timestamp": 34.08,
+            "score": 0.1450701653957367
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_26/90",
+            "video_id": "video_26",
+            "timestamp": 43.2,
+            "score": 0.13993236422538757
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_26/138",
+            "video_id": "video_26",
+            "timestamp": 66.24,
+            "score": 0.12956437468528748
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_26/41",
+            "video_id": "video_26",
+            "timestamp": 19.68,
+            "score": 0.12788061797618866
+          }
+        ],
+        "n_sampled_relevant": 25,
+        "n_relevant": 25,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.1529381275177002
+      },
+      {
+        "query_id": "v2-vi-034",
+        "query": "Người đàn ông áo kẻ đỏ nhận chiếc bát tại bàn ăn",
+        "video_id": "video_26",
+        "group_id": "person_f",
+        "split": "dev",
+        "category": "short_event",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            18,
+            23
+          ]
+        ],
+        "query_used": "The red man received the bowl at the table.",
+        "query_seconds": 0.007560962999946241,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_26/69",
+            "video_id": "video_26",
+            "timestamp": 33.12,
+            "score": 0.14421319961547852
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_26/48",
+            "video_id": "video_26",
+            "timestamp": 23.04,
+            "score": 0.1399051696062088
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_26/82",
+            "video_id": "video_26",
+            "timestamp": 39.36,
+            "score": 0.13983070850372314
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_26/93",
+            "video_id": "video_26",
+            "timestamp": 44.64,
+            "score": 0.13486924767494202
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_26/32",
+            "video_id": "video_26",
+            "timestamp": 15.36,
+            "score": 0.12213660776615143
+          }
+        ],
+        "n_sampled_relevant": 10,
+        "n_relevant": 10,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.14421319961547852
+      },
+      {
+        "query_id": "v2-vi-035",
+        "query": "Chiếc cốc màu xanh lá đặt cạnh bát ăn của người áo kẻ đỏ",
+        "video_id": "video_26",
+        "group_id": "person_f",
+        "split": "dev",
+        "category": "color",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            49,
+            54
+          ]
+        ],
+        "query_used": "The green cup is next to the red man's dish.",
+        "query_seconds": 0.007322555999962788,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_26/93",
+            "video_id": "video_26",
+            "timestamp": 44.64,
+            "score": 0.13991761207580566
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_26/69",
+            "video_id": "video_26",
+            "timestamp": 33.12,
+            "score": 0.13922496140003204
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_26/30",
+            "video_id": "video_26",
+            "timestamp": 14.4,
+            "score": 0.13652290403842926
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_26/145",
+            "video_id": "video_26",
+            "timestamp": 69.6,
+            "score": 0.13437362015247345
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_26/82",
+            "video_id": "video_26",
+            "timestamp": 39.36,
+            "score": 0.13307420909404755
+          }
+        ],
+        "n_sampled_relevant": 10,
+        "n_relevant": 10,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.13991761207580566
+      },
+      {
+        "query_id": "v2-vi-036",
+        "query": "Đĩa trái cây đặt trước người đàn ông mặc áo kẻ đỏ",
+        "video_id": "video_26",
+        "group_id": "person_f",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            0,
+            15
+          ]
+        ],
+        "query_used": "The fruit plate set before the red man in the red man's shirt",
+        "query_seconds": 0.007066071000053853,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_26/43",
+            "video_id": "video_26",
+            "timestamp": 20.64,
+            "score": 0.14723047614097595
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_26/69",
+            "video_id": "video_26",
+            "timestamp": 33.12,
+            "score": 0.1447717696428299
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_26/97",
+            "video_id": "video_26",
+            "timestamp": 46.56,
+            "score": 0.1425037384033203
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_26/83",
+            "video_id": "video_26",
+            "timestamp": 39.84,
+            "score": 0.14014169573783875
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_26/58",
+            "video_id": "video_26",
+            "timestamp": 27.84,
+            "score": 0.14007490873336792
+          }
+        ],
+        "n_sampled_relevant": 32,
+        "n_relevant": 32,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.14723047614097595
+      },
+      {
+        "query_id": "v2-vi-037",
+        "query": "Người phụ nữ mặc áo khoác xám được người khác mang thức ăn đến",
+        "video_id": "video_28",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            6,
+            11
+          ]
+        ],
+        "query_used": "The woman in the gray coat was brought food.",
+        "query_seconds": 0.008077595000031579,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_28/101",
+            "video_id": "video_28",
+            "timestamp": 48.48,
+            "score": 0.10438165068626404
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_28/125",
+            "video_id": "video_28",
+            "timestamp": 60.0,
+            "score": 0.1006399542093277
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_28/80",
+            "video_id": "video_28",
+            "timestamp": 38.4,
+            "score": 0.09749196469783783
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_28/18",
+            "video_id": "video_28",
+            "timestamp": 8.64,
+            "score": 0.09426166117191315
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_28/186",
+            "video_id": "video_28",
+            "timestamp": 89.28,
+            "score": 0.09346690773963928
+          }
+        ],
+        "n_sampled_relevant": 10,
+        "n_relevant": 10,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.25,
+        "top_score": 0.10438165068626404
+      },
+      {
+        "query_id": "v2-vi-038",
+        "query": "Người mặc áo khoác xám ngồi trước chiếc bát cạnh đĩa hoa quả",
+        "video_id": "video_28",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            54,
+            60
+          ]
+        ],
+        "query_used": "The one in the gray jacket sitting in front of the bowl next to the fruit plate.",
+        "query_seconds": 0.008114225999975133,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_28/101",
+            "video_id": "video_28",
+            "timestamp": 48.48,
+            "score": 0.18144427239894867
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_28/82",
+            "video_id": "video_28",
+            "timestamp": 39.36,
+            "score": 0.17319202423095703
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_28/121",
+            "video_id": "video_28",
+            "timestamp": 58.08,
+            "score": 0.17115508019924164
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_28/68",
+            "video_id": "video_28",
+            "timestamp": 32.64,
+            "score": 0.16869482398033142
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_28/138",
+            "video_id": "video_28",
+            "timestamp": 66.24,
+            "score": 0.16654644906520844
+          }
+        ],
+        "n_sampled_relevant": 12,
+        "n_relevant": 12,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.18144427239894867
+      },
+      {
+        "query_id": "v2-vi-039",
+        "query": "Người phụ nữ áo khoác xám uống từ chai nhỏ",
+        "video_id": "video_28",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            95,
+            107
+          ]
+        ],
+        "query_used": "The woman in the gray coat drank from the small bottle.",
+        "query_seconds": 0.008483030999968832,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_28/192",
+            "video_id": "video_28",
+            "timestamp": 92.16,
+            "score": 0.10323795676231384
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_28/205",
+            "video_id": "video_28",
+            "timestamp": 98.4,
+            "score": 0.09777554869651794
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_28/223",
+            "video_id": "video_28",
+            "timestamp": 107.04,
+            "score": 0.09144632518291473
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_28/101",
+            "video_id": "video_28",
+            "timestamp": 48.48,
+            "score": 0.08524175733327866
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_28/80",
+            "video_id": "video_28",
+            "timestamp": 38.4,
+            "score": 0.0833575576543808
+          }
+        ],
+        "n_sampled_relevant": 25,
+        "n_relevant": 25,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.10323795676231384
+      },
+      {
+        "query_id": "v2-vi-040",
+        "query": "Đĩa trái cây nằm cạnh người phụ nữ mặc áo khoác xám",
+        "video_id": "video_28",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            13,
+            27
+          ]
+        ],
+        "query_used": "The fruit plate lies next to the woman in the gray jacket.",
+        "query_seconds": 0.007707118999974227,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_28/101",
+            "video_id": "video_28",
+            "timestamp": 48.48,
+            "score": 0.1443052887916565
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_28/64",
+            "video_id": "video_28",
+            "timestamp": 30.72,
+            "score": 0.14173266291618347
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_28/35",
+            "video_id": "video_28",
+            "timestamp": 16.8,
+            "score": 0.13929632306098938
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_28/46",
+            "video_id": "video_28",
+            "timestamp": 22.08,
+            "score": 0.13764894008636475
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_28/18",
+            "video_id": "video_28",
+            "timestamp": 8.64,
+            "score": 0.1373768299818039
+          }
+        ],
+        "n_sampled_relevant": 29,
+        "n_relevant": 29,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.1443052887916565
+      },
+      {
+        "query_id": "v2-vi-041",
+        "query": "Người phụ nữ áo khoác xám uống nước từ cốc xanh lá",
+        "video_id": "video_30",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            14,
+            18
+          ]
+        ],
+        "query_used": "The woman in gray coat drinks water from the green cup.",
+        "query_seconds": 0.008637533999944935,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_30/94",
+            "video_id": "video_30",
+            "timestamp": 45.12,
+            "score": 0.11782234907150269
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_30/34",
+            "video_id": "video_30",
+            "timestamp": 16.32,
+            "score": 0.10901127010583878
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_30/113",
+            "video_id": "video_30",
+            "timestamp": 54.24,
+            "score": 0.10050006955862045
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_30/48",
+            "video_id": "video_30",
+            "timestamp": 23.04,
+            "score": 0.09710623323917389
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_30/132",
+            "video_id": "video_30",
+            "timestamp": 63.36,
+            "score": 0.09344028681516647
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.11782234907150269
+      },
+      {
+        "query_id": "v2-vi-042",
+        "query": "Chiếc cốc xanh lá ở cạnh đĩa hoa quả của người áo khoác xám",
+        "video_id": "video_30",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "color",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            45,
+            49
+          ]
+        ],
+        "query_used": "The green cup is next to the gray jacket's fruit plate.",
+        "query_seconds": 0.008095255000057477,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_30/95",
+            "video_id": "video_30",
+            "timestamp": 45.6,
+            "score": 0.1798289567232132
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_30/113",
+            "video_id": "video_30",
+            "timestamp": 54.24,
+            "score": 0.17821058630943298
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_30/34",
+            "video_id": "video_30",
+            "timestamp": 16.32,
+            "score": 0.17017072439193726
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_30/48",
+            "video_id": "video_30",
+            "timestamp": 23.04,
+            "score": 0.16555176675319672
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_30/136",
+            "video_id": "video_30",
+            "timestamp": 65.28,
+            "score": 0.16290035843849182
+          }
+        ],
+        "n_sampled_relevant": 9,
+        "n_relevant": 9,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.1798289567232132
+      },
+      {
+        "query_id": "v2-vi-043",
+        "query": "Người phụ nữ áo khoác xám cắn quả táo màu đỏ",
+        "video_id": "video_30",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            56,
+            64
+          ]
+        ],
+        "query_used": "The woman in the gray jacket bit the red apple.",
+        "query_seconds": 0.007504729999936899,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_30/124",
+            "video_id": "video_30",
+            "timestamp": 59.52,
+            "score": 0.11701942980289459
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_30/14",
+            "video_id": "video_30",
+            "timestamp": 6.72,
+            "score": 0.09978573024272919
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_30/110",
+            "video_id": "video_30",
+            "timestamp": 52.8,
+            "score": 0.09935374557971954
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_30/135",
+            "video_id": "video_30",
+            "timestamp": 64.8,
+            "score": 0.09770987927913666
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_30/34",
+            "video_id": "video_30",
+            "timestamp": 16.32,
+            "score": 0.0963030606508255
+          }
+        ],
+        "n_sampled_relevant": 17,
+        "n_relevant": 17,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.11701942980289459
+      },
+      {
+        "query_id": "v2-vi-044",
+        "query": "Người phụ nữ mặc áo khoác xám ăn từ chiếc bát",
+        "video_id": "video_30",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            30,
+            43
+          ]
+        ],
+        "query_used": "The woman in the gray jacket ate from the bowl.",
+        "query_seconds": 0.0069814949999909,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_30/74",
+            "video_id": "video_30",
+            "timestamp": 35.52,
+            "score": 0.11689712852239609
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_30/58",
+            "video_id": "video_30",
+            "timestamp": 27.84,
+            "score": 0.11350201070308685
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_30/14",
+            "video_id": "video_30",
+            "timestamp": 6.72,
+            "score": 0.10552464425563812
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_30/110",
+            "video_id": "video_30",
+            "timestamp": 52.8,
+            "score": 0.10347139090299606
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_30/47",
+            "video_id": "video_30",
+            "timestamp": 22.56,
+            "score": 0.1017092615365982
+          }
+        ],
+        "n_sampled_relevant": 27,
+        "n_relevant": 27,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.11689712852239609
+      },
+      {
+        "query_id": "v2-vi-045",
+        "query": "Người phụ nữ tóc sẫm áo xám cầm thức ăn ở bàn",
+        "video_id": "video_33",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            23,
+            41
+          ]
+        ],
+        "query_used": "The dark-haired woman with the food at the table.",
+        "query_seconds": 0.008439782999971612,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_33/46",
+            "video_id": "video_33",
+            "timestamp": 22.08,
+            "score": 0.14033351838588715
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_33/227",
+            "video_id": "video_33",
+            "timestamp": 108.96,
+            "score": 0.13867363333702087
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_33/101",
+            "video_id": "video_33",
+            "timestamp": 48.48,
+            "score": 0.13867250084877014
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_33/68",
+            "video_id": "video_33",
+            "timestamp": 32.64,
+            "score": 0.1375041902065277
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_33/87",
+            "video_id": "video_33",
+            "timestamp": 41.76,
+            "score": 0.13742780685424805
+          }
+        ],
+        "n_sampled_relevant": 38,
+        "n_relevant": 38,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.25,
+        "top_score": 0.14033351838588715
+      },
+      {
+        "query_id": "v2-vi-046",
+        "query": "Người khác đứng cạnh người phụ nữ tóc sẫm đang ngồi ăn",
+        "video_id": "video_33",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            79,
+            91
+          ]
+        ],
+        "query_used": "Others stand next to the dark-haired woman who's eating.",
+        "query_seconds": 0.007522135000044727,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_33/178",
+            "video_id": "video_33",
+            "timestamp": 85.44,
+            "score": 0.15213124454021454
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_33/235",
+            "video_id": "video_33",
+            "timestamp": 112.8,
+            "score": 0.14690062403678894
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_33/249",
+            "video_id": "video_33",
+            "timestamp": 119.52,
+            "score": 0.14340578019618988
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_33/45",
+            "video_id": "video_33",
+            "timestamp": 21.6,
+            "score": 0.14300422370433807
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_33/3",
+            "video_id": "video_33",
+            "timestamp": 1.44,
+            "score": 0.1399974822998047
+          }
+        ],
+        "n_sampled_relevant": 25,
+        "n_relevant": 25,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.15213124454021454
+      },
+      {
+        "query_id": "v2-vi-047",
+        "query": "Người phụ nữ tóc sẫm áo xám ăn tại bàn có trái cây",
+        "video_id": "video_33",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            94,
+            100
+          ]
+        ],
+        "query_used": "The dark-haired woman in gray eats fruit at the table.",
+        "query_seconds": 0.009949338999945212,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_33/229",
+            "video_id": "video_33",
+            "timestamp": 109.92,
+            "score": 0.1642492711544037
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_33/206",
+            "video_id": "video_33",
+            "timestamp": 98.88,
+            "score": 0.16256596148014069
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_33/79",
+            "video_id": "video_33",
+            "timestamp": 37.92,
+            "score": 0.16082912683486938
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_33/52",
+            "video_id": "video_33",
+            "timestamp": 24.96,
+            "score": 0.16058802604675293
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_33/27",
+            "video_id": "video_33",
+            "timestamp": 12.96,
+            "score": 0.15909379720687866
+          }
+        ],
+        "n_sampled_relevant": 13,
+        "n_relevant": 13,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.1642492711544037
+      },
+      {
+        "query_id": "v2-vi-048",
+        "query": "Một người đứng bên phải bàn ăn của người phụ nữ tóc sẫm",
+        "video_id": "video_33",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            111,
+            117
+          ]
+        ],
+        "query_used": "A man standing on the right table of a dark-haired woman.",
+        "query_seconds": 0.008360442000025614,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_33/249",
+            "video_id": "video_33",
+            "timestamp": 119.52,
+            "score": 0.14765414595603943
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_33/39",
+            "video_id": "video_33",
+            "timestamp": 18.72,
+            "score": 0.14141348004341125
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_33/234",
+            "video_id": "video_33",
+            "timestamp": 112.32,
+            "score": 0.13679079711437225
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_33/178",
+            "video_id": "video_33",
+            "timestamp": 85.44,
+            "score": 0.13255730271339417
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_33/5",
+            "video_id": "video_33",
+            "timestamp": 2.4,
+            "score": 0.13198497891426086
+          }
+        ],
+        "n_sampled_relevant": 12,
+        "n_relevant": 12,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.14765414595603943
+      },
+      {
+        "query_id": "v2-vi-049",
+        "query": "Người phụ nữ tóc sẫm áo xám uống từ cốc xanh lá",
+        "video_id": "video_35",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            26,
+            31
+          ]
+        ],
+        "query_used": "The dark-haired woman in gray drinks from the green cup.",
+        "query_seconds": 0.007882351999910497,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_35/61",
+            "video_id": "video_35",
+            "timestamp": 29.28,
+            "score": 0.15007305145263672
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_35/124",
+            "video_id": "video_35",
+            "timestamp": 59.52,
+            "score": 0.13543155789375305
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_35/107",
+            "video_id": "video_35",
+            "timestamp": 51.36,
+            "score": 0.13518983125686646
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_35/73",
+            "video_id": "video_35",
+            "timestamp": 35.04,
+            "score": 0.12839898467063904
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_35/34",
+            "video_id": "video_35",
+            "timestamp": 16.32,
+            "score": 0.12611711025238037
+          }
+        ],
+        "n_sampled_relevant": 10,
+        "n_relevant": 10,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.15007305145263672
+      },
+      {
+        "query_id": "v2-vi-050",
+        "query": "Người phụ nữ tóc sẫm áo xám ăn từ chiếc bát",
+        "video_id": "video_35",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            13,
+            25
+          ]
+        ],
+        "query_used": "The dark-haired woman was eating from the bowl.",
+        "query_seconds": 0.008233683999947061,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_35/74",
+            "video_id": "video_35",
+            "timestamp": 35.52,
+            "score": 0.16216199100017548
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_35/54",
+            "video_id": "video_35",
+            "timestamp": 25.92,
+            "score": 0.16205009818077087
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_35/42",
+            "video_id": "video_35",
+            "timestamp": 20.16,
+            "score": 0.15971320867538452
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_35/30",
+            "video_id": "video_35",
+            "timestamp": 14.4,
+            "score": 0.14914977550506592
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_35/86",
+            "video_id": "video_35",
+            "timestamp": 41.28,
+            "score": 0.14605575799942017
+          }
+        ],
+        "n_sampled_relevant": 25,
+        "n_relevant": 25,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.16216199100017548
+      },
+      {
+        "query_id": "v2-vi-051",
+        "query": "Người phụ nữ tóc sẫm áo xám quay sang phải và giơ tay",
+        "video_id": "video_35",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            40,
+            45
+          ]
+        ],
+        "query_used": "The dark-haired woman turned right and raised her hand",
+        "query_seconds": 0.00829260599994086,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_35/89",
+            "video_id": "video_35",
+            "timestamp": 42.72,
+            "score": 0.07391326874494553
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_35/13",
+            "video_id": "video_35",
+            "timestamp": 6.24,
+            "score": 0.06712694466114044
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_35/50",
+            "video_id": "video_35",
+            "timestamp": 24.0,
+            "score": 0.06671328097581863
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_35/139",
+            "video_id": "video_35",
+            "timestamp": 66.72,
+            "score": 0.0636080950498581
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_35/24",
+            "video_id": "video_35",
+            "timestamp": 11.52,
+            "score": 0.0624401718378067
+          }
+        ],
+        "n_sampled_relevant": 10,
+        "n_relevant": 10,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.07391326874494553
+      },
+      {
+        "query_id": "v2-vi-052",
+        "query": "Người phụ nữ áo xám cầm cốc xanh lá lần nữa",
+        "video_id": "video_35",
+        "group_id": "person_h",
+        "split": "dev",
+        "category": "color",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            45,
+            49
+          ]
+        ],
+        "query_used": "The woman in the gray with the green cup again.",
+        "query_seconds": 0.008300223999981426,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_35/61",
+            "video_id": "video_35",
+            "timestamp": 29.28,
+            "score": 0.1454240083694458
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_35/129",
+            "video_id": "video_35",
+            "timestamp": 61.92,
+            "score": 0.13782259821891785
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_35/33",
+            "video_id": "video_35",
+            "timestamp": 15.84,
+            "score": 0.13548409938812256
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_35/115",
+            "video_id": "video_35",
+            "timestamp": 55.2,
+            "score": 0.13236233592033386
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_35/96",
+            "video_id": "video_35",
+            "timestamp": 46.08,
+            "score": 0.13150663673877716
+          }
+        ],
+        "n_sampled_relevant": 9,
+        "n_relevant": 9,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.2,
+        "top_score": 0.1454240083694458
+      },
+      {
+        "query_id": "v2-vi-053",
+        "query": "Người phụ nữ áo hồng nhạt ăn từ chiếc đĩa",
+        "video_id": "video_38",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            19,
+            24
+          ]
+        ],
+        "query_used": "The pale pink woman from the plate",
+        "query_seconds": 0.007946567999965737,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_38/114",
+            "video_id": "video_38",
+            "timestamp": 54.72,
+            "score": 0.12369909882545471
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_38/24",
+            "video_id": "video_38",
+            "timestamp": 11.52,
+            "score": 0.12100788950920105
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_38/35",
+            "video_id": "video_38",
+            "timestamp": 16.8,
+            "score": 0.1191718727350235
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_38/101",
+            "video_id": "video_38",
+            "timestamp": 48.48,
+            "score": 0.11685268580913544
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_38/5",
+            "video_id": "video_38",
+            "timestamp": 2.4,
+            "score": 0.11414022743701935
+          }
+        ],
+        "n_sampled_relevant": 10,
+        "n_relevant": 10,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.12369909882545471
+      },
+      {
+        "query_id": "v2-vi-054",
+        "query": "Một phụ nữ khác đi vào phía bên phải bàn ăn của người áo hồng",
+        "video_id": "video_38",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            11,
+            15
+          ]
+        ],
+        "query_used": "Another woman came to the right of the pink man's table.",
+        "query_seconds": 0.00823425499993391,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_38/122",
+            "video_id": "video_38",
+            "timestamp": 58.56,
+            "score": 0.12594115734100342
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_38/67",
+            "video_id": "video_38",
+            "timestamp": 32.16,
+            "score": 0.12587586045265198
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_38/95",
+            "video_id": "video_38",
+            "timestamp": 45.6,
+            "score": 0.12206073105335236
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_38/2",
+            "video_id": "video_38",
+            "timestamp": 0.96,
+            "score": 0.12055423855781555
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_38/34",
+            "video_id": "video_38",
+            "timestamp": 16.32,
+            "score": 0.11835862696170807
+          }
+        ],
+        "n_sampled_relevant": 9,
+        "n_relevant": 9,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.12594115734100342
+      },
+      {
+        "query_id": "v2-vi-055",
+        "query": "Người đứng cạnh mang đồ ăn đến cho người phụ nữ áo hồng",
+        "video_id": "video_38",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "short_event",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            32,
+            36
+          ]
+        ],
+        "query_used": "The next person brings the woman some food in pink.",
+        "query_seconds": 0.007793343000003006,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_38/67",
+            "video_id": "video_38",
+            "timestamp": 32.16,
+            "score": 0.1360703408718109
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_38/122",
+            "video_id": "video_38",
+            "timestamp": 58.56,
+            "score": 0.1357334405183792
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_38/97",
+            "video_id": "video_38",
+            "timestamp": 46.56,
+            "score": 0.12870223820209503
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_38/21",
+            "video_id": "video_38",
+            "timestamp": 10.08,
+            "score": 0.12702825665473938
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_38/33",
+            "video_id": "video_38",
+            "timestamp": 15.84,
+            "score": 0.12616783380508423
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.1360703408718109
+      },
+      {
+        "query_id": "v2-vi-056",
+        "query": "Người đứng bên phải đưa thêm đĩa cho người ngồi áo hồng",
+        "video_id": "video_38",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            45,
+            50
+          ]
+        ],
+        "query_used": "The person on the right gives the plate to the man in the pink shirt.",
+        "query_seconds": 0.00809086300000672,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_38/131",
+            "video_id": "video_38",
+            "timestamp": 62.88,
+            "score": 0.15156137943267822
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_38/97",
+            "video_id": "video_38",
+            "timestamp": 46.56,
+            "score": 0.15082326531410217
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_38/33",
+            "video_id": "video_38",
+            "timestamp": 15.84,
+            "score": 0.14955171942710876
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_38/3",
+            "video_id": "video_38",
+            "timestamp": 1.44,
+            "score": 0.14820469915866852
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_38/119",
+            "video_id": "video_38",
+            "timestamp": 57.12,
+            "score": 0.1453225016593933
+          }
+        ],
+        "n_sampled_relevant": 11,
+        "n_relevant": 11,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.15156137943267822
+      },
+      {
+        "query_id": "v2-vi-057",
+        "query": "Người phụ nữ áo hồng nhạt uống từ cốc xanh lá",
+        "video_id": "video_40",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            20,
+            24
+          ]
+        ],
+        "query_used": "The light pink woman drinks from the green cup.",
+        "query_seconds": 0.008265791999974681,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_40/45",
+            "video_id": "video_40",
+            "timestamp": 21.6,
+            "score": 0.13967043161392212
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_40/86",
+            "video_id": "video_40",
+            "timestamp": 41.28,
+            "score": 0.13502287864685059
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_40/110",
+            "video_id": "video_40",
+            "timestamp": 52.8,
+            "score": 0.13242465257644653
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_40/64",
+            "video_id": "video_40",
+            "timestamp": 30.72,
+            "score": 0.13128559291362762
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_40/98",
+            "video_id": "video_40",
+            "timestamp": 47.04,
+            "score": 0.12353106588125229
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.13967043161392212
+      },
+      {
+        "query_id": "v2-vi-058",
+        "query": "Người phụ nữ áo hồng nhạt ăn tại bàn trước khi có người tới",
+        "video_id": "video_40",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            15,
+            20
+          ]
+        ],
+        "query_used": "The pale pink woman ate at the table before someone came.",
+        "query_seconds": 0.00800164899999345,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_40/34",
+            "video_id": "video_40",
+            "timestamp": 16.32,
+            "score": 0.1416827142238617
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_40/76",
+            "video_id": "video_40",
+            "timestamp": 36.48,
+            "score": 0.14117097854614258
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_40/56",
+            "video_id": "video_40",
+            "timestamp": 26.88,
+            "score": 0.14017894864082336
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_40/98",
+            "video_id": "video_40",
+            "timestamp": 47.04,
+            "score": 0.13580960035324097
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_40/23",
+            "video_id": "video_40",
+            "timestamp": 11.04,
+            "score": 0.1310468465089798
+          }
+        ],
+        "n_sampled_relevant": 10,
+        "n_relevant": 10,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.1416827142238617
+      },
+      {
+        "query_id": "v2-vi-059",
+        "query": "Một người bước đến cạnh người phụ nữ áo hồng nhạt",
+        "video_id": "video_40",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "context",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            37,
+            41
+          ]
+        ],
+        "query_used": "A man walks up to a pale pink woman.",
+        "query_seconds": 0.007674876999999469,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_40/127",
+            "video_id": "video_40",
+            "timestamp": 60.96,
+            "score": 0.09929865598678589
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_40/116",
+            "video_id": "video_40",
+            "timestamp": 55.68,
+            "score": 0.09444472193717957
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_40/12",
+            "video_id": "video_40",
+            "timestamp": 5.76,
+            "score": 0.09310910105705261
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_40/90",
+            "video_id": "video_40",
+            "timestamp": 43.2,
+            "score": 0.09023713320493698
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_40/1",
+            "video_id": "video_40",
+            "timestamp": 0.48,
+            "score": 0.08983136713504791
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.09929865598678589
+      },
+      {
+        "query_id": "v2-vi-060",
+        "query": "Người đứng cạnh thu dọn đĩa trên bàn của người áo hồng",
+        "video_id": "video_40",
+        "group_id": "person_i",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            41,
+            48
+          ]
+        ],
+        "query_used": "The one standing next to collect dishes on the pink man's table",
+        "query_seconds": 0.008344174999933784,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_40/80",
+            "video_id": "video_40",
+            "timestamp": 38.4,
+            "score": 0.15088516473770142
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_40/23",
+            "video_id": "video_40",
+            "timestamp": 11.04,
+            "score": 0.14936208724975586
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_40/98",
+            "video_id": "video_40",
+            "timestamp": 47.04,
+            "score": 0.1408853828907013
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_40/34",
+            "video_id": "video_40",
+            "timestamp": 16.32,
+            "score": 0.13957220315933228
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_40/116",
+            "video_id": "video_40",
+            "timestamp": 55.68,
+            "score": 0.13790854811668396
+          }
+        ],
+        "n_sampled_relevant": 14,
+        "n_relevant": 14,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.15088516473770142
+      },
+      {
+        "query_id": "v2-vi-065",
+        "query": "Người phụ nữ áo đỏ viết lên tờ giấy ở bàn làm việc",
+        "video_id": "video_48",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            8,
+            17
+          ]
+        ],
+        "query_used": "The woman in red wrote on the paper at the desk.",
+        "query_seconds": 0.008387097999957405,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_48/16",
+            "video_id": "video_48",
+            "timestamp": 7.68,
+            "score": 0.1490648090839386
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_48/35",
+            "video_id": "video_48",
+            "timestamp": 16.8,
+            "score": 0.14170080423355103
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_48/55",
+            "video_id": "video_48",
+            "timestamp": 26.4,
+            "score": 0.13995684683322906
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_48/4",
+            "video_id": "video_48",
+            "timestamp": 1.92,
+            "score": 0.13604705035686493
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_48/25",
+            "video_id": "video_48",
+            "timestamp": 12.0,
+            "score": 0.14765478670597076
+          }
+        ],
+        "n_sampled_relevant": 19,
+        "n_relevant": 19,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.1490648090839386
+      },
+      {
+        "query_id": "v2-vi-066",
+        "query": "Người phụ nữ áo đỏ gõ bàn phím máy tính xách tay",
+        "video_id": "video_48",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            22,
+            26
+          ]
+        ],
+        "query_used": "The woman in red knocked on the laptop keyboard",
+        "query_seconds": 0.008906887000080133,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_48/8",
+            "video_id": "video_48",
+            "timestamp": 3.84,
+            "score": 0.13567517697811127
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_48/51",
+            "video_id": "video_48",
+            "timestamp": 24.48,
+            "score": 0.13526387512683868
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_48/62",
+            "video_id": "video_48",
+            "timestamp": 29.76,
+            "score": 0.12587334215641022
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_48/19",
+            "video_id": "video_48",
+            "timestamp": 9.12,
+            "score": 0.11617383360862732
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_48/36",
+            "video_id": "video_48",
+            "timestamp": 17.28,
+            "score": 0.11410237103700638
+          }
+        ],
+        "n_sampled_relevant": 9,
+        "n_relevant": 9,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.13567517697811127
+      },
+      {
+        "query_id": "v2-vi-067",
+        "query": "Người phụ nữ áo đỏ cầm cốc xanh lá tại bàn làm việc",
+        "video_id": "video_48",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "color",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            19,
+            21
+          ]
+        ],
+        "query_used": "The woman in red with the green cup at her desk.",
+        "query_seconds": 0.008964328000047317,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_48/41",
+            "video_id": "video_48",
+            "timestamp": 19.68,
+            "score": 0.164348766207695
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_48/8",
+            "video_id": "video_48",
+            "timestamp": 3.84,
+            "score": 0.14953063428401947
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_48/57",
+            "video_id": "video_48",
+            "timestamp": 27.36,
+            "score": 0.14572247862815857
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_48/29",
+            "video_id": "video_48",
+            "timestamp": 13.92,
+            "score": 0.13909341394901276
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_48/40",
+            "video_id": "video_48",
+            "timestamp": 19.2,
+            "score": 0.15028823912143707
+          }
+        ],
+        "n_sampled_relevant": 4,
+        "n_relevant": 4,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.164348766207695
+      },
+      {
+        "query_id": "v2-vi-068",
+        "query": "Người phụ nữ áo đỏ mở tập giấy đặt cạnh laptop",
+        "video_id": "video_48",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            0,
+            4
+          ]
+        ],
+        "query_used": "The woman in the red shirt opens the notebook next to the laptop.",
+        "query_seconds": 0.009591109999973924,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_48/51",
+            "video_id": "video_48",
+            "timestamp": 24.48,
+            "score": 0.13406173884868622
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_48/11",
+            "video_id": "video_48",
+            "timestamp": 5.28,
+            "score": 0.12973453104496002
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_48/25",
+            "video_id": "video_48",
+            "timestamp": 12.0,
+            "score": 0.12757788598537445
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_48/62",
+            "video_id": "video_48",
+            "timestamp": 29.76,
+            "score": 0.12079961597919464
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_48/36",
+            "video_id": "video_48",
+            "timestamp": 17.28,
+            "score": 0.11856599152088165
+          }
+        ],
+        "n_sampled_relevant": 9,
+        "n_relevant": 9,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.13406173884868622
+      },
+      {
+        "query_id": "v2-vi-069",
+        "query": "Người phụ nữ áo đỏ uống từ cốc màu xanh lá tại bàn làm việc",
+        "video_id": "video_50",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            17,
+            20
+          ]
+        ],
+        "query_used": "The woman in red drank from the green cup at the desk.",
+        "query_seconds": 0.007863700000029894,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_50/44",
+            "video_id": "video_50",
+            "timestamp": 21.12,
+            "score": 0.1696982979774475
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_50/28",
+            "video_id": "video_50",
+            "timestamp": 13.44,
+            "score": 0.15329986810684204
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_50/5",
+            "video_id": "video_50",
+            "timestamp": 2.4,
+            "score": 0.15008649230003357
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_50/56",
+            "video_id": "video_50",
+            "timestamp": 26.88,
+            "score": 0.13191761076450348
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_50/17",
+            "video_id": "video_50",
+            "timestamp": 8.16,
+            "score": 0.13062036037445068
+          }
+        ],
+        "n_sampled_relevant": 6,
+        "n_relevant": 6,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.1696982979774475
+      },
+      {
+        "query_id": "v2-vi-070",
+        "query": "Người phụ nữ áo đỏ viết chữ lên tờ giấy cạnh laptop",
+        "video_id": "video_50",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            7,
+            14
+          ]
+        ],
+        "query_used": "The woman in the red on the paper next to the laptop.",
+        "query_seconds": 0.008587673000079121,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_50/29",
+            "video_id": "video_50",
+            "timestamp": 13.92,
+            "score": 0.15606166422367096
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_50/10",
+            "video_id": "video_50",
+            "timestamp": 4.8,
+            "score": 0.15496167540550232
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_50/45",
+            "video_id": "video_50",
+            "timestamp": 21.6,
+            "score": 0.15293225646018982
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_50/56",
+            "video_id": "video_50",
+            "timestamp": 26.88,
+            "score": 0.13876396417617798
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_50/11",
+            "video_id": "video_50",
+            "timestamp": 5.28,
+            "score": 0.15481367707252502
+          }
+        ],
+        "n_sampled_relevant": 15,
+        "n_relevant": 15,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.15606166422367096
+      },
+      {
+        "query_id": "v2-vi-071",
+        "query": "Người phụ nữ áo đỏ dùng máy tính xách tay sau khi uống",
+        "video_id": "video_50",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            23,
+            25
+          ]
+        ],
+        "query_used": "The woman in red used her laptop after drinking",
+        "query_seconds": 0.008420103000048584,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_50/38",
+            "video_id": "video_50",
+            "timestamp": 18.24,
+            "score": 0.13481542468070984
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_50/26",
+            "video_id": "video_50",
+            "timestamp": 12.48,
+            "score": 0.12873011827468872
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_50/5",
+            "video_id": "video_50",
+            "timestamp": 2.4,
+            "score": 0.1253214180469513
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_50/51",
+            "video_id": "video_50",
+            "timestamp": 24.48,
+            "score": 0.11906808614730835
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_50/39",
+            "video_id": "video_50",
+            "timestamp": 18.72,
+            "score": 0.13324373960494995
+          }
+        ],
+        "n_sampled_relevant": 5,
+        "n_relevant": 5,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.25,
+        "top_score": 0.13481542468070984
+      },
+      {
+        "query_id": "v2-vi-072",
+        "query": "Máy tính xách tay mở trên bàn cạnh người phụ nữ áo đỏ",
+        "video_id": "video_50",
+        "group_id": "person_b",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            3,
+            16
+          ]
+        ],
+        "query_used": "The laptop opens on the table next to the woman in red",
+        "query_seconds": 0.008208375000094748,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_50/28",
+            "video_id": "video_50",
+            "timestamp": 13.44,
+            "score": 0.1575780212879181
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_50/5",
+            "video_id": "video_50",
+            "timestamp": 2.4,
+            "score": 0.15684489905834198
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_50/42",
+            "video_id": "video_50",
+            "timestamp": 20.16,
+            "score": 0.150649756193161
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_50/53",
+            "video_id": "video_50",
+            "timestamp": 25.44,
+            "score": 0.14799994230270386
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_50/16",
+            "video_id": "video_50",
+            "timestamp": 7.68,
+            "score": 0.14492101967334747
+          }
+        ],
+        "n_sampled_relevant": 27,
+        "n_relevant": 27,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.1575780212879181
+      },
+      {
+        "query_id": "v2-vi-073",
+        "query": "Người phụ nữ áo khoác xám gõ bàn phím máy tính xách tay",
+        "video_id": "video_53",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            6,
+            8
+          ]
+        ],
+        "query_used": "The woman in gray jacket knocked on the laptop keyboard",
+        "query_seconds": 0.008608633999983795,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_53/40",
+            "video_id": "video_53",
+            "timestamp": 19.2,
+            "score": 0.13431596755981445
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_53/4",
+            "video_id": "video_53",
+            "timestamp": 1.92,
+            "score": 0.12949341535568237
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_53/15",
+            "video_id": "video_53",
+            "timestamp": 7.2,
+            "score": 0.1289629191160202
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_53/29",
+            "video_id": "video_53",
+            "timestamp": 13.92,
+            "score": 0.11981093138456345
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_53/53",
+            "video_id": "video_53",
+            "timestamp": 25.44,
+            "score": 0.1072058379650116
+          }
+        ],
+        "n_sampled_relevant": 4,
+        "n_relevant": 4,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.13431596755981445
+      },
+      {
+        "query_id": "v2-vi-074",
+        "query": "Người phụ nữ áo khoác xám cúi viết trên giấy ở bàn làm việc",
+        "video_id": "video_53",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            11,
+            20
+          ]
+        ],
+        "query_used": "The woman in gray coat bent on paper at the desk",
+        "query_seconds": 0.008807892000049833,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_53/37",
+            "video_id": "video_53",
+            "timestamp": 17.76,
+            "score": 0.13936123251914978
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_53/48",
+            "video_id": "video_53",
+            "timestamp": 23.04,
+            "score": 0.13379289209842682
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_53/21",
+            "video_id": "video_53",
+            "timestamp": 10.08,
+            "score": 0.1272747814655304
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_53/10",
+            "video_id": "video_53",
+            "timestamp": 4.8,
+            "score": 0.11343488097190857
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_53/39",
+            "video_id": "video_53",
+            "timestamp": 18.72,
+            "score": 0.13859283924102783
+          }
+        ],
+        "n_sampled_relevant": 19,
+        "n_relevant": 19,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.13936123251914978
+      },
+      {
+        "query_id": "v2-vi-075",
+        "query": "Chai đồ uống nắp cam đứng bên phải tờ giấy",
+        "video_id": "video_53",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "color",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            0,
+            20
+          ]
+        ],
+        "query_used": "The orange bottle on the right side of the paper",
+        "query_seconds": 0.008343156999899293,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_53/43",
+            "video_id": "video_53",
+            "timestamp": 20.64,
+            "score": 0.14254996180534363
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_53/13",
+            "video_id": "video_53",
+            "timestamp": 6.24,
+            "score": 0.12327206879854202
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_53/27",
+            "video_id": "video_53",
+            "timestamp": 12.96,
+            "score": 0.12076620757579803
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_53/57",
+            "video_id": "video_53",
+            "timestamp": 27.36,
+            "score": 0.115884929895401
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_53/0",
+            "video_id": "video_53",
+            "timestamp": 0.0,
+            "score": 0.10468196868896484
+          }
+        ],
+        "n_sampled_relevant": 42,
+        "n_relevant": 42,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "top_score": 0.14254996180534363
+      },
+      {
+        "query_id": "v2-vi-076",
+        "query": "Người phụ nữ áo khoác xám đưa tay chạm vào tai khi làm việc",
+        "video_id": "video_53",
+        "group_id": "person_g",
+        "split": "dev",
+        "category": "short_event",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            22,
+            25
+          ]
+        ],
+        "query_used": "The woman in the gray coat puts her hands on her ear at work.",
+        "query_seconds": 0.008931756999913887,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_53/19",
+            "video_id": "video_53",
+            "timestamp": 9.12,
+            "score": 0.09691628068685532
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_53/1",
+            "video_id": "video_53",
+            "timestamp": 0.48,
+            "score": 0.09575203061103821
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_53/52",
+            "video_id": "video_53",
+            "timestamp": 24.96,
+            "score": 0.09138327836990356
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_53/38",
+            "video_id": "video_53",
+            "timestamp": 18.24,
+            "score": 0.0773753672838211
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_53/17",
+            "video_id": "video_53",
+            "timestamp": 8.16,
+            "score": 0.09457984566688538
+          }
+        ],
+        "n_sampled_relevant": 7,
+        "n_relevant": 7,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.3333333333333333,
+        "top_score": 0.09691628068685532
+      },
+      {
+        "query_id": "v2-vi-077",
+        "query": "Người phụ nữ áo be gõ bàn phím máy tính xách tay",
+        "video_id": "video_58",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            1,
+            4
+          ]
+        ],
+        "query_used": "The woman in the bebeth typed on the laptop keyboard",
+        "query_seconds": 0.007647636000001512,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_58/9",
+            "video_id": "video_58",
+            "timestamp": 4.32,
+            "score": 0.11499650031328201
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_58/24",
+            "video_id": "video_58",
+            "timestamp": 11.52,
+            "score": 0.11214662343263626
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_58/35",
+            "video_id": "video_58",
+            "timestamp": 16.8,
+            "score": 0.1080424040555954
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_58/53",
+            "video_id": "video_58",
+            "timestamp": 25.44,
+            "score": 0.10301472991704941
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_58/8",
+            "video_id": "video_58",
+            "timestamp": 3.84,
+            "score": 0.11369578540325165
+          }
+        ],
+        "n_sampled_relevant": 6,
+        "n_relevant": 6,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.2,
+        "top_score": 0.11499650031328201
+      },
+      {
+        "query_id": "v2-vi-078",
+        "query": "Người phụ nữ áo be viết lên giấy bằng bút màu đỏ",
+        "video_id": "video_58",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            6,
+            10
+          ]
+        ],
+        "query_used": "The woman in the beige wrote on paper in the red pen",
+        "query_seconds": 0.008107332999998107,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_58/11",
+            "video_id": "video_58",
+            "timestamp": 5.28,
+            "score": 0.09928292036056519
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_58/43",
+            "video_id": "video_58",
+            "timestamp": 20.64,
+            "score": 0.09904272109270096
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_58/26",
+            "video_id": "video_58",
+            "timestamp": 12.48,
+            "score": 0.09710235893726349
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_58/0",
+            "video_id": "video_58",
+            "timestamp": 0.0,
+            "score": 0.07152789831161499
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_58/44",
+            "video_id": "video_58",
+            "timestamp": 21.12,
+            "score": 0.09848810732364655
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.09928292036056519
+      },
+      {
+        "query_id": "v2-vi-079",
+        "query": "Người phụ nữ áo be uống từ chai nắp cam ở bàn làm việc",
+        "video_id": "video_58",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            19.5,
+            21.5
+          ]
+        ],
+        "query_used": "The woman in the berry dress from the orange bottle at her desk.",
+        "query_seconds": 0.008002343000043766,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_58/39",
+            "video_id": "video_58",
+            "timestamp": 18.72,
+            "score": 0.14406058192253113
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_58/26",
+            "video_id": "video_58",
+            "timestamp": 12.48,
+            "score": 0.12877526879310608
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_58/11",
+            "video_id": "video_58",
+            "timestamp": 5.28,
+            "score": 0.11939267069101334
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_58/52",
+            "video_id": "video_58",
+            "timestamp": 24.96,
+            "score": 0.11678054183721542
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_58/0",
+            "video_id": "video_58",
+            "timestamp": 0.0,
+            "score": 0.11491404473781586
+          }
+        ],
+        "n_sampled_relevant": 4,
+        "n_relevant": 4,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "top_score": 0.14406058192253113
+      },
+      {
+        "query_id": "v2-vi-080",
+        "query": "Chai đồ uống nắp cam nằm bên phải tờ giấy của người áo be",
+        "video_id": "video_58",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            10,
+            18
+          ]
+        ],
+        "query_used": "The orange drink is on the right side of the bergag's paper.",
+        "query_seconds": 0.007556067999985316,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_58/30",
+            "video_id": "video_58",
+            "timestamp": 14.4,
+            "score": 0.12584231793880463
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_58/41",
+            "video_id": "video_58",
+            "timestamp": 19.68,
+            "score": 0.11947214603424072
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_58/52",
+            "video_id": "video_58",
+            "timestamp": 24.96,
+            "score": 0.11890629678964615
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_58/11",
+            "video_id": "video_58",
+            "timestamp": 5.28,
+            "score": 0.1151849627494812
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_58/0",
+            "video_id": "video_58",
+            "timestamp": 0.0,
+            "score": 0.1055162101984024
+          }
+        ],
+        "n_sampled_relevant": 17,
+        "n_relevant": 17,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.12584231793880463
+      },
+      {
+        "query_id": "v2-vi-081",
+        "query": "Người phụ nữ áo be viết lên tờ giấy cạnh máy tính xách tay",
+        "video_id": "video_62",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            4,
+            8
+          ]
+        ],
+        "query_used": "The woman in the beige wrote on the paper next to the laptop",
+        "query_seconds": 0.007443119000072329,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_62/25",
+            "video_id": "video_62",
+            "timestamp": 12.0,
+            "score": 0.11800679564476013
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_62/8",
+            "video_id": "video_62",
+            "timestamp": 3.84,
+            "score": 0.11246009916067123
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_62/20",
+            "video_id": "video_62",
+            "timestamp": 9.6,
+            "score": 0.116961270570755
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_62/30",
+            "video_id": "video_62",
+            "timestamp": 14.4,
+            "score": 0.11394721269607544
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_62/16",
+            "video_id": "video_62",
+            "timestamp": 7.68,
+            "score": 0.113104447722435
+          }
+        ],
+        "n_sampled_relevant": 8,
+        "n_relevant": 8,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.2,
+        "top_score": 0.11800679564476013
+      },
+      {
+        "query_id": "v2-vi-082",
+        "query": "Người phụ nữ áo be gõ bàn phím rồi nhìn về tờ giấy",
+        "video_id": "video_62",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "action",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            8,
+            10
+          ]
+        ],
+        "query_used": "The woman in the bebet knocked on the keyboard and looked at the paper",
+        "query_seconds": 0.008033113000010417,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_62/18",
+            "video_id": "video_62",
+            "timestamp": 8.64,
+            "score": 0.1322477161884308
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_62/6",
+            "video_id": "video_62",
+            "timestamp": 2.88,
+            "score": 0.12588459253311157
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_62/30",
+            "video_id": "video_62",
+            "timestamp": 14.4,
+            "score": 0.1220128983259201
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_62/19",
+            "video_id": "video_62",
+            "timestamp": 9.12,
+            "score": 0.12548887729644775
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_62/20",
+            "video_id": "video_62",
+            "timestamp": 9.6,
+            "score": 0.12537634372711182
+          }
+        ],
+        "n_sampled_relevant": 4,
+        "n_relevant": 4,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.1322477161884308
+      },
+      {
+        "query_id": "v2-vi-083",
+        "query": "Người phụ nữ áo be cầm bút màu đỏ trên tờ giấy",
+        "video_id": "video_62",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "color",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            11,
+            14.4
+          ]
+        ],
+        "query_used": "The woman with the red pen on the paper",
+        "query_seconds": 0.007271354000067731,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_62/30",
+            "video_id": "video_62",
+            "timestamp": 14.4,
+            "score": 0.10956692695617676
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_62/0",
+            "video_id": "video_62",
+            "timestamp": 0.0,
+            "score": 0.09590078890323639
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_62/17",
+            "video_id": "video_62",
+            "timestamp": 8.16,
+            "score": 0.0907360315322876
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_62/23",
+            "video_id": "video_62",
+            "timestamp": 11.04,
+            "score": 0.10476323217153549
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_62/26",
+            "video_id": "video_62",
+            "timestamp": 12.48,
+            "score": 0.09657558053731918
+          }
+        ],
+        "n_sampled_relevant": 7,
+        "n_relevant": 7,
+        "coverage": "covered",
+        "hit@1": 0,
+        "hit@5": 1,
+        "mrr": 0.25,
+        "top_score": 0.10956692695617676
+      },
+      {
+        "query_id": "v2-vi-084",
+        "query": "Máy tính xách tay mở bên trái người phụ nữ áo be",
+        "video_id": "video_62",
+        "group_id": "person_d",
+        "split": "dev",
+        "category": "object",
+        "expected_presence": "present",
+        "time_windows": [
+          [
+            0,
+            13
+          ]
+        ],
+        "query_used": "The laptop opens on the left side of the woman in a beige",
+        "query_seconds": 0.0071861220000073445,
+        "predictions": [
+          {
+            "rank": 1,
+            "frame_id": "video_62/2",
+            "video_id": "video_62",
+            "timestamp": 0.96,
+            "score": 0.11774460971355438
+          },
+          {
+            "rank": 2,
+            "frame_id": "video_62/18",
+            "video_id": "video_62",
+            "timestamp": 8.64,
+            "score": 0.10033860802650452
+          },
+          {
+            "rank": 3,
+            "frame_id": "video_62/30",
+            "video_id": "video_62",
+            "timestamp": 14.4,
+            "score": 0.09137676656246185
+          },
+          {
+            "rank": 4,
+            "frame_id": "video_62/8",
+            "video_id": "video_62",
+            "timestamp": 3.84,
+            "score": 0.10114225000143051
+          },
+          {
+            "rank": 5,
+            "frame_id": "video_62/28",
+            "video_id": "video_62",
+            "timestamp": 13.44,
+            "score": 0.10004379600286484
+          }
+        ],
+        "n_sampled_relevant": 28,
+        "n_relevant": 28,
+        "coverage": "covered",
+        "hit@1": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "top_score": 0.11774460971355438
+      }
+    ]
+  },
+  "absent_per_query": [
+    {
+      "query_id": "v2-abs-003",
+      "query": "Người phụ nữ áo đỏ dùng đũa để ăn mì",
+      "video_id": "video_6",
+      "group_id": "person_b",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The woman in red uses the wand for noodles.",
+      "query_seconds": 0.008832596000047488,
+      "top_score": 0.12494049966335297,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_6/77",
+          "video_id": "video_6",
+          "timestamp": 36.96,
+          "score": 0.12494049966335297
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_6/100",
+          "video_id": "video_6",
+          "timestamp": 48.0,
+          "score": 0.12481334805488586
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_6/56",
+          "video_id": "video_6",
+          "timestamp": 26.88,
+          "score": 0.12474329769611359
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_6/117",
+          "video_id": "video_6",
+          "timestamp": 56.16,
+          "score": 0.12349854409694672
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_6/41",
+          "video_id": "video_6",
+          "timestamp": 19.68,
+          "score": 0.11612385511398315
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-004",
+      "query": "Người phụ nữ áo đỏ viết bằng bút trên tập giấy",
+      "video_id": "video_8",
+      "group_id": "person_b",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The woman in red wrote a pen on the page.",
+      "query_seconds": 0.008538468999972793,
+      "top_score": 0.09923919290304184,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_8/34",
+          "video_id": "video_8",
+          "timestamp": 16.32,
+          "score": 0.09923919290304184
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_8/49",
+          "video_id": "video_8",
+          "timestamp": 23.52,
+          "score": 0.09438683837652206
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_8/21",
+          "video_id": "video_8",
+          "timestamp": 10.08,
+          "score": 0.09274915605783463
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_8/107",
+          "video_id": "video_8",
+          "timestamp": 51.36,
+          "score": 0.08202522993087769
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_8/75",
+          "video_id": "video_8",
+          "timestamp": 36.0,
+          "score": 0.07679027318954468
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-007",
+      "query": "Người phụ nữ áo be gõ bàn phím khi ngồi ăn sáng",
+      "video_id": "video_16",
+      "group_id": "person_d",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The woman in the bellet while she's sitting at breakfast",
+      "query_seconds": 0.007002378999914072,
+      "top_score": 0.13161727786064148,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_16/81",
+          "video_id": "video_16",
+          "timestamp": 38.88,
+          "score": 0.13161727786064148
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_16/121",
+          "video_id": "video_16",
+          "timestamp": 58.08,
+          "score": 0.1285087764263153
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_16/25",
+          "video_id": "video_16",
+          "timestamp": 12.0,
+          "score": 0.12827356159687042
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_16/52",
+          "video_id": "video_16",
+          "timestamp": 24.96,
+          "score": 0.12549066543579102
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_16/94",
+          "video_id": "video_16",
+          "timestamp": 45.12,
+          "score": 0.12047268450260162
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-008",
+      "query": "Người phụ nữ áo be cắt trái cây bằng dao trên bàn ăn",
+      "video_id": "video_18",
+      "group_id": "person_d",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The woman in the beige cut her fruit with a knife on the table.",
+      "query_seconds": 0.007311726999887469,
+      "top_score": 0.06579941511154175,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_18/17",
+          "video_id": "video_18",
+          "timestamp": 8.16,
+          "score": 0.06579941511154175
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_18/30",
+          "video_id": "video_18",
+          "timestamp": 14.4,
+          "score": 0.06426036357879639
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_18/72",
+          "video_id": "video_18",
+          "timestamp": 34.56,
+          "score": 0.05978181213140488
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_18/55",
+          "video_id": "video_18",
+          "timestamp": 26.4,
+          "score": 0.059669479727745056
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_18/0",
+          "video_id": "video_18",
+          "timestamp": 0.0,
+          "score": 0.055479004979133606
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-011",
+      "query": "Người đàn ông áo kẻ đỏ đeo tai nghe khi ăn",
+      "video_id": "video_26",
+      "group_id": "person_f",
+      "split": "dev",
+      "category": "object",
+      "expected_presence": "absent",
+      "query_used": "The red man wore an earpiece when he ate.",
+      "query_seconds": 0.007299662000036733,
+      "top_score": 0.1217837929725647,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_26/75",
+          "video_id": "video_26",
+          "timestamp": 36.0,
+          "score": 0.1217837929725647
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_26/48",
+          "video_id": "video_26",
+          "timestamp": 23.04,
+          "score": 0.11756502836942673
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_26/90",
+          "video_id": "video_26",
+          "timestamp": 43.2,
+          "score": 0.1143832802772522
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_26/5",
+          "video_id": "video_26",
+          "timestamp": 2.4,
+          "score": 0.11007210612297058
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_26/63",
+          "video_id": "video_26",
+          "timestamp": 30.24,
+          "score": 0.10782117396593094
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-013",
+      "query": "Người phụ nữ áo khoác xám uống từ ấm trà trắng",
+      "video_id": "video_30",
+      "group_id": "person_g",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The woman in the gray coat drank from the white teapot.",
+      "query_seconds": 0.007016761000045335,
+      "top_score": 0.0912637934088707,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_30/95",
+          "video_id": "video_30",
+          "timestamp": 45.6,
+          "score": 0.0912637934088707
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_30/113",
+          "video_id": "video_30",
+          "timestamp": 54.24,
+          "score": 0.0830627977848053
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_30/34",
+          "video_id": "video_30",
+          "timestamp": 16.32,
+          "score": 0.08000745624303818
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_30/14",
+          "video_id": "video_30",
+          "timestamp": 6.72,
+          "score": 0.07794995605945587
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_30/48",
+          "video_id": "video_30",
+          "timestamp": 23.04,
+          "score": 0.07780476659536362
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-014",
+      "query": "Người phụ nữ tóc sẫm áo xám nấu ăn bằng chảo",
+      "video_id": "video_33",
+      "group_id": "person_h",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The dark-haired woman in gray cooking with pans.",
+      "query_seconds": 0.007234906000007868,
+      "top_score": 0.11226308345794678,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_33/77",
+          "video_id": "video_33",
+          "timestamp": 36.96,
+          "score": 0.11226308345794678
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_33/62",
+          "video_id": "video_33",
+          "timestamp": 29.76,
+          "score": 0.10461892187595367
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_33/90",
+          "video_id": "video_33",
+          "timestamp": 43.2,
+          "score": 0.10331213474273682
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_33/154",
+          "video_id": "video_33",
+          "timestamp": 73.92,
+          "score": 0.10195201635360718
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_33/122",
+          "video_id": "video_33",
+          "timestamp": 58.56,
+          "score": 0.09918791800737381
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-015",
+      "query": "Người phụ nữ tóc sẫm áo xám cầm hộp ngũ cốc",
+      "video_id": "video_35",
+      "group_id": "person_h",
+      "split": "dev",
+      "category": "object",
+      "expected_presence": "absent",
+      "query_used": "The dark-haired woman with the cereal box.",
+      "query_seconds": 0.008115528999951493,
+      "top_score": 0.12809337675571442,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_35/75",
+          "video_id": "video_35",
+          "timestamp": 36.0,
+          "score": 0.12809337675571442
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_35/48",
+          "video_id": "video_35",
+          "timestamp": 23.04,
+          "score": 0.12713950872421265
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_35/37",
+          "video_id": "video_35",
+          "timestamp": 17.76,
+          "score": 0.1267014741897583
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_35/17",
+          "video_id": "video_35",
+          "timestamp": 8.16,
+          "score": 0.12582795321941376
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_35/135",
+          "video_id": "video_35",
+          "timestamp": 64.8,
+          "score": 0.12308671325445175
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-016",
+      "query": "Người phụ nữ áo hồng nhạt gõ bàn phím máy tính",
+      "video_id": "video_38",
+      "group_id": "person_i",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The light pink woman who knocks on the computer keyboard",
+      "query_seconds": 0.007776117999924281,
+      "top_score": 0.0808405727148056,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_38/95",
+          "video_id": "video_38",
+          "timestamp": 45.6,
+          "score": 0.0808405727148056
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_38/9",
+          "video_id": "video_38",
+          "timestamp": 4.32,
+          "score": 0.07306912541389465
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_38/72",
+          "video_id": "video_38",
+          "timestamp": 34.56,
+          "score": 0.06842158734798431
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_38/114",
+          "video_id": "video_38",
+          "timestamp": 54.72,
+          "score": 0.06305127590894699
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_38/132",
+          "video_id": "video_38",
+          "timestamp": 63.36,
+          "score": 0.05687335133552551
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-019",
+      "query": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát ở bàn làm việc",
+      "video_id": "video_48",
+      "group_id": "person_b",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The woman in red is eating from the bowl at her desk.",
+      "query_seconds": 0.008144974999936494,
+      "top_score": 0.14021408557891846,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_48/41",
+          "video_id": "video_48",
+          "timestamp": 19.68,
+          "score": 0.14021408557891846
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_48/8",
+          "video_id": "video_48",
+          "timestamp": 3.84,
+          "score": 0.1344369500875473
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_48/19",
+          "video_id": "video_48",
+          "timestamp": 9.12,
+          "score": 0.1257142275571823
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_48/55",
+          "video_id": "video_48",
+          "timestamp": 26.4,
+          "score": 0.12330685555934906
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_48/30",
+          "video_id": "video_48",
+          "timestamp": 14.4,
+          "score": 0.10364464670419693
+        }
+      ]
+    },
+    {
+      "query_id": "v2-abs-020",
+      "query": "Người phụ nữ áo be ăn quả táo tại bàn có máy tính",
+      "video_id": "video_58",
+      "group_id": "person_d",
+      "split": "dev",
+      "category": "action",
+      "expected_presence": "absent",
+      "query_used": "The woman who ate an apple at the table had a computer.",
+      "query_seconds": 0.007299117999991722,
+      "top_score": 0.13692423701286316,
+      "predictions": [
+        {
+          "rank": 1,
+          "frame_id": "video_58/41",
+          "video_id": "video_58",
+          "timestamp": 19.68,
+          "score": 0.13692423701286316
+        },
+        {
+          "rank": 2,
+          "frame_id": "video_58/7",
+          "video_id": "video_58",
+          "timestamp": 3.36,
+          "score": 0.10286708176136017
+        },
+        {
+          "rank": 3,
+          "frame_id": "video_58/24",
+          "video_id": "video_58",
+          "timestamp": 11.52,
+          "score": 0.10266945511102676
+        },
+        {
+          "rank": 4,
+          "frame_id": "video_58/52",
+          "video_id": "video_58",
+          "timestamp": 24.96,
+          "score": 0.1024853065609932
+        },
+        {
+          "rank": 5,
+          "frame_id": "video_58/42",
+          "video_id": "video_58",
+          "timestamp": 20.16,
+          "score": 0.1145544946193695
+        }
+      ]
+    }
+  ],
+  "temporal": {
+    "n_evaluable": 64,
+    "per_query": [
+      {
+        "query_id": "v2-vi-005",
+        "video_id": "video_6",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 44.4,
+            "t_end": 54.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 0.0,
+            "t_end": 4.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 12.72,
+            "t_end": 20.88,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 24.24,
+            "t_end": 28.56,
+            "best_tiou": 0.5378151260504197
+          },
+          {
+            "rank": 5,
+            "t_start": 56.14,
+            "t_end": 57.14,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-006",
+        "video_id": "video_6",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 9.84,
+            "t_end": 19.92,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 40.08,
+            "t_end": 48.72,
+            "best_tiou": 0.41704035874439443
+          },
+          {
+            "rank": 3,
+            "t_start": 51.6,
+            "t_end": 58.32,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 3.12,
+            "t_end": 6.0,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-007",
+        "video_id": "video_6",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 48.72,
+            "t_end": 55.92,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 11.76,
+            "t_end": 31.44,
+            "best_tiou": 0.4776119402985075
+          },
+          {
+            "rank": 3,
+            "t_start": 2.86,
+            "t_end": 3.86,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 36.24,
+            "t_end": 43.92,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-008",
+        "video_id": "video_6",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 45.36,
+            "t_end": 57.36,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 24.24,
+            "t_end": 32.4,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 36.24,
+            "t_end": 42.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 20.14,
+            "t_end": 21.14,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 3.12,
+            "t_end": 6.96,
+            "best_tiou": 0.192
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-009",
+        "video_id": "video_8",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 28.56,
+            "t_end": 43.92,
+            "best_tiou": 0.6510416666666665
+          },
+          {
+            "rank": 2,
+            "t_start": 21.84,
+            "t_end": 25.68,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 8.4,
+            "t_end": 12.72,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 0.0,
+            "t_end": 5.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 18.22,
+            "t_end": 19.22,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.6510416666666665,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-010",
+        "video_id": "video_8",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 7.44,
+            "t_end": 18.96,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 21.84,
+            "t_end": 25.68,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 0.0,
+            "t_end": 5.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 28.56,
+            "t_end": 35.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 47.02,
+            "t_end": 48.02,
+            "best_tiou": 0.002865329512894432
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-011",
+        "video_id": "video_8",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 22.32,
+            "t_end": 46.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 0.72,
+            "t_end": 5.52,
+            "best_tiou": 0.20370370370370366
+          },
+          {
+            "rank": 3,
+            "t_start": 8.14,
+            "t_end": 9.14,
+            "best_tiou": 0.0625
+          },
+          {
+            "rank": 4,
+            "t_start": 54.4,
+            "t_end": 56.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 50.38,
+            "t_end": 51.38,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-012",
+        "video_id": "video_8",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 5.76,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 27.6,
+            "t_end": 47.28,
+            "best_tiou": 0.04781420765027317
+          },
+          {
+            "rank": 3,
+            "t_start": 23.28,
+            "t_end": 24.72,
+            "best_tiou": 0.1309090909090907
+          },
+          {
+            "rank": 4,
+            "t_start": 7.92,
+            "t_end": 12.24,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 17.52,
+            "t_end": 18.96,
+            "best_tiou": 0.08362369337979102
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-017",
+        "video_id": "video_16",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 2.16,
+            "t_end": 6.96,
+            "best_tiou": 0.818181818181818
+          },
+          {
+            "rank": 2,
+            "t_start": 13.2,
+            "t_end": 20.4,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 36.24,
+            "t_end": 43.44,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 54.0,
+            "t_end": 57.36,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 46.32,
+            "t_end": 48.24,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.818181818181818,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-018",
+        "video_id": "video_16",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 36.72,
+            "t_end": 52.08,
+            "best_tiou": 0.26883308714918763
+          },
+          {
+            "rank": 2,
+            "t_start": 7.92,
+            "t_end": 12.72,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 54.48,
+            "t_end": 61.2,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 22.8,
+            "t_end": 33.84,
+            "best_tiou": 0.4169811320754719
+          },
+          {
+            "rank": 5,
+            "t_start": 2.64,
+            "t_end": 5.52,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.26883308714918763,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-019",
+        "video_id": "video_16",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 4.8,
+            "best_tiou": 0.39999999999999997
+          },
+          {
+            "rank": 2,
+            "t_start": 34.8,
+            "t_end": 49.68,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 6.96,
+            "t_end": 13.2,
+            "best_tiou": 0.38181818181818183
+          },
+          {
+            "rank": 4,
+            "t_start": 17.04,
+            "t_end": 24.24,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 29.04,
+            "t_end": 31.44,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.39999999999999997,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-020",
+        "video_id": "video_16",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 26.16,
+            "t_end": 50.64,
+            "best_tiou": 0.15736607142857142
+          },
+          {
+            "rank": 2,
+            "t_start": 15.58,
+            "t_end": 16.58,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 60.72,
+            "t_end": 65.52,
+            "best_tiou": 0.0623781676413256
+          },
+          {
+            "rank": 4,
+            "t_start": 7.92,
+            "t_end": 12.72,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 18.96,
+            "t_end": 23.76,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.15736607142857142,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-021",
+        "video_id": "video_18",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 9.12,
+            "best_tiou": 0.32894736842105265
+          },
+          {
+            "rank": 2,
+            "t_start": 31.28,
+            "t_end": 37.52,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 24.24,
+            "t_end": 25.68,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 27.82,
+            "t_end": 28.82,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 16.56,
+            "t_end": 20.4,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.32894736842105265,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-022",
+        "video_id": "video_18",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 11.52,
+            "best_tiou": 0.20999999999999996
+          },
+          {
+            "rank": 2,
+            "t_start": 21.84,
+            "t_end": 34.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 13.68,
+            "t_end": 15.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 36.52,
+            "t_end": 37.52,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 18.0,
+            "t_end": 19.44,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.20999999999999996,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-023",
+        "video_id": "video_18",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 9.12,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 11.76,
+            "t_end": 34.8,
+            "best_tiou": 0.1736111111111111
+          },
+          {
+            "rank": 3,
+            "t_start": 36.52,
+            "t_end": 37.52,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-024",
+        "video_id": "video_18",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.24,
+            "t_end": 24.72,
+            "best_tiou": 0.5566343042071196
+          },
+          {
+            "rank": 2,
+            "t_start": 29.04,
+            "t_end": 34.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 36.52,
+            "t_end": 37.52,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.5566343042071196,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-033",
+        "video_id": "video_26",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 15.12,
+            "t_end": 39.6,
+            "best_tiou": 0.40958268933539416
+          },
+          {
+            "rank": 2,
+            "t_start": 39.6,
+            "t_end": 46.32,
+            "best_tiou": 0.08083140877598144
+          },
+          {
+            "rank": 3,
+            "t_start": 66.48,
+            "t_end": 68.88,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 53.52,
+            "t_end": 55.92,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 59.76,
+            "t_end": 63.12,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.40958268933539416,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-034",
+        "video_id": "video_26",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 18.0,
+            "t_end": 47.28,
+            "best_tiou": 0.17076502732240437
+          },
+          {
+            "rank": 2,
+            "t_start": 47.28,
+            "t_end": 50.16,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 14.64,
+            "t_end": 17.52,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 65.52,
+            "t_end": 70.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 0.24,
+            "t_end": 11.76,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.17076502732240437,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-035",
+        "video_id": "video_26",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 30.48,
+            "t_end": 50.16,
+            "best_tiou": 0.049319727891156316
+          },
+          {
+            "rank": 2,
+            "t_start": 14.64,
+            "t_end": 28.56,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 58.32,
+            "t_end": 63.12,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 65.48,
+            "t_end": 77.48,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 53.04,
+            "t_end": 55.44,
+            "best_tiou": 0.14906832298136666
+          }
+        ],
+        "miou": 0.049319727891156316,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-036",
+        "video_id": "video_26",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 14.64,
+            "t_end": 35.28,
+            "best_tiou": 0.010204081632653045
+          },
+          {
+            "rank": 2,
+            "t_start": 35.76,
+            "t_end": 47.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 53.74,
+            "t_end": 54.74,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 68.62,
+            "t_end": 69.62,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 65.26,
+            "t_end": 66.26,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.010204081632653045,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-037",
+        "video_id": "video_28",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 26.64,
+            "t_end": 52.56,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 53.52,
+            "t_end": 60.72,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 6.0,
+            "t_end": 8.88,
+            "best_tiou": 0.5760000000000002
+          },
+          {
+            "rank": 4,
+            "t_start": 66.48,
+            "t_end": 85.2,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 88.56,
+            "t_end": 93.84,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-038",
+        "video_id": "video_28",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 35.28,
+            "t_end": 63.12,
+            "best_tiou": 0.2155172413793104
+          },
+          {
+            "rank": 2,
+            "t_start": 18.96,
+            "t_end": 33.84,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 66.48,
+            "t_end": 75.12,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 15.6,
+            "t_end": 18.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 11.98,
+            "t_end": 12.98,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.2155172413793104,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-039",
+        "video_id": "video_28",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 87.12,
+            "t_end": 114.0,
+            "best_tiou": 0.4464285714285715
+          },
+          {
+            "rank": 2,
+            "t_start": 34.32,
+            "t_end": 63.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 63.6,
+            "t_end": 69.84,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 31.18,
+            "t_end": 32.18,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 79.92,
+            "t_end": 83.28,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.4464285714285715,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-040",
+        "video_id": "video_28",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 12.24,
+            "t_end": 33.36,
+            "best_tiou": 0.662878787878788
+          },
+          {
+            "rank": 2,
+            "t_start": 42.96,
+            "t_end": 62.16,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 35.76,
+            "t_end": 40.08,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 64.08,
+            "t_end": 74.64,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 0.0,
+            "t_end": 2.88,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.662878787878788,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-041",
+        "video_id": "video_30",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 15.6,
+            "t_end": 23.28,
+            "best_tiou": 0.25862068965517243
+          },
+          {
+            "rank": 2,
+            "t_start": 42.0,
+            "t_end": 48.72,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 52.08,
+            "t_end": 60.24,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 62.64,
+            "t_end": 72.24,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 38.16,
+            "t_end": 39.6,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.25862068965517243,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-042",
+        "video_id": "video_30",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 30.96,
+            "t_end": 58.8,
+            "best_tiou": 0.14367816091954025
+          },
+          {
+            "rank": 2,
+            "t_start": 10.8,
+            "t_end": 29.52,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 63.12,
+            "t_end": 71.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 59.5,
+            "t_end": 60.5,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 0.0,
+            "t_end": 6.72,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.14367816091954025,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-043",
+        "video_id": "video_30",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 44.88,
+            "t_end": 67.92,
+            "best_tiou": 0.3472222222222222
+          },
+          {
+            "rank": 2,
+            "t_start": 0.0,
+            "t_end": 16.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 22.06,
+            "t_end": 23.06,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 72.6,
+            "t_end": 78.36,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 37.68,
+            "t_end": 44.88,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.3472222222222222,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-044",
+        "video_id": "video_30",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 21.84,
+            "t_end": 48.24,
+            "best_tiou": 0.4924242424242423
+          },
+          {
+            "rank": 2,
+            "t_start": 4.08,
+            "t_end": 6.48,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 50.64,
+            "t_end": 54.96,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 13.68,
+            "t_end": 20.4,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 9.84,
+            "t_end": 11.28,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.4924242424242423,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-045",
+        "video_id": "video_33",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 95.28,
+            "t_end": 112.08,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 22.32,
+            "t_end": 49.2,
+            "best_tiou": 0.6696428571428571
+          },
+          {
+            "rank": 3,
+            "t_start": 70.8,
+            "t_end": 79.92,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 51.6,
+            "t_end": 67.92,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 83.28,
+            "t_end": 88.56,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-046",
+        "video_id": "video_33",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 98.52,
+            "t_end": 122.04,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 78.0,
+            "t_end": 89.04,
+            "best_tiou": 0.7723076923076928
+          },
+          {
+            "rank": 3,
+            "t_start": 12.72,
+            "t_end": 26.64,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 0.0,
+            "t_end": 5.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 91.92,
+            "t_end": 98.64,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-047",
+        "video_id": "video_33",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 92.4,
+            "t_end": 112.08,
+            "best_tiou": 0.3048780487804879
+          },
+          {
+            "rank": 2,
+            "t_start": 22.8,
+            "t_end": 29.52,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 50.16,
+            "t_end": 62.64,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 32.88,
+            "t_end": 46.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 71.26,
+            "t_end": 72.26,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.3048780487804879,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-048",
+        "video_id": "video_33",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 92.28,
+            "t_end": 122.04,
+            "best_tiou": 0.2016129032258064
+          },
+          {
+            "rank": 2,
+            "t_start": 0.0,
+            "t_end": 5.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 8.88,
+            "t_end": 22.32,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 67.92,
+            "t_end": 87.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 54.7,
+            "t_end": 55.7,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.2016129032258064,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-049",
+        "video_id": "video_35",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 19.92,
+            "t_end": 42.0,
+            "best_tiou": 0.22644927536231885
+          },
+          {
+            "rank": 2,
+            "t_start": 50.16,
+            "t_end": 64.08,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 15.34,
+            "t_end": 16.34,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 45.34,
+            "t_end": 46.34,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 0.0,
+            "t_end": 2.4,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.22644927536231885,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-050",
+        "video_id": "video_35",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 30.96,
+            "t_end": 41.52,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 13.68,
+            "t_end": 28.56,
+            "best_tiou": 0.7275064267352186
+          },
+          {
+            "rank": 3,
+            "t_start": 50.16,
+            "t_end": 62.64,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 64.78,
+            "t_end": 65.78,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 44.88,
+            "t_end": 47.76,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-051",
+        "video_id": "video_35",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 18.24,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 41.52,
+            "t_end": 51.6,
+            "best_tiou": 0.2999999999999997
+          },
+          {
+            "rank": 3,
+            "t_start": 61.68,
+            "t_end": 70.32,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 32.4,
+            "t_end": 36.24,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 23.28,
+            "t_end": 25.68,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-052",
+        "video_id": "video_35",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 27.12,
+            "t_end": 42.48,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 49.68,
+            "t_end": 71.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 15.12,
+            "t_end": 16.56,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 45.34,
+            "t_end": 46.34,
+            "best_tiou": 0.25
+          },
+          {
+            "rank": 5,
+            "t_start": 0.0,
+            "t_end": 5.76,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-053",
+        "video_id": "video_38",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 7.44,
+            "t_end": 13.2,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 45.36,
+            "t_end": 59.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 16.08,
+            "t_end": 22.8,
+            "best_tiou": 0.4797979797979798
+          },
+          {
+            "rank": 4,
+            "t_start": 62.76,
+            "t_end": 63.76,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 25.42,
+            "t_end": 26.42,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-054",
+        "video_id": "video_38",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 41.52,
+            "t_end": 51.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 22.32,
+            "t_end": 36.72,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 54.0,
+            "t_end": 63.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 9.36,
+            "t_end": 19.92,
+            "best_tiou": 0.37878787878787873
+          },
+          {
+            "rank": 5,
+            "t_start": 0.0,
+            "t_end": 7.2,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-055",
+        "video_id": "video_38",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 54.48,
+            "t_end": 63.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 45.84,
+            "t_end": 50.64,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 10.32,
+            "t_end": 19.92,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 29.04,
+            "t_end": 32.88,
+            "best_tiou": 0.12643678160919575
+          },
+          {
+            "rank": 5,
+            "t_start": 22.06,
+            "t_end": 23.06,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-056",
+        "video_id": "video_38",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 50.16,
+            "t_end": 63.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 45.84,
+            "t_end": 47.76,
+            "best_tiou": 0.3839999999999989
+          },
+          {
+            "rank": 3,
+            "t_start": 9.84,
+            "t_end": 22.8,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 1.18,
+            "t_end": 2.18,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 29.04,
+            "t_end": 36.72,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-057",
+        "video_id": "video_40",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 16.08,
+            "t_end": 33.36,
+            "best_tiou": 0.23148148148148145
+          },
+          {
+            "rank": 2,
+            "t_start": 39.6,
+            "t_end": 54.48,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 35.98,
+            "t_end": 36.98,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 57.36,
+            "t_end": 59.76,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 6.96,
+            "t_end": 13.68,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.23148148148148145,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-058",
+        "video_id": "video_40",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 15.6,
+            "t_end": 30.0,
+            "best_tiou": 0.2933333333333334
+          },
+          {
+            "rank": 2,
+            "t_start": 31.44,
+            "t_end": 49.2,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 6.0,
+            "t_end": 11.76,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 51.6,
+            "t_end": 54.48,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 0.0,
+            "t_end": 3.84,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.2933333333333334,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-059",
+        "video_id": "video_40",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 12.96,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 51.6,
+            "t_end": 64.08,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 36.72,
+            "t_end": 43.92,
+            "best_tiou": 0.5555555555555554
+          },
+          {
+            "rank": 4,
+            "t_start": 15.12,
+            "t_end": 18.96,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 5,
+            "t_start": 47.28,
+            "t_end": 48.72,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-060",
+        "video_id": "video_40",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 33.84,
+            "t_end": 39.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 6.0,
+            "t_end": 18.96,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 46.32,
+            "t_end": 56.4,
+            "best_tiou": 0.10909090909090909
+          },
+          {
+            "rank": 4,
+            "t_start": 42.0,
+            "t_end": 43.92,
+            "best_tiou": 0.2742857142857145
+          },
+          {
+            "rank": 5,
+            "t_start": 22.32,
+            "t_end": 31.44,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-065",
+        "video_id": "video_48",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 2.16,
+            "t_end": 13.68,
+            "best_tiou": 0.38274932614555257
+          },
+          {
+            "rank": 2,
+            "t_start": 16.08,
+            "t_end": 18.96,
+            "best_tiou": 0.0839416058394162
+          },
+          {
+            "rank": 3,
+            "t_start": 21.36,
+            "t_end": 23.28,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 25.68,
+            "t_end": 30.48,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.38274932614555257,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-066",
+        "video_id": "video_48",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 19.92,
+            "t_end": 30.0,
+            "best_tiou": 0.3968253968253969
+          },
+          {
+            "rank": 2,
+            "t_start": 3.12,
+            "t_end": 9.36,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 12.24,
+            "t_end": 17.52,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.3968253968253969,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-067",
+        "video_id": "video_48",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 18.48,
+            "t_end": 30.0,
+            "best_tiou": 0.1736111111111111
+          },
+          {
+            "rank": 2,
+            "t_start": 0.72,
+            "t_end": 4.56,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 6.96,
+            "t_end": 16.08,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.1736111111111111,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-068",
+        "video_id": "video_48",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 21.84,
+            "t_end": 28.56,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 2.64,
+            "t_end": 12.72,
+            "best_tiou": 0.10691823899371068
+          },
+          {
+            "rank": 3,
+            "t_start": 16.56,
+            "t_end": 19.44,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.25
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-069",
+        "video_id": "video_50",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 17.52,
+            "t_end": 27.6,
+            "best_tiou": 0.2339622641509434
+          },
+          {
+            "rank": 2,
+            "t_start": 10.32,
+            "t_end": 14.16,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 0.0,
+            "t_end": 5.28,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.2339622641509434,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-070",
+        "video_id": "video_50",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 1.2,
+            "t_end": 23.76,
+            "best_tiou": 0.3102836879432624
+          },
+          {
+            "rank": 2,
+            "t_start": 26.84,
+            "t_end": 27.84,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.3102836879432624,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-071",
+        "video_id": "video_50",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 1.68,
+            "t_end": 21.84,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 24.72,
+            "t_end": 27.6,
+            "best_tiou": 0.060869565217391536
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-072",
+        "video_id": "video_50",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 1.2,
+            "t_end": 15.12,
+            "best_tiou": 0.8189189189189188
+          },
+          {
+            "rank": 2,
+            "t_start": 17.52,
+            "t_end": 27.6,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.8189189189189188,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-073",
+        "video_id": "video_53",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 17.52,
+            "t_end": 27.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 5.04,
+            "t_end": 10.8,
+            "best_tiou": 0.34722222222222215
+          },
+          {
+            "rank": 3,
+            "t_start": 0.72,
+            "t_end": 2.64,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 14.14,
+            "t_end": 15.14,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-074",
+        "video_id": "video_53",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 5.52,
+            "t_end": 27.6,
+            "best_tiou": 0.4076086956521739
+          },
+          {
+            "rank": 2,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 2.38,
+            "t_end": 3.38,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.4076086956521739,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-075",
+        "video_id": "video_53",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 16.08,
+            "t_end": 27.6,
+            "best_tiou": 0.14202898550724644
+          },
+          {
+            "rank": 2,
+            "t_start": 5.52,
+            "t_end": 13.2,
+            "best_tiou": 0.384
+          },
+          {
+            "rank": 3,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.05
+          }
+        ],
+        "miou": 0.14202898550724644,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-076",
+        "video_id": "video_53",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.0,
+            "t_end": 10.08,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 18.0,
+            "t_end": 27.6,
+            "best_tiou": 0.31249999999999994
+          },
+          {
+            "rank": 3,
+            "t_start": 14.86,
+            "t_end": 15.86,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 11.98,
+            "t_end": 12.98,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-077",
+        "video_id": "video_58",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 1.68,
+            "t_end": 4.56,
+            "best_tiou": 0.6516853932584271
+          },
+          {
+            "rank": 2,
+            "t_start": 10.32,
+            "t_end": 12.24,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 16.08,
+            "t_end": 22.32,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 24.64,
+            "t_end": 25.64,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.6516853932584271,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-078",
+        "video_id": "video_58",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 19.92,
+            "t_end": 24.72,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 8.88,
+            "t_end": 17.04,
+            "best_tiou": 0.10144927536231878
+          },
+          {
+            "rank": 3,
+            "t_start": 3.6,
+            "t_end": 6.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-079",
+        "video_id": "video_58",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 9.8,
+            "t_end": 25.64,
+            "best_tiou": 0.12626262626262627
+          },
+          {
+            "rank": 2,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 3.6,
+            "t_end": 5.52,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.12626262626262627,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 0,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-080",
+        "video_id": "video_58",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 12.2,
+            "t_end": 25.64,
+            "best_tiou": 0.370843989769821
+          },
+          {
+            "rank": 2,
+            "t_start": 8.62,
+            "t_end": 9.62,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 5.26,
+            "t_end": 6.26,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 4,
+            "t_start": 0.24,
+            "t_end": 2.64,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.370843989769821,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-081",
+        "video_id": "video_62",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 11.56,
+            "t_end": 14.44,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 2,
+            "t_start": 0.24,
+            "t_end": 9.36,
+            "best_tiou": 0.4385964912280702
+          }
+        ],
+        "miou": 0.0,
+        "r@1_tiou_0.3": 0,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-082",
+        "video_id": "video_62",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 6.96,
+            "t_end": 9.36,
+            "best_tiou": 0.44736842105263136
+          },
+          {
+            "rank": 2,
+            "t_start": 0.24,
+            "t_end": 3.6,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 11.76,
+            "t_end": 14.16,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.44736842105263136,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 0,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 0
+      },
+      {
+        "query_id": "v2-vi-083",
+        "video_id": "video_62",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 7.72,
+            "t_end": 14.44,
+            "best_tiou": 0.5059523809523809
+          },
+          {
+            "rank": 2,
+            "t_start": 0.0,
+            "t_end": 1.0,
+            "best_tiou": 0.0
+          },
+          {
+            "rank": 3,
+            "t_start": 4.3,
+            "t_end": 5.3,
+            "best_tiou": 0.0
+          }
+        ],
+        "miou": 0.5059523809523809,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      },
+      {
+        "query_id": "v2-vi-084",
+        "video_id": "video_62",
+        "split": "dev",
+        "predictions": [
+          {
+            "rank": 1,
+            "t_start": 0.24,
+            "t_end": 14.16,
+            "best_tiou": 0.9011299435028247
+          }
+        ],
+        "miou": 0.9011299435028247,
+        "r@1_tiou_0.3": 1,
+        "r@1_tiou_0.5": 1,
+        "r@5_tiou_0.3": 1,
+        "r@5_tiou_0.5": 1
+      }
+    ],
+    "summary": {
+      "all": {
+        "n_queries": 64,
+        "n_no_prediction": 0,
+        "r@1_tiou_0.3": 0.328125,
+        "r@1_tiou_0.5": 0.125,
+        "r@5_tiou_0.3": 0.578125,
+        "r@5_tiou_0.5": 0.21875,
+        "miou": 0.2144473740840721
+      },
+      "dev": {
+        "n_queries": 64,
+        "n_no_prediction": 0,
+        "r@1_tiou_0.3": 0.328125,
+        "r@1_tiou_0.5": 0.125,
+        "r@5_tiou_0.3": 0.578125,
+        "r@5_tiou_0.5": 0.21875,
+        "miou": 0.2144473740840721
+      },
+      "test": {
+        "n_queries": 0,
+        "n_no_prediction": 0,
+        "r@1_tiou_0.3": 0.0,
+        "r@1_tiou_0.5": 0.0,
+        "r@5_tiou_0.3": 0.0,
+        "r@5_tiou_0.5": 0.0,
+        "miou": 0.0
+      }
+    }
+  }
+}

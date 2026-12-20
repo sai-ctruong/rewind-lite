@@ -1,0 +1,16 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.3",
+  "numpy": "2.1.3",
+  "faiss-cpu": "1.16.1",
+  "opencv-python-headless": "4.14.0.94",
+  "Pillow": "13.0.0",
+  "sentencepiece": "0.2.2",
+  "protobuf": "7.36.2",
+  "Flask": "3.1.3",
+  "cuda_available": true,
+  "gpu": "Tesla T4",
+  "device_used": "cuda"
+}

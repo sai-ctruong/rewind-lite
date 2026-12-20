@@ -1,0 +1,67 @@
+{
+  "n_queries": 80,
+  "variants_file": "corpus_v3_queries_vi_variants.json",
+  "segmenter": {
+    "name": "underthesea",
+    "version": "9.5.0",
+    "call": "word_tokenize(text, format='text')"
+  },
+  "encoders": {
+    "siglip2": {
+      "tokenizer": "GemmaTokenizerFast",
+      "vi": {
+        "mean_tokens": 14.3,
+        "max_tokens": 18,
+        "n_over_64": 0,
+        "n_different_from_original": 0
+      },
+      "nfd": {
+        "mean_tokens": 37.4,
+        "max_tokens": 53,
+        "n_over_64": 0,
+        "n_different_from_original": 80
+      },
+      "nodiac": {
+        "mean_tokens": 16.1,
+        "max_tokens": 22,
+        "n_over_64": 0,
+        "n_different_from_original": 80
+      },
+      "seg": {
+        "mean_tokens": 17.3,
+        "max_tokens": 24,
+        "n_over_64": 0,
+        "n_different_from_original": 78,
+        "n_with_underscore_token": 78
+      }
+    },
+    "multilingual": {
+      "tokenizer": "SiglipTokenizer",
+      "vi": {
+        "mean_tokens": 29.0,
+        "max_tokens": 39,
+        "n_over_64": 0,
+        "n_different_from_original": 0
+      },
+      "nfd": {
+        "mean_tokens": 29.0,
+        "max_tokens": 39,
+        "n_over_64": 0,
+        "n_different_from_original": 0
+      },
+      "nodiac": {
+        "mean_tokens": 19.4,
+        "max_tokens": 26,
+        "n_over_64": 0,
+        "n_different_from_original": 80
+      },
+      "seg": {
+        "mean_tokens": 26.9,
+        "max_tokens": 36,
+        "n_over_64": 0,
+        "n_different_from_original": 78,
+        "n_with_underscore_token": 0
+      }
+    }
+  }
+}

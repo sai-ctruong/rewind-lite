@@ -1,0 +1,202 @@
+{
+  "Việt (SigLIP2)": {
+    "split": "dev",
+    "n_queries": 60,
+    "n_simulations": 2000,
+    "seed": 0,
+    "min_gap_s": 5.0,
+    "metrics": {
+      "hit@1": {
+        "label": "Hit@1",
+        "system": 24.0,
+        "random_expected": 10.356500000000002,
+        "p_random_at_least_system": 3.3793789161943614e-06
+      },
+      "hit@5": {
+        "label": "Hit@5",
+        "system": 45.0,
+        "random_expected": 34.266999999999996,
+        "p_random_at_least_system": 0.0006894156908248319
+      },
+      "r@1_tiou_0.3": {
+        "label": "R@1 tIoU≥0,3",
+        "system": 26.0,
+        "random_expected": 13.0335,
+        "p_random_at_least_system": 1.2666277680944846e-06
+      },
+      "r@1_tiou_0.5": {
+        "label": "R@1 tIoU≥0,5",
+        "system": 11.0,
+        "random_expected": 5.104,
+        "p_random_at_least_system": 0.001927523668776768
+      },
+      "r@5_tiou_0.3": {
+        "label": "R@5 tIoU≥0,3",
+        "system": 42.0,
+        "random_expected": 25.156500000000005,
+        "p_random_at_least_system": 3.9543712595798235e-07
+      },
+      "r@5_tiou_0.5": {
+        "label": "R@5 tIoU≥0,5",
+        "system": 14.0,
+        "random_expected": 10.547000000000002,
+        "p_random_at_least_system": 0.1257894362178166
+      },
+      "miou": {
+        "label": "mIoU top 1",
+        "system": 0.2602664879779433,
+        "random_expected": 0.15148906892780242
+      }
+    }
+  },
+  "Dịch máy": {
+    "split": "dev",
+    "n_queries": 60,
+    "n_simulations": 2000,
+    "seed": 0,
+    "min_gap_s": 5.0,
+    "metrics": {
+      "hit@1": {
+        "label": "Hit@1",
+        "system": 21.0,
+        "random_expected": 10.318500000000002,
+        "p_random_at_least_system": 0.00017840115649390953
+      },
+      "hit@5": {
+        "label": "Hit@5",
+        "system": 48.0,
+        "random_expected": 34.2605,
+        "p_random_at_least_system": 1.5776597021745923e-05
+      },
+      "r@1_tiou_0.3": {
+        "label": "R@1 tIoU≥0,3",
+        "system": 27.0,
+        "random_expected": 14.011000000000005,
+        "p_random_at_least_system": 2.6720327456195606e-06
+      },
+      "r@1_tiou_0.5": {
+        "label": "R@1 tIoU≥0,5",
+        "system": 10.0,
+        "random_expected": 5.724499999999999,
+        "p_random_at_least_system": 0.022851963013384127
+      },
+      "r@5_tiou_0.3": {
+        "label": "R@5 tIoU≥0,3",
+        "system": 37.0,
+        "random_expected": 26.1385,
+        "p_random_at_least_system": 0.0010535758959357678
+      },
+      "r@5_tiou_0.5": {
+        "label": "R@5 tIoU≥0,5",
+        "system": 14.0,
+        "random_expected": 10.389500000000004,
+        "p_random_at_least_system": 0.11202222900838789
+      },
+      "miou": {
+        "label": "mIoU top 1",
+        "system": 0.2709192731245854,
+        "random_expected": 0.15975068967924475
+      }
+    }
+  },
+  "Dịch có sửa": {
+    "split": "dev",
+    "n_queries": 60,
+    "n_simulations": 2000,
+    "seed": 0,
+    "min_gap_s": 5.0,
+    "metrics": {
+      "hit@1": {
+        "label": "Hit@1",
+        "system": 22.0,
+        "random_expected": 10.321999999999997,
+        "p_random_at_least_system": 5.156691642898429e-05
+      },
+      "hit@5": {
+        "label": "Hit@5",
+        "system": 51.0,
+        "random_expected": 34.269,
+        "p_random_at_least_system": 1.317461266922123e-07
+      },
+      "r@1_tiou_0.3": {
+        "label": "R@1 tIoU≥0,3",
+        "system": 22.0,
+        "random_expected": 13.035499999999999,
+        "p_random_at_least_system": 0.00040782971123773214
+      },
+      "r@1_tiou_0.5": {
+        "label": "R@1 tIoU≥0,5",
+        "system": 11.0,
+        "random_expected": 5.914,
+        "p_random_at_least_system": 0.008025354721804127
+      },
+      "r@5_tiou_0.3": {
+        "label": "R@5 tIoU≥0,3",
+        "system": 35.0,
+        "random_expected": 24.6625,
+        "p_random_at_least_system": 0.0015137088089554004
+      },
+      "r@5_tiou_0.5": {
+        "label": "R@5 tIoU≥0,5",
+        "system": 15.0,
+        "random_expected": 11.220000000000004,
+        "p_random_at_least_system": 0.10436833453384994
+      },
+      "miou": {
+        "label": "mIoU top 1",
+        "system": 0.26304090313029194,
+        "random_expected": 0.16377743020273572
+      }
+    }
+  },
+  "Đa ngữ": {
+    "split": "dev",
+    "n_queries": 60,
+    "n_simulations": 2000,
+    "seed": 0,
+    "min_gap_s": 5.0,
+    "metrics": {
+      "hit@1": {
+        "label": "Hit@1",
+        "system": 15.0,
+        "random_expected": 10.328,
+        "p_random_at_least_system": 0.05959933177082882
+      },
+      "hit@5": {
+        "label": "Hit@5",
+        "system": 46.0,
+        "random_expected": 34.23749999999999,
+        "p_random_at_least_system": 0.00021093402094877957
+      },
+      "r@1_tiou_0.3": {
+        "label": "R@1 tIoU≥0,3",
+        "system": 15.0,
+        "random_expected": 11.738499999999998,
+        "p_random_at_least_system": 0.130739793576214
+      },
+      "r@1_tiou_0.5": {
+        "label": "R@1 tIoU≥0,5",
+        "system": 8.0,
+        "random_expected": 4.0840000000000005,
+        "p_random_at_least_system": 0.02937212710652741
+      },
+      "r@5_tiou_0.3": {
+        "label": "R@5 tIoU≥0,3",
+        "system": 29.0,
+        "random_expected": 23.976999999999997,
+        "p_random_at_least_system": 0.08730914293694648
+      },
+      "r@5_tiou_0.5": {
+        "label": "R@5 tIoU≥0,5",
+        "system": 13.0,
+        "random_expected": 8.3095,
+        "p_random_at_least_system": 0.04850906034788921
+      },
+      "miou": {
+        "label": "mIoU top 1",
+        "system": 0.19309638477133587,
+        "random_expected": 0.14015813368251145
+      }
+    }
+  }
+}
