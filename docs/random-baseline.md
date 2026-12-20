@@ -33,5 +33,6 @@ Chạy ngày 2026-12-20 trên `dev` (60 truy vấn có đáp án, nhãn đã rev
 - p coi 60 truy vấn là độc lập, trong khi chúng thuộc 16 video nên có tương quan: p có khuynh hướng nhỏ hơn thực tế. 24 giá trị p trong bảng không được hiệu chỉnh nhiều phép thử, nên chỉ đọc p như thước đo mô tả.
 - Mốc keyframe xấp xỉ: lưới lấy mẫu dựa trên thời lượng video (0,5 giây, tối đa 512 frame), không phản ánh việc loại frame trùng của index thật (benchmark dùng ngưỡng trùng 1,0 nên thực tế gần như không loại).
 - Chỉ `dev`. Mô phỏng 2000 lần cho sai số ngẫu nhiên cỡ vài phần trăm của kỳ vọng.
+- `evaluation/random_baseline.py` được thêm **sau khi** chốt và chạy test cuối (2026-12-20), nên `python -m evaluation.final_test_freeze check` báo đây là "mã nguồn mới sau khi chốt". Điều này đúng như dự kiến: script chỉ đọc báo cáo `dev`, từ chối `--split test`, và không tham gia vào kết quả test nào. Các file mã đã chốt khác không đổi.
 
 Chạy lại: `python -m evaluation.random_baseline --report <báo cáo dev> [--report ...] --simulations 2000 --seed 0 --markdown <file>`.
