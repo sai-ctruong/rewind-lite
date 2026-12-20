@@ -1,0 +1,579 @@
+{
+  "schema_version": 1,
+  "source_language": "vi",
+  "input_sha256": "ad255eaad90477113d0d523004b9a5afa06fc17086747bf2b978b520208a1d09",
+  "variants": {
+    "nfd": "Unicode phân rã (NFD): dấu tách thành ký tự riêng; mô phỏng đầu vào chưa chuẩn hóa",
+    "nodiac": "bỏ toàn bộ dấu, đ thành d; mô phỏng gõ không dấu",
+    "seg": "tách từ underthesea, âm tiết của từ ghép nối bằng '_' (định dạng kiểu PhoBERT)"
+  },
+  "segmenter": {
+    "name": "underthesea",
+    "version": "9.5.0",
+    "call": "word_tokenize(text, format='text')"
+  },
+  "n_queries": 80,
+  "nfc_restores_original": true,
+  "queries": {
+    "v2-vi-005": {
+      "vi": "Người phụ nữ mặc áo đỏ đưa cốc lên miệng uống",
+      "split": "dev",
+      "nfd": "Người phụ nữ mặc áo đỏ đưa cốc lên miệng uống",
+      "nodiac": "Nguoi phu nu mac ao do dua coc len mieng uong",
+      "seg": "Người phụ_nữ mặc áo đỏ đưa cốc lên miệng uống"
+    },
+    "v2-vi-006": {
+      "vi": "Người phụ nữ áo đỏ cúi xem tờ báo trên bàn ăn",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ cúi xem tờ báo trên bàn ăn",
+      "nodiac": "Nguoi phu nu ao do cui xem to bao tren ban an",
+      "seg": "Người phụ_nữ áo đỏ cúi xem tờ báo trên bàn ăn"
+    },
+    "v2-vi-007": {
+      "vi": "Chiếc cốc màu nâu nằm cạnh hộp ngũ cốc ở bàn ăn",
+      "split": "dev",
+      "nfd": "Chiếc cốc màu nâu nằm cạnh hộp ngũ cốc ở bàn ăn",
+      "nodiac": "Chiec coc mau nau nam canh hop ngu coc o ban an",
+      "seg": "Chiếc cốc màu nâu nằm cạnh hộp_ngũ_cốc ở bàn ăn"
+    },
+    "v2-vi-008": {
+      "vi": "Người phụ nữ áo đỏ ngồi một mình tại bàn ăn sáng",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ ngồi một mình tại bàn ăn sáng",
+      "nodiac": "Nguoi phu nu ao do ngoi mot minh tai ban an sang",
+      "seg": "Người phụ_nữ áo đỏ ngồi một_mình tại bàn ăn sáng"
+    },
+    "v2-vi-009": {
+      "vi": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát",
+      "nodiac": "Nguoi phu nu ao do dung thia an tu chiec bat",
+      "seg": "Người phụ_nữ áo đỏ dùng thìa ăn từ chiếc bát"
+    },
+    "v2-vi-010": {
+      "vi": "Người phụ nữ mặc áo đỏ nâng chiếc cốc lên uống ở giữa đoạn",
+      "split": "dev",
+      "nfd": "Người phụ nữ mặc áo đỏ nâng chiếc cốc lên uống ở giữa đoạn",
+      "nodiac": "Nguoi phu nu mac ao do nang chiec coc len uong o giua doan",
+      "seg": "Người phụ_nữ mặc áo đỏ nâng chiếc cốc lên uống ở giữa đoạn"
+    },
+    "v2-vi-011": {
+      "vi": "Hộp ngũ cốc Krave nằm ở phía trước bàn ăn",
+      "split": "dev",
+      "nfd": "Hộp ngũ cốc Krave nằm ở phía trước bàn ăn",
+      "nodiac": "Hop ngu coc Krave nam o phia truoc ban an",
+      "seg": "Hộp_ngũ_cốc Krave nằm ở phía trước bàn ăn"
+    },
+    "v2-vi-012": {
+      "vi": "Trên bàn ăn có bát và hộp ngũ cốc trước mặt người áo đỏ",
+      "split": "dev",
+      "nfd": "Trên bàn ăn có bát và hộp ngũ cốc trước mặt người áo đỏ",
+      "nodiac": "Tren ban an co bat va hop ngu coc truoc mat nguoi ao do",
+      "seg": "Trên bàn ăn có bát và hộp_ngũ_cốc trước mặt người áo đỏ"
+    },
+    "v2-vi-017": {
+      "vi": "Người phụ nữ áo màu be nghiêng ấm trắng để rót vào cốc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo màu be nghiêng ấm trắng để rót vào cốc",
+      "nodiac": "Nguoi phu nu ao mau be nghieng am trang de rot vao coc",
+      "seg": "Người phụ_nữ áo màu be nghiêng ấm trắng để rót vào cốc"
+    },
+    "v2-vi-018": {
+      "vi": "Người phụ nữ áo màu be đọc báo trong bữa sáng",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo màu be đọc báo trong bữa sáng",
+      "nodiac": "Nguoi phu nu ao mau be doc bao trong bua sang",
+      "seg": "Người phụ_nữ áo màu be đọc báo trong bữa sáng"
+    },
+    "v2-vi-019": {
+      "vi": "Ấm điện màu trắng đặt trên bàn cạnh hộp ngũ cốc",
+      "split": "dev",
+      "nfd": "Ấm điện màu trắng đặt trên bàn cạnh hộp ngũ cốc",
+      "nodiac": "Am dien mau trang dat tren ban canh hop ngu coc",
+      "seg": "Ấm điện màu trắng đặt trên bàn cạnh hộp_ngũ cốc"
+    },
+    "v2-vi-020": {
+      "vi": "Người phụ nữ mặc áo be vừa xem tài liệu vừa ngồi ở bàn ăn",
+      "split": "dev",
+      "nfd": "Người phụ nữ mặc áo be vừa xem tài liệu vừa ngồi ở bàn ăn",
+      "nodiac": "Nguoi phu nu mac ao be vua xem tai lieu vua ngoi o ban an",
+      "seg": "Người phụ_nữ mặc áo_be vừa xem tài_liệu vừa ngồi ở bàn ăn"
+    },
+    "v2-vi-021": {
+      "vi": "Người phụ nữ áo be nhấc ấm trắng trên bàn ăn",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be nhấc ấm trắng trên bàn ăn",
+      "nodiac": "Nguoi phu nu ao be nhac am trang tren ban an",
+      "seg": "Người phụ_nữ áo_be nhấc ấm trắng trên bàn ăn"
+    },
+    "v2-vi-022": {
+      "vi": "Người phụ nữ áo be cầm hộp ngũ cốc trong lúc chuẩn bị bữa sáng",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be cầm hộp ngũ cốc trong lúc chuẩn bị bữa sáng",
+      "nodiac": "Nguoi phu nu ao be cam hop ngu coc trong luc chuan bi bua sang",
+      "seg": "Người phụ_nữ áo be cầm hộp_ngũ_cốc trong lúc chuẩn_bị bữa sáng"
+    },
+    "v2-vi-023": {
+      "vi": "Người phụ nữ áo be đưa cốc đồ uống lên miệng",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be đưa cốc đồ uống lên miệng",
+      "nodiac": "Nguoi phu nu ao be dua coc do uong len mieng",
+      "seg": "Người phụ_nữ áo_be đưa_cốc đồ uống lên miệng"
+    },
+    "v2-vi-024": {
+      "vi": "Trên bàn của người áo be có ấm trắng và hộp ngũ cốc",
+      "split": "dev",
+      "nfd": "Trên bàn của người áo be có ấm trắng và hộp ngũ cốc",
+      "nodiac": "Tren ban cua nguoi ao be co am trang va hop ngu coc",
+      "seg": "Trên bàn của người áo_be có ấm trắng và hộp_ngũ cốc"
+    },
+    "v2-vi-033": {
+      "vi": "Người đàn ông áo sơ mi kẻ đỏ ăn bằng thìa tại bàn",
+      "split": "dev",
+      "nfd": "Người đàn ông áo sơ mi kẻ đỏ ăn bằng thìa tại bàn",
+      "nodiac": "Nguoi dan ong ao so mi ke do an bang thia tai ban",
+      "seg": "Người đàn_ông áo sơ_mi kẻ đỏ_ăn bằng thìa tại bàn"
+    },
+    "v2-vi-034": {
+      "vi": "Người đàn ông áo kẻ đỏ nhận đĩa đồ ăn tại bàn ăn",
+      "split": "dev",
+      "nfd": "Người đàn ông áo kẻ đỏ nhận đĩa đồ ăn tại bàn ăn",
+      "nodiac": "Nguoi dan ong ao ke do nhan dia do an tai ban an",
+      "seg": "Người đàn_ông áo kẻ đỏ nhận đĩa đồ_ăn tại bàn ăn"
+    },
+    "v2-vi-035": {
+      "vi": "Chiếc cốc màu xanh lá đặt cạnh hộp đồ ăn của người áo kẻ đỏ",
+      "split": "dev",
+      "nfd": "Chiếc cốc màu xanh lá đặt cạnh hộp đồ ăn của người áo kẻ đỏ",
+      "nodiac": "Chiec coc mau xanh la dat canh hop do an cua nguoi ao ke do",
+      "seg": "Chiếc cốc màu xanh lá đặt cạnh hộp đồ_ăn của người áo kẻ đỏ"
+    },
+    "v2-vi-036": {
+      "vi": "Đĩa trái cây đặt trước người đàn ông mặc áo kẻ đỏ",
+      "split": "dev",
+      "nfd": "Đĩa trái cây đặt trước người đàn ông mặc áo kẻ đỏ",
+      "nodiac": "Dia trai cay dat truoc nguoi dan ong mac ao ke do",
+      "seg": "Đĩa trái_cây đặt trước người đàn_ông mặc áo kẻ đỏ"
+    },
+    "v2-vi-037": {
+      "vi": "Người phụ nữ mặc áo khoác xám được người khác mang dụng cụ ăn tới",
+      "split": "dev",
+      "nfd": "Người phụ nữ mặc áo khoác xám được người khác mang dụng cụ ăn tới",
+      "nodiac": "Nguoi phu nu mac ao khoac xam duoc nguoi khac mang dung cu an toi",
+      "seg": "Người phụ_nữ mặc áo_khoác xám được người khác mang dụng_cụ ăn tới"
+    },
+    "v2-vi-040": {
+      "vi": "Đĩa trái cây nằm cạnh người phụ nữ mặc áo khoác xám",
+      "split": "dev",
+      "nfd": "Đĩa trái cây nằm cạnh người phụ nữ mặc áo khoác xám",
+      "nodiac": "Dia trai cay nam canh nguoi phu nu mac ao khoac xam",
+      "seg": "Đĩa trái_cây nằm cạnh người phụ_nữ mặc áo_khoác xám"
+    },
+    "v2-vi-041": {
+      "vi": "Người phụ nữ áo khoác xám uống nước từ cốc xanh lá",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo khoác xám uống nước từ cốc xanh lá",
+      "nodiac": "Nguoi phu nu ao khoac xam uong nuoc tu coc xanh la",
+      "seg": "Người phụ_nữ áo_khoác xám uống nước từ cốc xanh lá"
+    },
+    "v2-vi-042": {
+      "vi": "Chiếc cốc xanh lá ở cạnh đĩa hoa quả của người áo khoác xám",
+      "split": "dev",
+      "nfd": "Chiếc cốc xanh lá ở cạnh đĩa hoa quả của người áo khoác xám",
+      "nodiac": "Chiec coc xanh la o canh dia hoa qua cua nguoi ao khoac xam",
+      "seg": "Chiếc cốc xanh lá ở cạnh đĩa hoa_quả của người áo_khoác xám"
+    },
+    "v2-vi-043": {
+      "vi": "Người phụ nữ áo khoác xám cắn quả táo màu đỏ",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo khoác xám cắn quả táo màu đỏ",
+      "nodiac": "Nguoi phu nu ao khoac xam can qua tao mau do",
+      "seg": "Người phụ_nữ áo_khoác xám cắn quả táo màu đỏ"
+    },
+    "v2-vi-044": {
+      "vi": "Người phụ nữ mặc áo khoác xám ăn từ hộp đồ ăn đặt trên chiếc bát",
+      "split": "dev",
+      "nfd": "Người phụ nữ mặc áo khoác xám ăn từ hộp đồ ăn đặt trên chiếc bát",
+      "nodiac": "Nguoi phu nu mac ao khoac xam an tu hop do an dat tren chiec bat",
+      "seg": "Người phụ_nữ mặc áo_khoác xám ăn từ hộp đồ_ăn đặt trên chiếc bát"
+    },
+    "v2-vi-045": {
+      "vi": "Người phụ nữ tóc sẫm áo xám cầm thức ăn ở bàn",
+      "split": "dev",
+      "nfd": "Người phụ nữ tóc sẫm áo xám cầm thức ăn ở bàn",
+      "nodiac": "Nguoi phu nu toc sam ao xam cam thuc an o ban",
+      "seg": "Người phụ_nữ tóc sẫm áo xám cầm thức_ăn ở bàn"
+    },
+    "v2-vi-046": {
+      "vi": "Người khác đứng cạnh người phụ nữ tóc sẫm đang ngồi ăn",
+      "split": "dev",
+      "nfd": "Người khác đứng cạnh người phụ nữ tóc sẫm đang ngồi ăn",
+      "nodiac": "Nguoi khac dung canh nguoi phu nu toc sam dang ngoi an",
+      "seg": "Người khác đứng cạnh người phụ_nữ tóc sẫm đang ngồi ăn"
+    },
+    "v2-vi-047": {
+      "vi": "Người phụ nữ tóc sẫm áo xám ăn tại bàn có trái cây",
+      "split": "dev",
+      "nfd": "Người phụ nữ tóc sẫm áo xám ăn tại bàn có trái cây",
+      "nodiac": "Nguoi phu nu toc sam ao xam an tai ban co trai cay",
+      "seg": "Người phụ_nữ tóc sẫm áo xám ăn tại bàn có trái_cây"
+    },
+    "v2-vi-048": {
+      "vi": "Một người đứng bên phải bàn ăn của người phụ nữ tóc sẫm",
+      "split": "dev",
+      "nfd": "Một người đứng bên phải bàn ăn của người phụ nữ tóc sẫm",
+      "nodiac": "Mot nguoi dung ben phai ban an cua nguoi phu nu toc sam",
+      "seg": "Một người đứng bên phải bàn ăn của người phụ_nữ tóc sẫm"
+    },
+    "v2-vi-049": {
+      "vi": "Người phụ nữ tóc sẫm áo xám uống từ cốc xanh lá",
+      "split": "dev",
+      "nfd": "Người phụ nữ tóc sẫm áo xám uống từ cốc xanh lá",
+      "nodiac": "Nguoi phu nu toc sam ao xam uong tu coc xanh la",
+      "seg": "Người phụ_nữ tóc sẫm áo xám uống từ cốc xanh lá"
+    },
+    "v2-vi-050": {
+      "vi": "Người phụ nữ tóc sẫm áo xám ăn từ chiếc đĩa",
+      "split": "dev",
+      "nfd": "Người phụ nữ tóc sẫm áo xám ăn từ chiếc đĩa",
+      "nodiac": "Nguoi phu nu toc sam ao xam an tu chiec dia",
+      "seg": "Người phụ_nữ tóc sẫm áo xám ăn từ chiếc đĩa"
+    },
+    "v2-vi-051": {
+      "vi": "Người phụ nữ tóc sẫm áo xám quay sang phải",
+      "split": "dev",
+      "nfd": "Người phụ nữ tóc sẫm áo xám quay sang phải",
+      "nodiac": "Nguoi phu nu toc sam ao xam quay sang phai",
+      "seg": "Người phụ_nữ tóc sẫm áo xám quay sang phải"
+    },
+    "v2-vi-052": {
+      "vi": "Người phụ nữ áo xám cầm cốc xanh lá lần nữa",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo xám cầm cốc xanh lá lần nữa",
+      "nodiac": "Nguoi phu nu ao xam cam coc xanh la lan nua",
+      "seg": "Người phụ_nữ áo xám cầm_cốc xanh lá lần nữa"
+    },
+    "v2-vi-053": {
+      "vi": "Người phụ nữ áo hồng nhạt ăn từ chiếc đĩa",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo hồng nhạt ăn từ chiếc đĩa",
+      "nodiac": "Nguoi phu nu ao hong nhat an tu chiec dia",
+      "seg": "Người phụ_nữ áo hồng_nhạt ăn từ chiếc đĩa"
+    },
+    "v2-vi-054": {
+      "vi": "Một phụ nữ khác đi vào phía bên phải bàn ăn của người áo hồng",
+      "split": "dev",
+      "nfd": "Một phụ nữ khác đi vào phía bên phải bàn ăn của người áo hồng",
+      "nodiac": "Mot phu nu khac di vao phia ben phai ban an cua nguoi ao hong",
+      "seg": "Một phụ_nữ khác đi vào phía bên phải bàn ăn của người áo hồng"
+    },
+    "v2-vi-056": {
+      "vi": "Người đứng bên phải đưa thêm bát cho người ngồi áo hồng",
+      "split": "dev",
+      "nfd": "Người đứng bên phải đưa thêm bát cho người ngồi áo hồng",
+      "nodiac": "Nguoi dung ben phai dua them bat cho nguoi ngoi ao hong",
+      "seg": "Người đứng bên phải đưa thêm bát cho người ngồi áo hồng"
+    },
+    "v2-vi-057": {
+      "vi": "Người phụ nữ áo hồng nhạt uống từ cốc xanh lá",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo hồng nhạt uống từ cốc xanh lá",
+      "nodiac": "Nguoi phu nu ao hong nhat uong tu coc xanh la",
+      "seg": "Người phụ_nữ áo hồng_nhạt uống từ cốc xanh lá"
+    },
+    "v2-vi-058": {
+      "vi": "Người phụ nữ áo hồng nhạt ăn tại bàn trước khi có người tới",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo hồng nhạt ăn tại bàn trước khi có người tới",
+      "nodiac": "Nguoi phu nu ao hong nhat an tai ban truoc khi co nguoi toi",
+      "seg": "Người phụ_nữ áo hồng_nhạt ăn tại bàn trước khi có người tới"
+    },
+    "v2-vi-059": {
+      "vi": "Một người bước đến cạnh người phụ nữ áo hồng nhạt",
+      "split": "dev",
+      "nfd": "Một người bước đến cạnh người phụ nữ áo hồng nhạt",
+      "nodiac": "Mot nguoi buoc den canh nguoi phu nu ao hong nhat",
+      "seg": "Một người bước đến cạnh người phụ_nữ áo hồng nhạt"
+    },
+    "v2-vi-060": {
+      "vi": "Người đứng cạnh thu dọn đĩa trên bàn của người áo hồng",
+      "split": "dev",
+      "nfd": "Người đứng cạnh thu dọn đĩa trên bàn của người áo hồng",
+      "nodiac": "Nguoi dung canh thu don dia tren ban cua nguoi ao hong",
+      "seg": "Người đứng cạnh thu_dọn đĩa trên bàn của người áo hồng"
+    },
+    "v2-vi-065": {
+      "vi": "Người phụ nữ áo đỏ viết lên tờ giấy ở bàn làm việc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ viết lên tờ giấy ở bàn làm việc",
+      "nodiac": "Nguoi phu nu ao do viet len to giay o ban lam viec",
+      "seg": "Người phụ_nữ áo đỏ viết lên tờ giấy ở bàn làm_việc"
+    },
+    "v2-vi-066": {
+      "vi": "Người phụ nữ áo đỏ gõ bàn phím máy tính xách tay",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ gõ bàn phím máy tính xách tay",
+      "nodiac": "Nguoi phu nu ao do go ban phim may tinh xach tay",
+      "seg": "Người phụ_nữ áo đỏ gõ bàn_phím máy_tính_xách tay"
+    },
+    "v2-vi-067": {
+      "vi": "Người phụ nữ áo đỏ cầm cốc xanh lá tại bàn làm việc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ cầm cốc xanh lá tại bàn làm việc",
+      "nodiac": "Nguoi phu nu ao do cam coc xanh la tai ban lam viec",
+      "seg": "Người phụ_nữ áo đỏ cầm_cốc xanh lá tại bàn làm_việc"
+    },
+    "v2-vi-069": {
+      "vi": "Người phụ nữ áo đỏ uống từ cốc màu xanh lá tại bàn làm việc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ uống từ cốc màu xanh lá tại bàn làm việc",
+      "nodiac": "Nguoi phu nu ao do uong tu coc mau xanh la tai ban lam viec",
+      "seg": "Người phụ_nữ áo đỏ uống từ cốc màu xanh lá tại bàn làm_việc"
+    },
+    "v2-vi-070": {
+      "vi": "Người phụ nữ áo đỏ viết chữ lên tờ giấy cạnh laptop",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ viết chữ lên tờ giấy cạnh laptop",
+      "nodiac": "Nguoi phu nu ao do viet chu len to giay canh laptop",
+      "seg": "Người phụ_nữ áo đỏ viết chữ lên tờ giấy cạnh laptop"
+    },
+    "v2-vi-071": {
+      "vi": "Người phụ nữ áo đỏ dùng máy tính xách tay sau khi uống",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ dùng máy tính xách tay sau khi uống",
+      "nodiac": "Nguoi phu nu ao do dung may tinh xach tay sau khi uong",
+      "seg": "Người phụ_nữ áo đỏ dùng máy_tính_xách_tay sau khi uống"
+    },
+    "v2-vi-072": {
+      "vi": "Máy tính xách tay mở trên bàn cạnh người phụ nữ áo đỏ",
+      "split": "dev",
+      "nfd": "Máy tính xách tay mở trên bàn cạnh người phụ nữ áo đỏ",
+      "nodiac": "May tinh xach tay mo tren ban canh nguoi phu nu ao do",
+      "seg": "Máy_tính_xách_tay mở trên bàn cạnh người phụ_nữ áo đỏ"
+    },
+    "v2-vi-073": {
+      "vi": "Người phụ nữ áo khoác xám gõ bàn phím máy tính xách tay",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo khoác xám gõ bàn phím máy tính xách tay",
+      "nodiac": "Nguoi phu nu ao khoac xam go ban phim may tinh xach tay",
+      "seg": "Người phụ_nữ áo_khoác xám gõ bàn_phím máy_tính_xách tay"
+    },
+    "v2-vi-074": {
+      "vi": "Người phụ nữ áo khoác xám cúi viết trên giấy ở bàn làm việc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo khoác xám cúi viết trên giấy ở bàn làm việc",
+      "nodiac": "Nguoi phu nu ao khoac xam cui viet tren giay o ban lam viec",
+      "seg": "Người phụ_nữ áo_khoác xám cúi viết trên giấy ở bàn làm_việc"
+    },
+    "v2-vi-075": {
+      "vi": "Chai đồ uống nắp cam đứng bên phải tờ giấy",
+      "split": "dev",
+      "nfd": "Chai đồ uống nắp cam đứng bên phải tờ giấy",
+      "nodiac": "Chai do uong nap cam dung ben phai to giay",
+      "seg": "Chai đồ uống nắp cam_đứng bên phải tờ giấy"
+    },
+    "v2-vi-076": {
+      "vi": "Người phụ nữ áo khoác xám đưa tay chạm vào tai khi làm việc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo khoác xám đưa tay chạm vào tai khi làm việc",
+      "nodiac": "Nguoi phu nu ao khoac xam dua tay cham vao tai khi lam viec",
+      "seg": "Người phụ_nữ áo_khoác xám đưa tay chạm vào tai khi làm_việc"
+    },
+    "v2-vi-077": {
+      "vi": "Người phụ nữ áo be gõ bàn phím máy tính xách tay",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be gõ bàn phím máy tính xách tay",
+      "nodiac": "Nguoi phu nu ao be go ban phim may tinh xach tay",
+      "seg": "Người phụ_nữ áo_be gõ bàn_phím máy_tính_xách tay"
+    },
+    "v2-vi-078": {
+      "vi": "Người phụ nữ áo be viết lên giấy bằng bút màu đỏ",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be viết lên giấy bằng bút màu đỏ",
+      "nodiac": "Nguoi phu nu ao be viet len giay bang but mau do",
+      "seg": "Người phụ_nữ áo_be viết lên giấy bằng bút màu đỏ"
+    },
+    "v2-vi-079": {
+      "vi": "Người phụ nữ áo be uống từ chai nắp cam ở bàn làm việc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be uống từ chai nắp cam ở bàn làm việc",
+      "nodiac": "Nguoi phu nu ao be uong tu chai nap cam o ban lam viec",
+      "seg": "Người phụ_nữ áo be uống từ chai nắp cam ở bàn làm_việc"
+    },
+    "v2-vi-080": {
+      "vi": "Chai đồ uống nắp cam nằm bên phải tờ giấy của người áo be",
+      "split": "dev",
+      "nfd": "Chai đồ uống nắp cam nằm bên phải tờ giấy của người áo be",
+      "nodiac": "Chai do uong nap cam nam ben phai to giay cua nguoi ao be",
+      "seg": "Chai đồ uống nắp cam nằm bên phải tờ giấy của người áo be"
+    },
+    "v2-vi-081": {
+      "vi": "Người phụ nữ áo be viết lên tờ giấy cạnh máy tính xách tay",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be viết lên tờ giấy cạnh máy tính xách tay",
+      "nodiac": "Nguoi phu nu ao be viet len to giay canh may tinh xach tay",
+      "seg": "Người phụ_nữ áo_be viết lên tờ giấy cạnh máy_tính_xách tay"
+    },
+    "v2-vi-082": {
+      "vi": "Người phụ nữ áo be gõ bàn phím rồi nhìn về tờ giấy",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be gõ bàn phím rồi nhìn về tờ giấy",
+      "nodiac": "Nguoi phu nu ao be go ban phim roi nhin ve to giay",
+      "seg": "Người phụ_nữ áo_be gõ bàn_phím rồi nhìn về tờ giấy"
+    },
+    "v2-vi-083": {
+      "vi": "Người phụ nữ áo be cầm bút màu đỏ trên tờ giấy",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be cầm bút màu đỏ trên tờ giấy",
+      "nodiac": "Nguoi phu nu ao be cam but mau do tren to giay",
+      "seg": "Người phụ_nữ áo_be cầm bút màu đỏ trên tờ giấy"
+    },
+    "v2-vi-084": {
+      "vi": "Máy tính xách tay mở bên trái người phụ nữ áo be",
+      "split": "dev",
+      "nfd": "Máy tính xách tay mở bên trái người phụ nữ áo be",
+      "nodiac": "May tinh xach tay mo ben trai nguoi phu nu ao be",
+      "seg": "Máy_tính_xách_tay mở bên trái người phụ_nữ áo be"
+    },
+    "v3-vi-002": {
+      "vi": "Người đàn ông áo xám nhấc gói ngũ cốc màu vàng lên phía trên bát",
+      "split": "test",
+      "nfd": "Người đàn ông áo xám nhấc gói ngũ cốc màu vàng lên phía trên bát",
+      "nodiac": "Nguoi dan ong ao xam nhac goi ngu coc mau vang len phia tren bat",
+      "seg": "Người đàn_ông áo xám nhấc gói_ngũ_cốc màu vàng lên phía trên bát"
+    },
+    "v3-vi-003": {
+      "vi": "Người đàn ông áo xám cầm hộp ngũ cốc đỏ lên và nghiêng về phía bát",
+      "split": "test",
+      "nfd": "Người đàn ông áo xám cầm hộp ngũ cốc đỏ lên và nghiêng về phía bát",
+      "nodiac": "Nguoi dan ong ao xam cam hop ngu coc do len va nghieng ve phia bat",
+      "seg": "Người đàn_ông áo xám cầm hộp_ngũ_cốc đỏ lên và nghiêng về phía bát"
+    },
+    "v3-vi-004": {
+      "vi": "Người đàn ông áo xám nghiêng hộp màu trắng trên bát ăn sáng",
+      "split": "test",
+      "nfd": "Người đàn ông áo xám nghiêng hộp màu trắng trên bát ăn sáng",
+      "nodiac": "Nguoi dan ong ao xam nghieng hop mau trang tren bat an sang",
+      "seg": "Người đàn_ông áo xám nghiêng hộp màu trắng trên bát ăn sáng"
+    },
+    "v3-vi-005": {
+      "vi": "Người đàn ông áo xám chuyển chiếc hộp trắng ra gần mép trước của bàn",
+      "split": "test",
+      "nfd": "Người đàn ông áo xám chuyển chiếc hộp trắng ra gần mép trước của bàn",
+      "nodiac": "Nguoi dan ong ao xam chuyen chiec hop trang ra gan mep truoc cua ban",
+      "seg": "Người đàn_ông áo xám chuyển chiếc hộp trắng ra gần mép trước của bàn"
+    },
+    "v3-vi-008": {
+      "vi": "Người phụ nữ áo xanh đưa cốc màu nâu lên miệng uống",
+      "split": "test",
+      "nfd": "Người phụ nữ áo xanh đưa cốc màu nâu lên miệng uống",
+      "nodiac": "Nguoi phu nu ao xanh dua coc mau nau len mieng uong",
+      "seg": "Người phụ_nữ áo xanh đưa_cốc màu nâu lên miệng uống"
+    },
+    "v3-vi-009": {
+      "vi": "Người phụ nữ áo xanh nhấc hộp ngũ cốc màu đỏ lên trước mặt",
+      "split": "test",
+      "nfd": "Người phụ nữ áo xanh nhấc hộp ngũ cốc màu đỏ lên trước mặt",
+      "nodiac": "Nguoi phu nu ao xanh nhac hop ngu coc mau do len truoc mat",
+      "seg": "Người phụ_nữ áo xanh nhấc hộp_ngũ_cốc màu đỏ lên trước mặt"
+    },
+    "v3-vi-010": {
+      "vi": "Người phụ nữ áo xanh đưa cốc màu nâu lên miệng",
+      "split": "test",
+      "nfd": "Người phụ nữ áo xanh đưa cốc màu nâu lên miệng",
+      "nodiac": "Nguoi phu nu ao xanh dua coc mau nau len mieng",
+      "seg": "Người phụ_nữ áo xanh đưa_cốc màu nâu lên miệng"
+    },
+    "v3-vi-012": {
+      "vi": "Người đàn ông áo xám bước tới cạnh người phụ nữ và cầm tờ giấy trắng",
+      "split": "test",
+      "nfd": "Người đàn ông áo xám bước tới cạnh người phụ nữ và cầm tờ giấy trắng",
+      "nodiac": "Nguoi dan ong ao xam buoc toi canh nguoi phu nu va cam to giay trang",
+      "seg": "Người đàn_ông áo xám bước tới cạnh người phụ_nữ và cầm tờ giấy trắng"
+    },
+    "v3-vi-015": {
+      "vi": "Người đàn ông áo xám nhấc chiếc đĩa trắng trên bàn và mang đi",
+      "split": "test",
+      "nfd": "Người đàn ông áo xám nhấc chiếc đĩa trắng trên bàn và mang đi",
+      "nodiac": "Nguoi dan ong ao xam nhac chiec dia trang tren ban va mang di",
+      "seg": "Người đàn_ông áo xám nhấc chiếc đĩa trắng trên bàn và mang đi"
+    },
+    "v2-abs-003": {
+      "vi": "Người phụ nữ áo đỏ dùng đũa để ăn mì",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ dùng đũa để ăn mì",
+      "nodiac": "Nguoi phu nu ao do dung dua de an mi",
+      "seg": "Người phụ_nữ áo đỏ dùng đũa để ăn mì"
+    },
+    "v2-abs-004": {
+      "vi": "Người phụ nữ áo đỏ viết bằng bút trên tập giấy",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ viết bằng bút trên tập giấy",
+      "nodiac": "Nguoi phu nu ao do viet bang but tren tap giay",
+      "seg": "Người phụ_nữ áo đỏ viết bằng bút trên tập giấy"
+    },
+    "v2-abs-007": {
+      "vi": "Người phụ nữ áo be gõ bàn phím khi ngồi ăn sáng",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be gõ bàn phím khi ngồi ăn sáng",
+      "nodiac": "Nguoi phu nu ao be go ban phim khi ngoi an sang",
+      "seg": "Người phụ_nữ áo_be gõ bàn_phím khi ngồi ăn sáng"
+    },
+    "v2-abs-008": {
+      "vi": "Người phụ nữ áo be cắt trái cây bằng dao trên bàn ăn",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be cắt trái cây bằng dao trên bàn ăn",
+      "nodiac": "Nguoi phu nu ao be cat trai cay bang dao tren ban an",
+      "seg": "Người phụ_nữ áo_be cắt trái_cây bằng dao trên bàn ăn"
+    },
+    "v2-abs-011": {
+      "vi": "Người đàn ông áo kẻ đỏ đeo tai nghe khi ăn",
+      "split": "dev",
+      "nfd": "Người đàn ông áo kẻ đỏ đeo tai nghe khi ăn",
+      "nodiac": "Nguoi dan ong ao ke do deo tai nghe khi an",
+      "seg": "Người đàn_ông áo kẻ đỏ đeo tai nghe khi ăn"
+    },
+    "v2-abs-013": {
+      "vi": "Người phụ nữ áo khoác xám uống từ ấm trà trắng",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo khoác xám uống từ ấm trà trắng",
+      "nodiac": "Nguoi phu nu ao khoac xam uong tu am tra trang",
+      "seg": "Người phụ_nữ áo_khoác xám uống từ ấm trà trắng"
+    },
+    "v2-abs-014": {
+      "vi": "Người phụ nữ tóc sẫm áo xám nấu ăn bằng chảo",
+      "split": "dev",
+      "nfd": "Người phụ nữ tóc sẫm áo xám nấu ăn bằng chảo",
+      "nodiac": "Nguoi phu nu toc sam ao xam nau an bang chao",
+      "seg": "Người phụ_nữ tóc sẫm áo xám nấu_ăn bằng chảo"
+    },
+    "v2-abs-015": {
+      "vi": "Người phụ nữ tóc sẫm áo xám cầm hộp ngũ cốc",
+      "split": "dev",
+      "nfd": "Người phụ nữ tóc sẫm áo xám cầm hộp ngũ cốc",
+      "nodiac": "Nguoi phu nu toc sam ao xam cam hop ngu coc",
+      "seg": "Người phụ_nữ tóc sẫm áo xám cầm hộp_ngũ cốc"
+    },
+    "v2-abs-016": {
+      "vi": "Người phụ nữ áo hồng nhạt gõ bàn phím máy tính",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo hồng nhạt gõ bàn phím máy tính",
+      "nodiac": "Nguoi phu nu ao hong nhat go ban phim may tinh",
+      "seg": "Người phụ_nữ áo hồng_nhạt gõ bàn_phím máy_tính"
+    },
+    "v2-abs-019": {
+      "vi": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát ở bàn làm việc",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát ở bàn làm việc",
+      "nodiac": "Nguoi phu nu ao do dung thia an tu chiec bat o ban lam viec",
+      "seg": "Người phụ_nữ áo đỏ dùng thìa ăn từ chiếc bát ở bàn làm_việc"
+    },
+    "v2-abs-020": {
+      "vi": "Người phụ nữ áo be ăn quả táo tại bàn có máy tính",
+      "split": "dev",
+      "nfd": "Người phụ nữ áo be ăn quả táo tại bàn có máy tính",
+      "nodiac": "Nguoi phu nu ao be an qua tao tai ban co may tinh",
+      "seg": "Người phụ_nữ áo be ăn quả_táo tại bàn có máy_tính"
+    }
+  }
+}

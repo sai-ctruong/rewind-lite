@@ -30,6 +30,11 @@ data/*
 data/annotations/*
 !data/annotations/*.json
 !data/annotations/*.md
+# Bằng chứng review (log, file người review điền, tóm tắt): cần commit để kiểm tra được nguồn gốc nhãn.
+!data/annotations/reviews/
+# File zip kết quả tải từ Kaggle: bản gốc đã được chép vào docs/benchmark-results/.
+/rq*-results*.zip
+/final-test-results*.zip
 /video-test.mp4
 *.mp4
 *.mov

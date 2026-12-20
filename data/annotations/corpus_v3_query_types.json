@@ -1,0 +1,713 @@
+{
+  "schema_version": 1,
+  "definitions": {
+    "temporal_cue": "có từ/ngữ chỉ thứ tự hoặc vị trí thời gian (rồi, sau khi, trước khi, lần nữa, trong lúc, khi, vừa...vừa, ở giữa đoạn); 'và' nối hai hành động không tính",
+    "spatial_relation": "vị trí tương đối giữa hai thực thể (cạnh, bên phải/trái, trước mặt, phía trên, gần, đặt trên vật khác); 'trên bàn' và hướng cơ thể không tính",
+    "multi_entity": "từ hai thực thể (người hoặc vật) là các bên của một quan hệ (vị trí, trao nhận, rót vào, đến gần) hoặc được liệt kê song song; đối tượng của hành động đơn, dụng cụ và mốc nền không tính"
+  },
+  "status": "human_verified",
+  "reviewer": "Trần Minh Huy",
+  "reviewed_at": "2026-12-20",
+  "n_queries": 69,
+  "n_human": 69,
+  "n_ai_draft": 0,
+  "n_changed_by_human": 3,
+  "types": {
+    "v2-vi-005": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-006": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-007": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-008": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-009": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-010": {
+      "split": "dev",
+      "types": [
+        "temporal_cue"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-011": {
+      "split": "dev",
+      "types": [
+        "spatial_relation"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-012": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-017": {
+      "split": "dev",
+      "types": [
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-018": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-019": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-020": {
+      "split": "dev",
+      "types": [
+        "temporal_cue"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-021": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-022": {
+      "split": "dev",
+      "types": [
+        "temporal_cue"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-023": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-024": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho",
+      "human_note": "Ban đầu điền 0. Sửa thành K;N ngày 2026-12-20: liệt kê ấm và hộp là N, người gắn tính trên bàn của người là K."
+    },
+    "v2-vi-033": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-034": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-035": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-036": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-037": {
+      "split": "dev",
+      "types": [
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-040": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac",
+      "human_note": "Ban đầu điền K. Sửa thành K;N ngày 2026-12-20 sau khi rà nhất quán (cùng dạng v2-vi-036 và v2-vi-072)."
+    },
+    "v2-vi-041": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-042": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-043": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-044": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-045": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-046": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-047": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "mo_ho",
+      "human_note": "Ban đầu điền N. Sửa thành 0 ngày 2026-12-20: bàn có trái cây là bối cảnh (cùng dạng v2-vi-006 và v2-vi-008)."
+    },
+    "v2-vi-048": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-049": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-050": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-051": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-052": {
+      "split": "dev",
+      "types": [
+        "temporal_cue"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-053": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-054": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-056": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-057": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-058": {
+      "split": "dev",
+      "types": [
+        "temporal_cue",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-059": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-060": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-065": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-066": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-067": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-069": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-070": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-071": {
+      "split": "dev",
+      "types": [
+        "temporal_cue"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-072": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-073": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-074": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-075": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-076": {
+      "split": "dev",
+      "types": [
+        "temporal_cue"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-077": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-078": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac",
+      "human_note": "Ban đầu điền N. Sửa thành 0 ngày 2026-12-20: bút là dụng cụ, giấy là đối tượng của hành động."
+    },
+    "v2-vi-079": {
+      "split": "dev",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-080": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-081": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-082": {
+      "split": "dev",
+      "types": [
+        "temporal_cue"
+      ],
+      "source": "human",
+      "ai_types": [
+        "temporal_cue"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v2-vi-083": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v2-vi-084": {
+      "split": "dev",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v3-vi-002": {
+      "split": "test",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v3-vi-003": {
+      "split": "test",
+      "types": [
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v3-vi-004": {
+      "split": "test",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v3-vi-005": {
+      "split": "test",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation"
+      ],
+      "ai_confidence": "chac"
+    },
+    "v3-vi-008": {
+      "split": "test",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v3-vi-009": {
+      "split": "test",
+      "types": [
+        "spatial_relation"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v3-vi-010": {
+      "split": "test",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "chac"
+    },
+    "v3-vi-012": {
+      "split": "test",
+      "types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "source": "human",
+      "ai_types": [
+        "spatial_relation",
+        "multi_entity"
+      ],
+      "ai_confidence": "mo_ho"
+    },
+    "v3-vi-015": {
+      "split": "test",
+      "types": [],
+      "source": "human",
+      "ai_types": [],
+      "ai_confidence": "mo_ho"
+    }
+  }
+}

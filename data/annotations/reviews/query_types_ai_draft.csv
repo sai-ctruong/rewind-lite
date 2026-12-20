@@ -1,0 +1,70 @@
+query_id,ai_types,ai_confidence,ai_note
+v2-vi-005,0,chac,
+v2-vi-006,0,chac,"'trên bàn ăn' là bối cảnh, không tính K"
+v2-vi-007,K;N,chac,"cốc cạnh hộp ngũ cốc"
+v2-vi-008,0,chac,"'một mình' không tính N"
+v2-vi-009,0,chac,"thìa là dụng cụ, bát là nguồn của hành động đơn"
+v2-vi-010,T,chac,"'ở giữa đoạn'"
+v2-vi-011,K,mo_ho,"'phía trước bàn ăn': mốc là bàn nền nên không tính N"
+v2-vi-012,K;N,chac,"bát và hộp ngũ cốc trước mặt người"
+v2-vi-017,N,mo_ho,"ấm rót vào cốc: hai vật là hai bên của hành động"
+v2-vi-018,0,chac,"'trong bữa sáng' là bối cảnh, không phải chỉ thứ tự"
+v2-vi-019,K;N,chac,"ấm điện cạnh hộp ngũ cốc"
+v2-vi-020,T,chac,"'vừa...vừa'"
+v2-vi-021,0,chac,
+v2-vi-022,T,chac,"'trong lúc chuẩn bị bữa sáng'"
+v2-vi-023,0,chac,
+v2-vi-024,N,mo_ho,"liệt kê ấm và hộp; 'trên bàn của người' là bối cảnh"
+v2-vi-033,0,chac,
+v2-vi-034,0,mo_ho,"'nhận' ngụ ý có người đưa nhưng câu không nêu người thứ hai"
+v2-vi-035,K;N,chac,"cốc cạnh hộp đồ ăn của người"
+v2-vi-036,K;N,chac,"đĩa đặt trước người"
+v2-vi-037,N,chac,"hai người: người nhận và người mang tới"
+v2-vi-040,K;N,chac,"đĩa cạnh người"
+v2-vi-041,0,chac,
+v2-vi-042,K;N,chac,"cốc cạnh đĩa hoa quả"
+v2-vi-043,0,chac,
+v2-vi-044,K;N,mo_ho,"hộp đặt trên bát"
+v2-vi-045,0,chac,
+v2-vi-046,K;N,chac,"người khác đứng cạnh người phụ nữ"
+v2-vi-047,0,mo_ho,"'bàn có trái cây' là chi tiết bối cảnh"
+v2-vi-048,K;N,chac,"người đứng bên phải bàn của người phụ nữ"
+v2-vi-049,0,chac,
+v2-vi-050,0,chac,
+v2-vi-051,0,mo_ho,"'quay sang phải' là hướng cơ thể, không phải quan hệ giữa hai thực thể"
+v2-vi-052,T,chac,"'lần nữa'"
+v2-vi-053,0,chac,
+v2-vi-054,K;N,chac,"phụ nữ khác đi vào bên phải bàn"
+v2-vi-056,K;N,chac,"người bên phải đưa bát cho người ngồi"
+v2-vi-057,0,chac,
+v2-vi-058,T;N,chac,"'trước khi có người tới', hai người"
+v2-vi-059,K;N,chac,"người bước đến cạnh người phụ nữ"
+v2-vi-060,K;N,chac,"người đứng cạnh thu dọn đĩa của người áo hồng"
+v2-vi-065,0,chac,
+v2-vi-066,0,chac,
+v2-vi-067,0,chac,
+v2-vi-069,0,chac,
+v2-vi-070,K;N,mo_ho,"tờ giấy cạnh laptop"
+v2-vi-071,T,chac,"'sau khi uống'"
+v2-vi-072,K;N,chac,"laptop cạnh người"
+v2-vi-073,0,chac,
+v2-vi-074,0,mo_ho,"'viết trên giấy' là đối tượng của hành động, không phải quan hệ vị trí"
+v2-vi-075,K;N,chac,"chai bên phải tờ giấy"
+v2-vi-076,T,chac,"'khi làm việc'"
+v2-vi-077,0,chac,
+v2-vi-078,0,chac,
+v2-vi-079,0,chac,
+v2-vi-080,K;N,chac,"chai bên phải tờ giấy"
+v2-vi-081,K;N,mo_ho,"tờ giấy cạnh máy tính"
+v2-vi-082,T,chac,"'rồi'"
+v2-vi-083,K;N,mo_ho,"bút ở trên tờ giấy"
+v2-vi-084,K;N,chac,"laptop bên trái người"
+v3-vi-002,K;N,chac,"gói ngũ cốc phía trên bát"
+v3-vi-003,K;N,mo_ho,"'về phía bát'; 'lên và nghiêng' là chuỗi hành động nối bằng 'và', không tính T"
+v3-vi-004,K;N,chac,"hộp nghiêng trên bát"
+v3-vi-005,K,chac,"'gần mép trước của bàn': mốc là bàn nền nên không tính N"
+v3-vi-008,0,chac,
+v3-vi-009,K,mo_ho,"'trước mặt' so với chính người cầm"
+v3-vi-010,0,chac,
+v3-vi-012,K;N,mo_ho,"bước tới cạnh người phụ nữ; chuỗi hai hành động nối bằng 'và'"
+v3-vi-015,0,mo_ho,"'nhấc ... và mang đi' là chuỗi nối bằng 'và'; 'trên bàn' là bối cảnh"

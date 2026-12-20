@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "source_language": "vi",
+  "target_language": "en",
+  "model": {
+    "id": "Helsinki-NLP/opus-mt-vi-en",
+    "revision": "5611f34634b72de0608b1238a4e02845ca285f3e"
+  },
+  "generation": {
+    "num_beams": 4,
+    "max_length": 128
+  },
+  "created_at": "2026-12-18T15:28:59+00:00",
+  "n_translated_this_run": 0,
+  "input_sha256": "d6f36f75d1a99959b0194b3c6c4c522aebfda937b7ec3a678077c8b7571d9247",
+  "translations": {
+    "v2-vi-005": {
+      "vi": "Người phụ nữ mặc áo đỏ đưa cốc lên miệng uống",
+      "split": "dev",
+      "en_machine": "The woman in red puts the cup to her mouth.",
+      "en_reviewed": null
+    },
+    "v2-vi-006": {
+      "vi": "Người phụ nữ áo đỏ cúi xem tờ tài liệu trên bàn ăn",
+      "split": "dev",
+      "en_machine": "The woman in red bent over to see the document on the table.",
+      "en_reviewed": null
+    },
+    "v2-vi-007": {
+      "vi": "Chiếc cốc màu trắng nằm cạnh hộp ngũ cốc ở bàn ăn",
+      "split": "dev",
+      "en_machine": "The white cup is next to the cereal box at the table.",
+      "en_reviewed": null
+    },
+    "v2-vi-008": {
+      "vi": "Người phụ nữ áo đỏ ngồi một mình tại bàn ăn sáng",
+      "split": "dev",
+      "en_machine": "The woman in red sat alone at the breakfast table.",
+      "en_reviewed": null
+    },
+    "v2-vi-009": {
+      "vi": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát",
+      "split": "dev",
+      "en_machine": "The woman in red eats from the bowl.",
+      "en_reviewed": "The woman in red uses a spoon to eat from the bowl."
+    },
+    "v2-vi-010": {
+      "vi": "Người phụ nữ mặc áo đỏ nâng chiếc cốc lên uống ở cuối đoạn",
+      "split": "dev",
+      "en_machine": "The woman in the red shirt raised the cup to drink at the end of the sentence",
+      "en_reviewed": "The woman in a red top lifts the cup to drink near the end of the clip."
+    },
+    "v2-vi-011": {
+      "vi": "Hộp ngũ cốc Brave nằm ở phía trước bàn ăn",
+      "split": "dev",
+      "en_machine": "The Brave cereal box is in front of the table.",
+      "en_reviewed": "The Brave cereal box is at the front of the dining table."
+    },
+    "v2-vi-012": {
+      "vi": "Trên bàn ăn có bát và hộp ngũ cốc trước mặt người áo đỏ",
+      "split": "dev",
+      "en_machine": "There's dishes on the table and cereal boxes in front of the red man.",
+      "en_reviewed": "On the dining table there are a bowl and a cereal box in front of the person in red."
+    },
+    "v2-vi-017": {
+      "vi": "Người phụ nữ áo màu be nghiêng ấm trắng để rót vào cốc",
+      "split": "dev",
+      "en_machine": "The woman in the color bergabe leans in white to pour into the cup",
+      "en_reviewed": "The woman in a beige top tilts the white kettle to pour into the cup."
+    },
+    "v2-vi-018": {
+      "vi": "Người phụ nữ áo màu be đọc tập giấy trong bữa sáng",
+      "split": "dev",
+      "en_machine": "The woman in the color beige reads the notebook during breakfast.",
+      "en_reviewed": "The woman in a beige top reads a stack of papers during breakfast."
+    },
+    "v2-vi-019": {
+      "vi": "Ấm điện màu trắng đặt trên bàn cạnh hộp ngũ cốc",
+      "split": "dev",
+      "en_machine": "White electric warm on the table next to the grain box",
+      "en_reviewed": "A white electric kettle sits on the table next to the cereal box."
+    },
+    "v2-vi-020": {
+      "vi": "Người phụ nữ mặc áo be vừa xem tài liệu vừa ngồi ở bàn ăn",
+      "split": "dev",
+      "en_machine": "The woman in the beige while watching the material sat at the table",
+      "en_reviewed": "The woman in a beige top sits at the dining table while looking at a document."
+    },
+    "v2-vi-021": {
+      "vi": "Người phụ nữ áo be nhấc ấm trắng trên bàn ăn",
+      "split": "dev",
+      "en_machine": "The woman in the bead lifts white warm on the table",
+      "en_reviewed": "The woman in a beige top picks up the white kettle on the dining table."
+    },
+    "v2-vi-022": {
+      "vi": "Người phụ nữ áo be cầm hộp ngũ cốc trong lúc chuẩn bị bữa sáng",
+      "split": "dev",
+      "en_machine": "The woman in the berry box holding her cereal while she's preparing her breakfast.",
+      "en_reviewed": "The woman in a beige top holds a cereal box while preparing breakfast."
+    },
+    "v2-vi-023": {
+      "vi": "Người phụ nữ áo be đưa cốc đồ uống lên miệng",
+      "split": "dev",
+      "en_machine": "The woman in a beagle put her cup to her mouth.",
+      "en_reviewed": "The woman in a beige top raises a cup of drink to her mouth."
+    },
+    "v2-vi-024": {
+      "vi": "Trên bàn của người áo be có ấm trắng và hộp ngũ cốc",
+      "split": "dev",
+      "en_machine": "On the man's table was white warm and cereal boxes",
+      "en_reviewed": "On the table of the person in the beige top there are a white kettle and a cereal box."
+    },
+    "v2-vi-033": {
+      "vi": "Người đàn ông áo sơ mi kẻ đỏ ăn bằng thìa tại bàn",
+      "split": "dev",
+      "en_machine": "The man in the shirt the red one eats spoons at the table.",
+      "en_reviewed": "The man in a red-striped shirt eats with a spoon at the table."
+    },
+    "v2-vi-034": {
+      "vi": "Người đàn ông áo kẻ đỏ nhận chiếc bát tại bàn ăn",
+      "split": "dev",
+      "en_machine": "The red man received the bowl at the table.",
+      "en_reviewed": "The man in the red-striped shirt receives the bowl at the dining table."
+    },
+    "v2-vi-035": {
+      "vi": "Chiếc cốc màu xanh lá đặt cạnh bát ăn của người áo kẻ đỏ",
+      "split": "dev",
+      "en_machine": "The green cup is next to the red man's dish.",
+      "en_reviewed": "The green cup is placed next to the bowl of the person in the red-striped shirt."
+    },
+    "v2-vi-036": {
+      "vi": "Đĩa trái cây đặt trước người đàn ông mặc áo kẻ đỏ",
+      "split": "dev",
+      "en_machine": "The fruit plate set before the red man in the red man's shirt",
+      "en_reviewed": "The fruit plate is placed in front of the man in the red-striped shirt."
+    },
+    "v2-vi-037": {
+      "vi": "Người phụ nữ mặc áo khoác xám được người khác mang thức ăn đến",
+      "split": "dev",
+      "en_machine": "The woman in the gray coat was brought food.",
+      "en_reviewed": "The woman in the gray jacket is brought food by someone else."
+    },
+    "v2-vi-038": {
+      "vi": "Người mặc áo khoác xám ngồi trước chiếc bát cạnh đĩa hoa quả",
+      "split": "dev",
+      "en_machine": "The one in the gray jacket sitting in front of the bowl next to the fruit plate.",
+      "en_reviewed": "The person in the gray jacket sits in front of a bowl next to the fruit plate."
+    },
+    "v2-vi-039": {
+      "vi": "Người phụ nữ áo khoác xám uống từ chai nhỏ",
+      "split": "dev",
+      "en_machine": "The woman in the gray coat drank from the small bottle.",
+      "en_reviewed": null
+    },
+    "v2-vi-040": {
+      "vi": "Đĩa trái cây nằm cạnh người phụ nữ mặc áo khoác xám",
+      "split": "dev",
+      "en_machine": "The fruit plate lies next to the woman in the gray jacket.",
+      "en_reviewed": null
+    },
+    "v2-vi-041": {
+      "vi": "Người phụ nữ áo khoác xám uống nước từ cốc xanh lá",
+      "split": "dev",
+      "en_machine": "The woman in gray coat drinks water from the green cup.",
+      "en_reviewed": null
+    },
+    "v2-vi-042": {
+      "vi": "Chiếc cốc xanh lá ở cạnh đĩa hoa quả của người áo khoác xám",
+      "split": "dev",
+      "en_machine": "The green cup is next to the gray jacket's fruit plate.",
+      "en_reviewed": "The green cup is next to the fruit plate of the person in the gray jacket."
+    },
+    "v2-vi-043": {
+      "vi": "Người phụ nữ áo khoác xám cắn quả táo màu đỏ",
+      "split": "dev",
+      "en_machine": "The woman in the gray jacket bit the red apple.",
+      "en_reviewed": null
+    },
+    "v2-vi-044": {
+      "vi": "Người phụ nữ mặc áo khoác xám ăn từ chiếc bát",
+      "split": "dev",
+      "en_machine": "The woman in the gray jacket ate from the bowl.",
+      "en_reviewed": null
+    },
+    "v2-vi-045": {
+      "vi": "Người phụ nữ tóc sẫm áo xám cầm thức ăn ở bàn",
+      "split": "dev",
+      "en_machine": "The dark-haired woman with the food at the table.",
+      "en_reviewed": "The dark-haired woman in a gray top holds food at the table."
+    },
+    "v2-vi-046": {
+      "vi": "Người khác đứng cạnh người phụ nữ tóc sẫm đang ngồi ăn",
+      "split": "dev",
+      "en_machine": "Others stand next to the dark-haired woman who's eating.",
+      "en_reviewed": "Another person stands next to the dark-haired woman who is sitting and eating."
+    },
+    "v2-vi-047": {
+      "vi": "Người phụ nữ tóc sẫm áo xám ăn tại bàn có trái cây",
+      "split": "dev",
+      "en_machine": "The dark-haired woman in gray eats fruit at the table.",
+      "en_reviewed": "The dark-haired woman in a gray top eats at a table with fruit on it."
+    },
+    "v2-vi-048": {
+      "vi": "Một người đứng bên phải bàn ăn của người phụ nữ tóc sẫm",
+      "split": "dev",
+      "en_machine": "A man standing on the right table of a dark-haired woman.",
+      "en_reviewed": "A person stands to the right of the dark-haired woman's dining table."
+    },
+    "v2-vi-049": {
+      "vi": "Người phụ nữ tóc sẫm áo xám uống từ cốc xanh lá",
+      "split": "dev",
+      "en_machine": "The dark-haired woman in gray drinks from the green cup.",
+      "en_reviewed": null
+    },
+    "v2-vi-050": {
+      "vi": "Người phụ nữ tóc sẫm áo xám ăn từ chiếc bát",
+      "split": "dev",
+      "en_machine": "The dark-haired woman was eating from the bowl.",
+      "en_reviewed": null
+    },
+    "v2-vi-051": {
+      "vi": "Người phụ nữ tóc sẫm áo xám quay sang phải và giơ tay",
+      "split": "dev",
+      "en_machine": "The dark-haired woman turned right and raised her hand",
+      "en_reviewed": null
+    },
+    "v2-vi-052": {
+      "vi": "Người phụ nữ áo xám cầm cốc xanh lá lần nữa",
+      "split": "dev",
+      "en_machine": "The woman in the gray with the green cup again.",
+      "en_reviewed": "The woman in a gray top holds the green cup again."
+    },
+    "v2-vi-053": {
+      "vi": "Người phụ nữ áo hồng nhạt ăn từ chiếc đĩa",
+      "split": "dev",
+      "en_machine": "The pale pink woman from the plate",
+      "en_reviewed": "The woman in a light pink top eats from the plate."
+    },
+    "v2-vi-054": {
+      "vi": "Một phụ nữ khác đi vào phía bên phải bàn ăn của người áo hồng",
+      "split": "dev",
+      "en_machine": "Another woman came to the right of the pink man's table.",
+      "en_reviewed": "Another woman walks in on the right side of the dining table of the person in the pink top."
+    },
+    "v2-vi-055": {
+      "vi": "Người đứng cạnh mang đồ ăn đến cho người phụ nữ áo hồng",
+      "split": "dev",
+      "en_machine": "The next person brings the woman some food in pink.",
+      "en_reviewed": "The person standing nearby brings food to the woman in the pink top."
+    },
+    "v2-vi-056": {
+      "vi": "Người đứng bên phải đưa thêm đĩa cho người ngồi áo hồng",
+      "split": "dev",
+      "en_machine": "The person on the right gives the plate to the man in the pink shirt.",
+      "en_reviewed": "The person standing on the right hands another plate to the seated person in the pink top."
+    },
+    "v2-vi-057": {
+      "vi": "Người phụ nữ áo hồng nhạt uống từ cốc xanh lá",
+      "split": "dev",
+      "en_machine": "The light pink woman drinks from the green cup.",
+      "en_reviewed": "The woman in a light pink top drinks from the green cup."
+    },
+    "v2-vi-058": {
+      "vi": "Người phụ nữ áo hồng nhạt ăn tại bàn trước khi có người tới",
+      "split": "dev",
+      "en_machine": "The pale pink woman ate at the table before someone came.",
+      "en_reviewed": "The woman in a light pink top eats at the table before someone arrives."
+    },
+    "v2-vi-059": {
+      "vi": "Một người bước đến cạnh người phụ nữ áo hồng nhạt",
+      "split": "dev",
+      "en_machine": "A man walks up to a pale pink woman.",
+      "en_reviewed": "A person walks up next to the woman in a light pink top."
+    },
+    "v2-vi-060": {
+      "vi": "Người đứng cạnh thu dọn đĩa trên bàn của người áo hồng",
+      "split": "dev",
+      "en_machine": "The one standing next to collect dishes on the pink man's table",
+      "en_reviewed": "The person standing nearby clears the plates on the table of the person in the pink top."
+    },
+    "v2-vi-065": {
+      "vi": "Người phụ nữ áo đỏ viết lên tờ giấy ở bàn làm việc",
+      "split": "dev",
+      "en_machine": "The woman in red wrote on the paper at the desk.",
+      "en_reviewed": null
+    },
+    "v2-vi-066": {
+      "vi": "Người phụ nữ áo đỏ gõ bàn phím máy tính xách tay",
+      "split": "dev",
+      "en_machine": "The woman in red knocked on the laptop keyboard",
+      "en_reviewed": "The woman in red types on the laptop keyboard."
+    },
+    "v2-vi-067": {
+      "vi": "Người phụ nữ áo đỏ cầm cốc xanh lá tại bàn làm việc",
+      "split": "dev",
+      "en_machine": "The woman in red with the green cup at her desk.",
+      "en_reviewed": "The woman in red holds the green cup at her desk."
+    },
+    "v2-vi-068": {
+      "vi": "Người phụ nữ áo đỏ mở tập giấy đặt cạnh laptop",
+      "split": "dev",
+      "en_machine": "The woman in the red shirt opens the notebook next to the laptop.",
+      "en_reviewed": "The woman in a red top opens the stack of papers next to the laptop."
+    },
+    "v2-vi-069": {
+      "vi": "Người phụ nữ áo đỏ uống từ cốc màu xanh lá tại bàn làm việc",
+      "split": "dev",
+      "en_machine": "The woman in red drank from the green cup at the desk.",
+      "en_reviewed": null
+    },
+    "v2-vi-070": {
+      "vi": "Người phụ nữ áo đỏ viết chữ lên tờ giấy cạnh laptop",
+      "split": "dev",
+      "en_machine": "The woman in the red on the paper next to the laptop.",
+      "en_reviewed": "The woman in red writes on the sheet of paper next to the laptop."
+    },
+    "v2-vi-071": {
+      "vi": "Người phụ nữ áo đỏ dùng máy tính xách tay sau khi uống",
+      "split": "dev",
+      "en_machine": "The woman in red used her laptop after drinking",
+      "en_reviewed": null
+    },
+    "v2-vi-072": {
+      "vi": "Máy tính xách tay mở trên bàn cạnh người phụ nữ áo đỏ",
+      "split": "dev",
+      "en_machine": "The laptop opens on the table next to the woman in red",
+      "en_reviewed": "The laptop is open on the table next to the woman in red."
+    },
+    "v2-vi-073": {
+      "vi": "Người phụ nữ áo khoác xám gõ bàn phím máy tính xách tay",
+      "split": "dev",
+      "en_machine": "The woman in gray jacket knocked on the laptop keyboard",
+      "en_reviewed": "The woman in a gray jacket types on the laptop keyboard."
+    },
+    "v2-vi-074": {
+      "vi": "Người phụ nữ áo khoác xám cúi viết trên giấy ở bàn làm việc",
+      "split": "dev",
+      "en_machine": "The woman in gray coat bent on paper at the desk",
+      "en_reviewed": "The woman in a gray jacket leans over and writes on paper at the desk."
+    },
+    "v2-vi-075": {
+      "vi": "Chai đồ uống nắp cam đứng bên phải tờ giấy",
+      "split": "dev",
+      "en_machine": "The orange bottle on the right side of the paper",
+      "en_reviewed": "The drink bottle with an orange cap stands to the right of the sheet of paper."
+    },
+    "v2-vi-076": {
+      "vi": "Người phụ nữ áo khoác xám đưa tay chạm vào tai khi làm việc",
+      "split": "dev",
+      "en_machine": "The woman in the gray coat puts her hands on her ear at work.",
+      "en_reviewed": "The woman in a gray jacket touches her ear with her hand while working."
+    },
+    "v2-vi-077": {
+      "vi": "Người phụ nữ áo be gõ bàn phím máy tính xách tay",
+      "split": "dev",
+      "en_machine": "The woman in the bebeth typed on the laptop keyboard",
+      "en_reviewed": "The woman in a beige top types on the laptop keyboard."
+    },
+    "v2-vi-078": {
+      "vi": "Người phụ nữ áo be viết lên giấy bằng bút màu đỏ",
+      "split": "dev",
+      "en_machine": "The woman in the beige wrote on paper in the red pen",
+      "en_reviewed": "The woman in a beige top writes on paper with a red pen."
+    },
+    "v2-vi-079": {
+      "vi": "Người phụ nữ áo be uống từ chai nắp cam ở bàn làm việc",
+      "split": "dev",
+      "en_machine": "The woman in the berry dress from the orange bottle at her desk.",
+      "en_reviewed": "The woman in a beige top drinks from the bottle with the orange cap at the desk."
+    },
+    "v2-vi-080": {
+      "vi": "Chai đồ uống nắp cam nằm bên phải tờ giấy của người áo be",
+      "split": "dev",
+      "en_machine": "The orange drink is on the right side of the bergag's paper.",
+      "en_reviewed": "The drink bottle with an orange cap is to the right of the sheet of paper of the person in the beige top."
+    },
+    "v2-vi-081": {
+      "vi": "Người phụ nữ áo be viết lên tờ giấy cạnh máy tính xách tay",
+      "split": "dev",
+      "en_machine": "The woman in the beige wrote on the paper next to the laptop",
+      "en_reviewed": "The woman in a beige top writes on the sheet of paper next to the laptop."
+    },
+    "v2-vi-082": {
+      "vi": "Người phụ nữ áo be gõ bàn phím rồi nhìn về tờ giấy",
+      "split": "dev",
+      "en_machine": "The woman in the bebet knocked on the keyboard and looked at the paper",
+      "en_reviewed": "The woman in a beige top types on the keyboard and then looks at the sheet of paper."
+    },
+    "v2-vi-083": {
+      "vi": "Người phụ nữ áo be cầm bút màu đỏ trên tờ giấy",
+      "split": "dev",
+      "en_machine": "The woman with the red pen on the paper",
+      "en_reviewed": "The woman in a beige top holds a red pen over the sheet of paper."
+    },
+    "v2-vi-084": {
+      "vi": "Máy tính xách tay mở bên trái người phụ nữ áo be",
+      "split": "dev",
+      "en_machine": "The laptop opens on the left side of the woman in a beige",
+      "en_reviewed": "The laptop is open to the left of the woman in a beige top."
+    },
+    "v3-vi-001": {
+      "vi": "Người đàn ông áo xám cầm thức ăn bằng hai tay đưa lên miệng",
+      "split": "test",
+      "en_machine": "The man in gray holds his food with two hands, and puts it to his mouth.",
+      "en_reviewed": null
+    },
+    "v3-vi-002": {
+      "vi": "Người đàn ông áo xám nhấc gói ngũ cốc màu đỏ lên phía trên bát",
+      "split": "test",
+      "en_machine": "The man in gray lifts his red cereal up to the top of the bowl.",
+      "en_reviewed": "The man in a gray top lifts the red cereal packet above the bowl."
+    },
+    "v3-vi-003": {
+      "vi": "Người đàn ông áo xám cầm hộp ngũ cốc đỏ lên và nghiêng về phía bát",
+      "split": "test",
+      "en_machine": "The gray man held the red cereal box up and tilted towards the bowl",
+      "en_reviewed": "The man in a gray top picks up the red cereal box and tilts it toward the bowl."
+    },
+    "v3-vi-004": {
+      "vi": "Người đàn ông áo xám nghiêng bình màu trắng trên bát ăn sáng",
+      "split": "test",
+      "en_machine": "The man in gray tilted the white jar on the breakfast bowl.",
+      "en_reviewed": "The man in a gray top tilts the white jug over the breakfast bowl."
+    },
+    "v3-vi-005": {
+      "vi": "Người đàn ông áo xám chuyển chiếc bình trắng ra gần mép trước của bàn",
+      "split": "test",
+      "en_machine": "The gray man turned the white vase near the front edge of the table",
+      "en_reviewed": "The man in a gray top moves the white jug near the front edge of the table."
+    },
+    "v3-vi-006": {
+      "vi": "Người phụ nữ áo xanh nghiêng người về phía bên trái bàn để lấy đồ",
+      "split": "test",
+      "en_machine": "The woman in blue leaned to the left side of the table to get her things.",
+      "en_reviewed": "The woman in a blue top leans toward the left side of the table to reach for something."
+    },
+    "v3-vi-007": {
+      "vi": "Người phụ nữ áo xanh cầm tờ giấy trắng ở bên phải chiếc bát",
+      "split": "test",
+      "en_machine": "The woman in the blue with the blank paper on the right side of the bowl.",
+      "en_reviewed": "The woman in a blue top holds a white sheet of paper to the right of the bowl."
+    },
+    "v3-vi-008": {
+      "vi": "Người phụ nữ áo xanh đưa cốc trong suốt lên miệng uống",
+      "split": "test",
+      "en_machine": "The woman in blue puts her glass through her mouth.",
+      "en_reviewed": "The woman in a blue top raises a transparent cup to her mouth to drink."
+    },
+    "v3-vi-009": {
+      "vi": "Người phụ nữ áo xanh nhấc hộp ngũ cốc màu đỏ lên trước mặt",
+      "split": "test",
+      "en_machine": "The woman in blue picks up the red cereal box in front of her face.",
+      "en_reviewed": "The woman in a blue top lifts the red cereal box up in front of her."
+    },
+    "v3-vi-010": {
+      "vi": "Người phụ nữ áo xanh đưa cốc trong suốt lên miệng",
+      "split": "test",
+      "en_machine": "The woman in blue puts her glass through her mouth.",
+      "en_reviewed": "The woman in a blue top raises a transparent cup to her mouth."
+    },
+    "v3-vi-011": {
+      "vi": "Người phụ nữ áo xanh trải tờ giấy trắng lớn sang bên phải bàn",
+      "split": "test",
+      "en_machine": "The woman in blue spreads the big white paper to the right of the table",
+      "en_reviewed": null
+    },
+    "v3-vi-012": {
+      "vi": "Người đàn ông áo xám bước tới cạnh người phụ nữ và cầm tờ giấy trắng",
+      "split": "test",
+      "en_machine": "The gray man walks up to the woman and takes the blank paper.",
+      "en_reviewed": "The man in a gray top walks up next to the woman and picks up a white sheet of paper."
+    },
+    "v3-vi-013": {
+      "vi": "Người đàn ông áo xám cúi xuống sắp lại đĩa hoa quả trên bàn",
+      "split": "test",
+      "en_machine": "The man in the gray shirt bent down, and he's going to be back on the fruit plate on the table.",
+      "en_reviewed": "The man in a gray top bends down and rearranges the fruit plate on the table."
+    },
+    "v3-vi-014": {
+      "vi": "Người phụ nữ áo kẻ ô đưa chai màu vàng lên miệng uống",
+      "split": "test",
+      "en_machine": "The woman in the umbrella put the yellow bottle to her mouth.",
+      "en_reviewed": "The woman in a checkered shirt raises a yellow bottle to her mouth to drink."
+    },
+    "v3-vi-015": {
+      "vi": "Người đàn ông áo xám nhấc chiếc đĩa trắng trên bàn và mang đi",
+      "split": "test",
+      "en_machine": "The man in the gray lifts the white plate on the table and takes it away.",
+      "en_reviewed": "The man in a gray top picks up the white plate from the table and carries it away."
+    },
+    "v2-abs-003": {
+      "vi": "Người phụ nữ áo đỏ dùng đũa để ăn mì",
+      "split": "dev",
+      "en_machine": "The woman in red uses the wand for noodles.",
+      "en_reviewed": "The woman in red uses chopsticks to eat noodles."
+    },
+    "v2-abs-004": {
+      "vi": "Người phụ nữ áo đỏ viết bằng bút trên tập giấy",
+      "split": "dev",
+      "en_machine": "The woman in red wrote a pen on the page.",
+      "en_reviewed": "The woman in red writes with a pen on a stack of papers."
+    },
+    "v2-abs-007": {
+      "vi": "Người phụ nữ áo be gõ bàn phím khi ngồi ăn sáng",
+      "split": "dev",
+      "en_machine": "The woman in the bellet while she's sitting at breakfast",
+      "en_reviewed": "The woman in a beige top types on a keyboard while sitting at breakfast."
+    },
+    "v2-abs-008": {
+      "vi": "Người phụ nữ áo be cắt trái cây bằng dao trên bàn ăn",
+      "split": "dev",
+      "en_machine": "The woman in the beige cut her fruit with a knife on the table.",
+      "en_reviewed": "The woman in a beige top cuts fruit with a knife on the dining table."
+    },
+    "v2-abs-011": {
+      "vi": "Người đàn ông áo kẻ đỏ đeo tai nghe khi ăn",
+      "split": "dev",
+      "en_machine": "The red man wore an earpiece when he ate.",
+      "en_reviewed": "The man in the red-striped shirt wears headphones while eating."
+    },
+    "v2-abs-013": {
+      "vi": "Người phụ nữ áo khoác xám uống từ ấm trà trắng",
+      "split": "dev",
+      "en_machine": "The woman in the gray coat drank from the white teapot.",
+      "en_reviewed": null
+    },
+    "v2-abs-014": {
+      "vi": "Người phụ nữ tóc sẫm áo xám nấu ăn bằng chảo",
+      "split": "dev",
+      "en_machine": "The dark-haired woman in gray cooking with pans.",
+      "en_reviewed": "The dark-haired woman in a gray top cooks with a frying pan."
+    },
+    "v2-abs-015": {
+      "vi": "Người phụ nữ tóc sẫm áo xám cầm hộp ngũ cốc",
+      "split": "dev",
+      "en_machine": "The dark-haired woman with the cereal box.",
+      "en_reviewed": "The dark-haired woman in a gray top holds a cereal box."
+    },
+    "v2-abs-016": {
+      "vi": "Người phụ nữ áo hồng nhạt gõ bàn phím máy tính",
+      "split": "dev",
+      "en_machine": "The light pink woman who knocks on the computer keyboard",
+      "en_reviewed": "The woman in a light pink top types on a computer keyboard."
+    },
+    "v2-abs-019": {
+      "vi": "Người phụ nữ áo đỏ dùng thìa ăn từ chiếc bát ở bàn làm việc",
+      "split": "dev",
+      "en_machine": "The woman in red is eating from the bowl at her desk.",
+      "en_reviewed": "The woman in red uses a spoon to eat from a bowl at the desk."
+    },
+    "v2-abs-020": {
+      "vi": "Người phụ nữ áo be ăn quả táo tại bàn có máy tính",
+      "split": "dev",
+      "en_machine": "The woman who ate an apple at the table had a computer.",
+      "en_reviewed": "The woman in a beige top eats an apple at the table with a computer."
+    }
+  },
+  "review_log": [
+    {
+      "reviewer": "Claude (AI) - ban nhap, chua co nguoi xac nhan",
+      "date": "2026-12-18",
+      "n_changed": 71
+    },
+    {
+      "reviewer": "Claude (AI) - ban nhap, chua co nguoi xac nhan",
+      "date": "2026-12-18",
+      "n_changed": 1
+    }
+  ]
+}
