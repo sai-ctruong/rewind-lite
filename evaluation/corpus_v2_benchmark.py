@@ -127,6 +127,16 @@ def select_queries(labels: list[dict], absent: list[dict], *,
              and row["query_id"] not in excluded])
 
 
+def query_text(label: dict, override: "dict[str, str] | None") -> str:
+    """Truy vấn thực sự đưa vào encoder: nhãn tiếng Việt, hoặc bản dịch nếu có override."""
+    if override is None:
+        return label["query"]
+    try:
+        return override[label["query_id"]]
+    except KeyError:
+        raise ValueError(f"thiếu truy vấn thay thế cho {label['query_id']}") from None
+
+
 def _prediction(hit) -> dict:
     return {"rank": hit.rank, "frame_id": hit.frame_id,
             "video_id": hit.video_id, "timestamp": hit.timestamp,
@@ -139,7 +149,9 @@ def run_benchmark(manifest_path: Path, labels_path: Path, absent_path: Path,
                   split: str = "all", index_root: Path | None = None,
                   exclude_query_ids: set[str] | None = None,
                   keyframe_min_gap_s: float = 0.0,
-                  temporal_peak_cap_s: float | None = None) -> dict:
+                  temporal_peak_cap_s: float | None = None,
+                  query_override: "dict[str, str] | None" = None,
+                  query_condition: "dict | None" = None) -> dict:
     """Index only annotated videos, then score each query within its source video."""
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     labels = json.loads(labels_path.read_text(encoding="utf-8"))
@@ -181,7 +193,8 @@ def run_benchmark(manifest_path: Path, labels_path: Path, absent_path: Path,
         source = sources[video_id]
         for label in [row for row in labels_run if row["video_id"] == video_id]:
             query_started = time.perf_counter()
-            hits = service.search(video_id, label["query"], top_k=5)
+            text = query_text(label, query_override)
+            hits = service.search(video_id, text, top_k=5)
             elapsed = time.perf_counter() - query_started
             scored = score_keyframes(entry, label, hits)
             positive_rows.append({"query_id": label["query_id"], "query": label["query"],
@@ -189,19 +202,22 @@ def run_benchmark(manifest_path: Path, labels_path: Path, absent_path: Path,
                                   "split": label["split"], "category": label["category"],
                                   "expected_presence": "present",
                                   "time_windows": label["time_windows"],
+                                  **({"query_used": text} if query_override else {}),
                                   "query_seconds": elapsed,
                                   "predictions": [_prediction(hit) for hit in hits], **scored})
-            temporal = service.search_temporal(video_id, label["query"], top_k=5,
+            temporal = service.search_temporal(video_id, text, top_k=5,
                                                use_detector=False)
             temporal_predictions[label["query_id"]] = [moment.to_dict()
                                                          for moment in temporal["moments"]]
         for label in [row for row in absent_run if row["video_id"] == video_id]:
             query_started = time.perf_counter()
-            hits = service.search(video_id, label["query"], top_k=5)
+            text = query_text(label, query_override)
+            hits = service.search(video_id, text, top_k=5)
             absent_rows.append({"query_id": label["query_id"], "query": label["query"],
                                 "video_id": video_id, "group_id": source["group_id"],
                                 "split": label["split"], "category": label["category"],
                                 "expected_presence": "absent",
+                                **({"query_used": text} if query_override else {}),
                                 "query_seconds": time.perf_counter() - query_started,
                                 "top_score": float(hits[0].score) if hits else -1.0,
                                 "predictions": [_prediction(hit) for hit in hits]})
@@ -242,6 +258,7 @@ def run_benchmark(manifest_path: Path, labels_path: Path, absent_path: Path,
                    "device": device, "sample_every_s": 0.5, "max_frames_per_video": 512,
                    "split": split,
                    "excluded_query_ids": sorted(exclude_query_ids or []),
+                   "query_condition": dict(query_condition or {"source": "vi"}),
                    "keyframe_min_gap_s": keyframe_min_gap_s,
                    "temporal_peak_cap_s": temporal_peak_cap_s,
                    "hist_duplicate_threshold": 1.0, "semantic_dedup_threshold": 1.0,
@@ -295,8 +312,32 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--exclude-query-id", action="append", default=[])
     parser.add_argument("--keyframe-min-gap-s", type=float, default=0.0)
     parser.add_argument("--temporal-peak-cap-s", type=float)
+    parser.add_argument("--query-source", choices=("vi", "en-machine", "en-reviewed"),
+                        default="vi",
+                        help="vi: truy vấn tiếng Việt gốc; en-*: bản dịch Việt→Anh (RQ1)")
+    parser.add_argument("--translations", type=Path,
+                        default=Path("data/annotations/corpus_v3_queries_en.json"))
+    parser.add_argument("--query-variant", choices=("nfd", "nodiac", "seg"),
+                        help="RQ3: biến thể tiền xử lý của chính câu tiếng Việt (chỉ dùng với "
+                             "--query-source vi)")
+    parser.add_argument("--query-variants-file", type=Path,
+                        default=Path("data/annotations/corpus_v3_queries_vi_variants.json"))
     args = parser.parse_args(argv)
+    if args.query_variant and args.query_source != "vi":
+        parser.error("--query-variant chỉ dùng với --query-source vi (không kết hợp với bản dịch)")
     try:
+        override = condition = None
+        if args.query_source != "vi" or args.query_variant:
+            from evaluation.translate_queries import collect_queries, load_translations
+            queries = collect_queries(json.loads(args.labels.read_text(encoding="utf-8")),
+                                      json.loads(args.absent.read_text(encoding="utf-8")))
+            if args.query_variant:
+                from evaluation.vi_preprocess import load_variant
+                override, condition = load_variant(args.query_variants_file, queries,
+                                                   args.query_variant)
+            else:
+                override, condition = load_translations(args.translations, queries,
+                                                        args.query_source)
         report = run_benchmark(args.manifest, args.labels, args.absent,
                                root=args.root.resolve(), output=args.output,
                                device=args.device, model_id=args.model_id,
@@ -304,7 +345,8 @@ def main(argv: list[str] | None = None) -> int:
                                index_root=args.index_root,
                                exclude_query_ids=set(args.exclude_query_id),
                                keyframe_min_gap_s=args.keyframe_min_gap_s,
-                               temporal_peak_cap_s=args.temporal_peak_cap_s)
+                               temporal_peak_cap_s=args.temporal_peak_cap_s,
+                               query_override=override, query_condition=condition)
     except (OSError, ValueError, RuntimeError) as exc:
         parser.exit(2, f"error: {exc}\n")
     print(json.dumps({"status": report["status"], "output": str(args.output),
