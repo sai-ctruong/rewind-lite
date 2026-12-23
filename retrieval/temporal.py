@@ -477,6 +477,7 @@ def propose_temporal_moments(
     score_type: str = "temporal_relevance",
     dark_frame_ids: Sequence[str] | set[str] | frozenset[str] | None = None,
     frame_lumas: Mapping[str, float] | None = None,
+    trace: dict | None = None,
 ) -> list[TemporalMoment]:
     """Convert frame-level scores into ranked ``TemporalMoment`` intervals (no YOLO)."""
     if not isinstance(config, TemporalConfig):
@@ -615,6 +616,34 @@ def propose_temporal_moments(
     # Deterministic sort: descending score, then earlier start, shorter/earlier end, IDs
     proposals.sort(key=lambda item: (-item[0], item[1], item[2], item[3]))
 
+    if trace is not None:
+        smoothed_by_id = {frame.frame_id: float(value)
+                          for frame, value in zip(frames, smoothed)}
+        trace["smoothed_by_id"] = smoothed_by_id
+        trace["proposals"] = list(proposals)
+    kept = suppress_temporal_proposals(proposals, config)
+    return [
+        TemporalMoment(
+            video_id=resolved_video_id,
+            t_start=t_start,
+            t_end=t_end,
+            rank=rank,
+            score=score,
+            evidence_frame_ids=evidence_ids,
+            score_type=score_type,
+            detections=None,
+            peak_frame_id=peak_fid,
+            peak_timestamp=peak_ts,
+        )
+        for rank, (score, t_start, t_end, evidence_ids, peak_fid, peak_ts) in enumerate(kept, 1)
+    ]
+
+
+def suppress_temporal_proposals(
+    proposals: Sequence[tuple[float, float, float, tuple[str, ...], str, float]],
+    config: TemporalConfig,
+) -> list[tuple[float, float, float, tuple[str, ...], str, float]]:
+    """Apply interval deduplication, temporal NMS and Top K in the supplied order."""
     # Deduplicate identical intervals and apply Temporal NMS
     kept: list[tuple[float, float, float, tuple[str, ...], str, float]] = []
     seen_intervals: set[tuple[float, float]] = set()
@@ -638,21 +667,7 @@ def propose_temporal_moments(
         if len(kept) >= config.top_k:
             break
 
-    return [
-        TemporalMoment(
-            video_id=resolved_video_id,
-            t_start=t_start,
-            t_end=t_end,
-            rank=rank,
-            score=score,
-            evidence_frame_ids=evidence_ids,
-            score_type=score_type,
-            detections=None,
-            peak_frame_id=peak_fid,
-            peak_timestamp=peak_ts,
-        )
-        for rank, (score, t_start, t_end, evidence_ids, peak_fid, peak_ts) in enumerate(kept, 1)
-    ]
+    return kept
 
 
 def score_video_frames(
