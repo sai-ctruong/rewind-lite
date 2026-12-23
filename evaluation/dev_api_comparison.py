@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import time
 from pathlib import Path
@@ -37,7 +38,9 @@ def run(labels: Path, controlled: Path, index_root: Path, output: Path,
         raise ValueError("API and benchmark must use the same encoder revision")
     if yolo:
         from retrieval.detector import DetectorConfig
-        service._get_detector_backend()._get_model(DetectorConfig())
+        detector_config = DetectorConfig()
+        backend = service._get_detector_backend()
+        backend._get_model(detector_config)
     cases = []
     conditions = {"off": {}, **({"on": {}} if yolo else {})}
     output.mkdir(parents=True, exist_ok=True)
@@ -84,6 +87,28 @@ def run(labels: Path, controlled: Path, index_root: Path, output: Path,
     summary["n_api_benchmark_mismatch"] = len(cases) - summary["n_api_benchmark_match"]
     if yolo:
         summary["n_ranks_changed"] = sum(c["ordered_ranks_changed"] for c in cases)
+        off_scores = {r["query_id"]: r for r in metrics["off"]["per_query"]}
+        on_scores = {r["query_id"]: r for r in metrics["on"]["per_query"]}
+        rank_changes = {"improved": 0, "worsened": 0, "unchanged": 0}
+        for case in cases:
+            query_id = case["query_id"]
+            ranks = []
+            for row in (off_scores[query_id], on_scores[query_id]):
+                ranks.append(next((p["rank"] for p in row["predictions"]
+                                   if p["best_tiou"] >= 0.5), 6))
+            before, after = ranks
+            case["first_hit_off"] = before if before <= 5 else None
+            case["first_hit_on"] = after if after <= 5 else None
+            direction = "improved" if after < before else "worsened" if after > before else "unchanged"
+            rank_changes[direction] += 1
+        summary["first_hit_tiou_0.5"] = rank_changes
+        summary["n_yolo_applied"] = sum(c["api"]["on_cold_cache"]["mode"] == "temporal_object"
+                                        for c in cases)
+        summary["detector_device"] = backend._device
+        checkpoint = Path(detector_config.model_id)
+        if checkpoint.is_file():
+            with checkpoint.open("rb") as file:
+                summary["checkpoint_sha256"] = hashlib.file_digest(file, "sha256").hexdigest()
     summary["latency"] = {
         stage: {name: float(np.percentile([c["elapsed_seconds"][stage] for c in cases], p))
                 for name, p in (("median_s", 50), ("p95_s", 95))}
@@ -93,7 +118,8 @@ def run(labels: Path, controlled: Path, index_root: Path, output: Path,
         "summary": summary, "metrics": metrics, "cases": cases,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     with (output / "api-matches.csv").open("w", encoding="utf-8-sig", newline="") as file:
-        fields = ["query_id", "video_id", "ordered_bounds_match", "ordered_ranks_changed"]
+        fields = ["query_id", "video_id", "ordered_bounds_match", "ordered_ranks_changed",
+                  "first_hit_off", "first_hit_on"]
         writer = csv.DictWriter(file, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(cases)
