@@ -1,0 +1,111 @@
+"""Compare Dev temporal API results with the controlled benchmark and optional YOLO."""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import time
+from pathlib import Path
+
+import numpy as np
+
+from evaluation.temporal_metrics import evaluate_temporal_predictions
+from retrieval.detector import DetectionCache
+from ui.lite_app import create_lite_app
+
+
+def ordered_bounds(predictions):
+    return [(p["t_start"], p["t_end"]) for p in predictions]
+
+
+def run(labels: Path, controlled: Path, index_root: Path, output: Path,
+        device: str, yolo: bool) -> None:
+    queries = [row for row in json.loads(labels.read_text(encoding="utf-8"))
+               if row["split"] == "dev"]
+    benchmark = json.loads(controlled.read_text(encoding="utf-8"))
+    expected = {row["query_id"]: row for row in benchmark["reports"]["rewind"]["per_query"]}
+    if len(queries) != 60 or {q["query_id"] for q in queries} != expected.keys():
+        raise ValueError("Comparison needs the same 60 Dev query IDs")
+    if device != benchmark["device"]:
+        raise ValueError("Run the API with the benchmark device")
+    app = create_lite_app(video_dir="data/videos/corpus_v2", index_root=index_root,
+                          device=device)
+    service = app.extensions["lite_service"]
+    client = app.test_client()
+    service._get_encoder()
+    if (service.model_id, service.revision) != (benchmark["model_id"], benchmark["revision"]):
+        raise ValueError("API and benchmark must use the same encoder revision")
+    if yolo:
+        from retrieval.detector import DetectorConfig
+        service._get_detector_backend()._get_model(DetectorConfig())
+    cases = []
+    conditions = {"off": {}, **({"on": {}} if yolo else {})}
+    output.mkdir(parents=True, exist_ok=True)
+    for video_id in sorted({query["video_id"] for query in queries}):
+        video_path = service._video_path(video_id)
+        entry = service._checked_entry(video_id, video_path)
+        service._get_dark_frame_ids(video_id, video_path, entry)
+        for query in (row for row in queries if row["video_id"] == video_id):
+            query_id = query["query_id"]
+            case = {"query_id": query_id, "video_id": video_id, "query": query["query"],
+                    "benchmark": expected[query_id], "api": {}, "elapsed_seconds": {}}
+            service.detection_cache = DetectionCache()
+            attempts = [("off", False), ("on_cold_cache", True), ("on_warm_cache", True)]
+            for stage, enabled in attempts if yolo else attempts[:1]:
+                payload = {"video_id": video_id, "query": query["query"],
+                           "use_detector": enabled, "top_k": 5}
+                started = time.perf_counter()
+                response = client.post("/api/lite/temporal_search", json=payload)
+                elapsed = time.perf_counter() - started
+                body = response.get_json()
+                if response.status_code != 200:
+                    raise RuntimeError(f"{query_id}/{stage}: {response.status_code}: {body}")
+                case["api"][stage] = body
+                case["elapsed_seconds"][stage] = elapsed
+                query["duration_s"] = body["video_duration"]
+            off = case["api"]["off"]["results"]
+            conditions["off"][query_id] = off
+            case["ordered_bounds_match"] = ordered_bounds(off) == ordered_bounds(
+                expected[query_id]["predictions"])
+            if yolo:
+                on = case["api"]["on_cold_cache"]["results"]
+                if sorted(ordered_bounds(off)) != sorted(ordered_bounds(on)):
+                    raise ValueError(f"Reranking changed the candidate set for {query_id}")
+                conditions["on"][query_id] = on
+                case["ordered_ranks_changed"] = ordered_bounds(off) != ordered_bounds(on)
+            cases.append(case)
+        for cache in (service.entries, service.retrievers, service.source_signatures,
+                      service.frame_lumas):
+            cache.pop(video_id, None)
+    metrics = {mode: evaluate_temporal_predictions(queries, predictions)
+               for mode, predictions in conditions.items()}
+    summary = {"n_queries": len(cases),
+               "n_api_benchmark_match": sum(c["ordered_bounds_match"] for c in cases)}
+    summary["n_api_benchmark_mismatch"] = len(cases) - summary["n_api_benchmark_match"]
+    if yolo:
+        summary["n_ranks_changed"] = sum(c["ordered_ranks_changed"] for c in cases)
+    summary["latency"] = {
+        stage: {name: float(np.percentile([c["elapsed_seconds"][stage] for c in cases], p))
+                for name, p in (("median_s", 50), ("p95_s", 95))}
+        for stage in cases[0]["elapsed_seconds"]
+    }
+    (output / "api-comparison.json").write_text(json.dumps({
+        "summary": summary, "metrics": metrics, "cases": cases,
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    with (output / "api-matches.csv").open("w", encoding="utf-8-sig", newline="") as file:
+        fields = ["query_id", "video_id", "ordered_bounds_match", "ordered_ranks_changed"]
+        writer = csv.DictWriter(file, fieldnames=fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(cases)
+    print(json.dumps(summary, indent=2), flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--labels", type=Path, required=True)
+    parser.add_argument("--controlled", type=Path, required=True)
+    parser.add_argument("--index-root", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--device", choices=("cpu", "cuda"), default="cuda")
+    parser.add_argument("--yolo", action="store_true")
+    run(**vars(parser.parse_args()))
