@@ -180,7 +180,8 @@ def run_benchmark(manifest_path: Path, labels_path: Path, absent_path: Path,
                           sample_every_s=0.5, max_frames=512,
                           hist_duplicate_threshold=1.0, dedup_threshold=1.0,
                           keyframe_min_gap_s=keyframe_min_gap_s,
-                          temporal_peak_cap_s=temporal_peak_cap_s)
+                          temporal_peak_cap_s=temporal_peak_cap_s,
+                          normalize_queries=False)
     positive_rows: list[dict] = []
     absent_rows: list[dict] = []
     temporal_predictions: dict[str, list[dict]] = {}

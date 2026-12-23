@@ -74,7 +74,8 @@ class LiteService:
                  dedup_threshold: float = 1.0,
                  dark_frame_luma_max: float | None = DEFAULT_DARK_FRAME_LUMA_MAX,
                  keyframe_min_gap_s: float = DEFAULT_KEYFRAME_MIN_GAP_S,
-                 temporal_peak_cap_s: float | None = DEFAULT_TEMPORAL_PEAK_CAP_S):
+                 temporal_peak_cap_s: float | None = DEFAULT_TEMPORAL_PEAK_CAP_S,
+                 normalize_queries: bool = True):
         from retrieval.detector import DetectionCache
         from retrieval.video_engine import VideoSearchEngine
 
@@ -97,6 +98,7 @@ class LiteService:
         self.dark_frame_luma_max = dark_frame_luma_max
         self.keyframe_min_gap_s = keyframe_min_gap_s
         self.temporal_peak_cap_s = temporal_peak_cap_s
+        self.normalize_queries = normalize_queries
         self.engine = VideoSearchEngine(
             encoder_names=(model_id,), sample_every_s=sample_every_s,
             max_frames=max_frames,
@@ -494,6 +496,9 @@ class LiteService:
             self._set_progress(batch_current=None, batch_total=None)
             self.index_lock.release()
 
+    def _prepare_query(self, query: str) -> str:
+        return unicodedata.normalize("NFC", query) if self.normalize_queries else query
+
     def search(self, video_id: str, query: str, top_k: int):
         path = self._video_path(video_id)
         if not self.index_lock.acquire(blocking=False):
@@ -502,7 +507,7 @@ class LiteService:
             entry = self._checked_entry(video_id, path)
             candidate_k = (entry.num_indexed if self.keyframe_min_gap_s > 0
                            and entry.num_indexed else top_k)
-            query = unicodedata.normalize("NFC", query)
+            query = self._prepare_query(query)
             ranked = self.retrievers[video_id].search_text(
                 query, {"clip": self._get_encoder()}, top_k=candidate_k)
             return diversify_keyframe_results(
@@ -537,7 +542,7 @@ class LiteService:
             if not available:
                 raise ApiError(409, "index_missing", "Index a video before searching")
 
-            query = unicodedata.normalize("NFC", query)
+            query = self._prepare_query(query)
             vector = self._get_encoder().encode_text(query)
             ranked = []
             for video_id, entry in available:
@@ -605,7 +610,7 @@ class LiteService:
                 config=temporal_cfg,
                 dark_frame_ids=dark_frame_ids,
             )
-            query = unicodedata.normalize("NFC", query)
+            query = self._prepare_query(query)
             moments = retriever.search_temporal_text(
                 query, {"clip": encoder}, video_duration=duration, video_id=video_id
             )
