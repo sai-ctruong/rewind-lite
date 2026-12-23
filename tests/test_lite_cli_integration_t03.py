@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import unicodedata
 import pytest
 
 cv2 = pytest.importorskip("cv2")
@@ -36,7 +37,12 @@ def test_single_encoder_index_then_reuse_without_embedding_video(tmp_path):
         def embed(self, raw):
             raise AssertionError("cached search must not embed video again")
 
-    second = run_baseline(video, "màu đỏ", encoder=TextOnlyEncoder(), **kwargs)
+        def encode_text(self, text):
+            assert text == "màu đỏ"
+            return super().encode_text(text)
+
+    nfd_query = unicodedata.normalize("NFD", "màu đỏ")
+    second = run_baseline(video, nfd_query, encoder=TextOnlyEncoder(), **kwargs)
     assert second["index_reused"] is True
     assert second["results"][0]["frame_id"] == first["results"][0]["frame_id"]
 

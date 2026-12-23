@@ -12,6 +12,7 @@ Covers:
 from __future__ import annotations
 
 import json
+import unicodedata
 from pathlib import Path
 import numpy as np
 import pytest
@@ -85,6 +86,33 @@ def test_client(tmp_path):
 
     with app.test_client() as client:
         yield client, service
+
+
+@pytest.mark.parametrize("route", ["search", "search_all", "temporal_search"])
+def test_lite_api_normalizes_queries_before_encoding(test_client, monkeypatch, route):
+    client, _ = test_client
+    received = []
+    original_encode = FakeDummyEncoder.encode_text
+
+    def record_query(self, text):
+        received.append(text)
+        return original_encode(self, text)
+
+    monkeypatch.setattr(FakeDummyEncoder, "encode_text", record_query)
+    nfc = "người lấy chai nước"
+    nfd = unicodedata.normalize("NFD", nfc)
+    assert nfd != nfc
+    results = []
+    for query in (nfc, nfd):
+        response = client.post(f"/api/lite/{route}", json={
+            "query": query, "video_id": "vid1", "top_k": 3,
+        })
+        assert response.status_code == 200
+        results.append(response.get_json()["results"])
+
+    assert received == [nfc, nfc]
+    assert results[0]
+    assert results[0] == results[1]
 
 
 def test_temporal_search_api_modes_and_validation(test_client):

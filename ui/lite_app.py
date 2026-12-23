@@ -9,6 +9,7 @@ import math
 import re
 import threading
 import time
+import unicodedata
 import uuid
 from dataclasses import replace
 from io import BytesIO
@@ -501,6 +502,7 @@ class LiteService:
             entry = self._checked_entry(video_id, path)
             candidate_k = (entry.num_indexed if self.keyframe_min_gap_s > 0
                            and entry.num_indexed else top_k)
+            query = unicodedata.normalize("NFC", query)
             ranked = self.retrievers[video_id].search_text(
                 query, {"clip": self._get_encoder()}, top_k=candidate_k)
             return diversify_keyframe_results(
@@ -535,6 +537,7 @@ class LiteService:
             if not available:
                 raise ApiError(409, "index_missing", "Index a video before searching")
 
+            query = unicodedata.normalize("NFC", query)
             vector = self._get_encoder().encode_text(query)
             ranked = []
             for video_id, entry in available:
@@ -602,6 +605,7 @@ class LiteService:
                 config=temporal_cfg,
                 dark_frame_ids=dark_frame_ids,
             )
+            query = unicodedata.normalize("NFC", query)
             moments = retriever.search_temporal_text(
                 query, {"clip": encoder}, video_duration=duration, video_id=video_id
             )

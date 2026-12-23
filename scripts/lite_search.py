@@ -12,6 +12,7 @@ import json
 import math
 import sys
 import time
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -179,8 +180,9 @@ def run_baseline(
 
     started = time.perf_counter()
     retriever = LiteRetriever(entry, {"clip": EncoderSpec(model_id, revision)})
+    normalized_query = unicodedata.normalize("NFC", query)
     results = [hit.to_dict() for hit in retriever.search_text(
-        query, {"clip": encoder}, top_k)]
+        normalized_query, {"clip": encoder}, top_k)]
     query_seconds = round(time.perf_counter() - started, 3)
     report = {
         "video_id": entry.video_id, "query": query.strip(),
